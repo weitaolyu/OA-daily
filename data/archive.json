@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T11:55:38+08:00",
-    "generated_label": "2026-11-28 11:55",
-    "today": "2026-11-28",
+    "generated_at": "2026-11-29T11:03:38+08:00",
+    "generated_label": "2026-11-29 11:03",
+    "today": "2026-11-29",
     "timezone_label": "UTC+8",
     "lookback_days": 7,
     "archive_days": 60,
-    "paper_count": 434,
-    "new_count": 12,
-    "digest_url": "digests/2026-11-28.md",
+    "paper_count": 442,
+    "new_count": 8,
+    "digest_url": "digests/2026-11-29.md",
     "archive_url": "digests/index.md"
   },
   "topics": [
@@ -79,6 +79,49 @@
   ],
   "papers": [
     {
+      "id": "p_711be39cb9dc",
+      "title": "Microstrip Patch Antenna Design for 5 G Networks using Temporal Multi-Graph Convolutional Neural Networks",
+      "abstract": "Antenna technology for wireless networks is evolving to fulfill the demands of new applications, including 5G mobile networks. The effectiveness of millimeter-wave 5 G radio networks relies on efficient communication to reduce transmission delays, minimize inter-cell interference, and enhance security. A Microstrip Patch Antenna design for 5G Networks using Temporal Channel Reconfiguration Multi-Graph Convolutional Neural Networks (PAD-5G-TCRMCNN) is proposed. Initially, two different substrates are used: Rogers RT5880 and FR-4. The antennas are processed using Computer Simulation Technology (CST) software for antenna design and simulation. Then, TCRMCNN is utilized to design antenna parameters, like return loss, bandwidth, and voltage standing wave ratio, which are subsequently employed to design the microstrip patch antenna (MPA). Then, the proposed PAD-5G-TCRMCNN method is implemented, and the performance metrics, such as Return Loss, Bandwidth, Gain, Directivity, Efficiency, RMSE, and VSWR are analyzed. The performance of the proposed PAD-5G-TCRMCNN framework is evaluated using return loss, bandwidth, gain, directivity, radiation efficiency, VSWR, and prediction error. The obtained results demonstrate the electromagnetic performance of the proposed antenna configurations at the target operating frequency of 28 GHz. Published antenna designs are discussed only as literature benchmarks because differences in substrate properties, antenna dimensions, geometrical configurations, and simulation or measurement conditions prevent direct percentage-based performance comparison.",
+      "summary": "Antenna technology for wireless networks is evolving to fulfill the demands of new applications, including 5G mobile networks. The obtained results demonstrate the electromagnetic performance of the proposed antenna configurations at the target operating frequency of 28 GHz.",
+      "authors": [
+        "Sakthivel Janarthanan",
+        "Meena Anandan",
+        "S. Anantha Pandi",
+        "M. Gopila"
+      ],
+      "published": "2026-11-27",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29T11:03:38+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Microwave and Optical Technology Letters",
+      "doi": "10.1002/mop.70873",
+      "doi_url": "https://doi.org/10.1002/mop.70873",
+      "url": "https://doi.org/10.1002/mop.70873",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mop.70873",
+      "openalex_id": "W7240228889",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "telescope_design"
+      ],
+      "scores": {
+        "telescope_design": 25.0
+      },
+      "matched": {
+        "telescope_design": [
+          "design",
+          "antenna",
+          "antennas",
+          "millimeter",
+          "performance"
+        ]
+      },
+      "primary_topic": "telescope_design"
+    },
+    {
       "id": "p_c5f19708bbf8",
       "title": "Dissecting the obscured core of GN20: An active galactic nucleus outshone by star formation",
       "abstract": "We investigated the relative contributions of star formation and active galactic nucleus (AGN) activity to the total energy budget of GN20, one of the most luminous dusty star-forming galaxies known at z>4, through spatially resolved spectral energy distribution (SED) decomposition. We performed Bayesian SED fitting with CIGALE on two spatially distinct apertures --- the nuclear core (r=0.14 ∼1 kpc physical) and the full galaxy (r=1.4 9.9 kpc) --- combining JWST/NIRCam and MIRI broadband imaging, JWST/NIRSpec PRISM integral field unit pseudo-continuum photometry spanning 42 wavelength bins across rest-frame 0.12--1.05 μm, and archival HST and millimeter interferometry data from NOEMA and PdBI. The integrated SED is dominated by star-heated dust, with only a marginal AGN contribution at galaxy-wide scales (f_ ^ =0.09 AGN int The nuclear core, however, requires a significant AGN component (f_ =0.34 AGN) to account for a mid-infrared excess at rest-frame wavelengths of ∼2.5--3.6 μm characteristic of AGN-heated torus dust. The AGN accounts for sim34% of the nuclear infrared luminosity but only sim9% of the total integrated L_ spectroscopy. The inferred black hole mass places GN20 within the local M_ while its aperture-corrected luminosity is the same in the two apertures, explaining its weak signature in integrated diagnostics and its consistency with existing upper limits from Spitzer relation at the Eddington limit, and in the over-massive regime at sub-Eddington accretion rates, suggesting early and rapid black hole assembly concurrent with the dominant starburst. GN20 exemplifies a class of systems in which nuclear-scale SED decomposition, enabled by the angular resolution and infrared sensitivity of JWST, is the only means to uncover a buried AGN overwhelmed by galaxy-wide star formation.",
@@ -108,7 +151,7 @@
       ],
       "published": "2026-11-27",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -139,6 +182,248 @@
       "primary_topic": "submm"
     },
     {
+      "id": "p_5a15765ed5ec",
+      "title": "TiO 2 -PMMA Composite Films With Controlled Permittivity and Thickness for Antireflection Coatings on High-Permittivity Surfaces",
+      "abstract": "High reflection losses at interfaces of air and materials of high dielectric permittivity limit the performance of millimeter-wave (mmWave) and sub-terahertz (sub-THz) devices. Inspired by quarter-wave antireflective (AR) coatings applied in optical components, here we explore the feasibility of such matching layers to be used in mmWave frequencies important for future sixth-generation (6G) telecommunication. In our efforts, we demonstrate that uniform coatings of composites of TiO 2 nanoparticles and polymethyl methacrylate (PMMA) having engineered permittivity and thickness that are applied on surfaces of Si wafers and polycrystalline Al 2 O 3 substrates can substantially suppress Fresnel reflections, hence improving their transmittance up to ~90% (for Si) and ~85% (for Al 2 O 3) at 400 GHz in good agreement with finite-element simulations. We also show that the attenuation ratio and definition of the stop band of a dual split-ring resonator (DSRR) filter array designed and implemented for 300 GHz on Al 2 O 3 substrate can be significantly improved with the use of quarter-wave coatings due to reduced reflection losses in the upper tail of the band at around 400 GHz.",
+      "summary": "High reflection losses at interfaces of air and materials of high dielectric permittivity limit the performance of millimeter-wave (mmWave) and sub-terahertz (sub-THz) devices. Inspired by quarter-wave antireflective (AR) coatings applied in optical components, here we explore the feasibility of such matching layers to be used in mmWave frequencies important for future sixth-generation (6G) telecommunication.",
+      "authors": [
+        "Mourad Elkailech",
+        "Mikko Kokkonen",
+        "Maria Väätäjä",
+        "Niina Halonen",
+        "Aldeliane M. da Silva",
+        "Umair Rafique",
+        "Kimmo Rasilainen",
+        "Ping Jack Soh",
+        "Aarno Pärssinen",
+        "Krisztián Kordás",
+        "Sami K. Myllymaki"
+      ],
+      "published": "2026-11-26",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29T11:03:38+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Advanced Photonics Research",
+      "doi": "10.1002/adpr.70304",
+      "doi_url": "https://doi.org/10.1002/adpr.70304",
+      "url": "https://doi.org/10.1002/adpr.70304",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adpr.70304",
+      "openalex_id": "W7240076699",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "submm_optics"
+      ],
+      "scores": {
+        "submm_optics": 34.0
+      },
+      "matched": {
+        "submm_optics": [
+          "300 ghz",
+          "400 ghz",
+          "antireflection",
+          "millimeter",
+          "mmwave",
+          "terahertz",
+          "thz"
+        ]
+      },
+      "primary_topic": "submm_optics"
+    },
+    {
+      "id": "p_1e526715b8c7",
+      "title": "Ir 3 Ge 7: a p-type intermetallic with germanium-to-iridium charge transfer",
+      "abstract": "The intermetallic compound Ir3Ge7 is obtained by induction melting of a stoichiometric mixture of the elements, followed by annealing at 1000 °C for 3 days. Single-crystal X-ray diffraction confirms the Ru3Sn7 structure type (space group Im3̄m; a = 8.6733(1) Å) with fully occupied atomic sites. Detailed geometric and bonding analyses reveal that the structure is dominated by two-centre heteroatomic Ir-Ge interactions within face-sharing IrGe8 antiprisms, together with weak bonding interactions between adjacent Ir atoms and only a limited number of additional short Ge-Ge contacts. The commonly invoked Ge8 cubes and Ge24 cages therefore represent mainly topological motifs rather than extended Ge-Ge bonded units. QTAIM analysis yields negative effective atomic charges for Ir and positive charges for Ge, indicating germanium-to-iridium charge transfer, while electronic band-structure calculations reveal metallic behaviour, however, with a low density of states at the Fermi level. Consistently, electrical resistivity, Seebeck coefficient, specific heat, and thermal conductivity measurements classify Ir3Ge7 as a weakly metallic p-type material with low carrier concentration. The absence of a superconducting transition down to 0.34 K suggests that the superconductivity previously attributed to Ir3Ge7 may have originated from IrGe4 impurities. The results demonstrate germanium-to-iridium charge transfer in Ir3Ge7 and clarify the relationships among crystal structure, chemical bonding, and transport properties in Ru3Sn7-type compounds.",
+      "summary": "The intermetallic compound Ir3Ge7 is obtained by induction melting of a stoichiometric mixture of the elements, followed by annealing at 1000 °C for 3 days. The results demonstrate germanium-to-iridium charge transfer in Ir3Ge7 and clarify the relationships among crystal structure, chemical bonding, and transport properties in Ru3Sn7-type compounds.",
+      "authors": [
+        "Lien Thi Kim Nguyen",
+        "Hong Duong Nguyen",
+        "Christophe Candolfi",
+        "Alim Ormeci",
+        "Ulrich Burkhardt",
+        "Marcus Schmidt",
+        "Yuri Prots",
+        "Wilder German Carrillo-Cabrera",
+        "Jen-Hui Chang",
+        "Michael Baitinger",
+        "Ulrich Schwarz"
+      ],
+      "published": "2026-11-26",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29T11:03:38+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Dalton Transactions",
+      "doi": "10.1039/d6dt02413k",
+      "doi_url": "https://doi.org/10.1039/d6dt02413k",
+      "url": "https://doi.org/10.1039/d6dt02413k",
+      "pdf_url": "https://pubs.rsc.org/dt/article-pdf/doi/10.1039/D6DT02413K/15129901/d6dt02413k.pdf",
+      "openalex_id": "W7237090513",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 22.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "compound",
+          "compounds",
+          "crystal",
+          "material",
+          "superconducting",
+          "superconductivity"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_96250730c67a",
+      "title": "Dual-Resonance Enhanced Difference Frequency Generation in Lithium Niobate Metasurface",
+      "abstract": "Difference frequency generation (DFG) is a fundamental second-order nonlinear optical process crucial for expanding the spectral reach of coherent light sources. This process has been widely exploited to enable applications in tunable infrared generation, optical parametric amplification, and terahertz wave production. However, realizing efficient DFG in ultra-compact nanoscale footprints still remains challenging due to the difficulty of strongly confining multiple interacting waves simultaneously. Here, we theoretically and experimentally demonstrate a lithium niobate (LN) metasurface that overcomes this bottleneck via a dual-resonance strategy. By engineering second- and first-order guided-mode resonances to spectrally overlap with the visible pump and signal wavelengths, respectively, the local field enhancement is significantly boosted, thereby facilitating the DFG process. Consequently, we experimentally achieve an approximately 30-fold enhancement in DFG compared to an unpatterned LN film. This work provides a highly efficient route for nanoscale DFG, advancing the development of ultra-compact nonlinear optical devices.",
+      "summary": "Difference frequency generation (DFG) is a fundamental second-order nonlinear optical process crucial for expanding the spectral reach of coherent light sources. Here, we theoretically and experimentally demonstrate a lithium niobate (LN) metasurface that overcomes this bottleneck via a dual-resonance strategy.",
+      "authors": [
+        "Xueqian Zhao",
+        "Lin Li",
+        "Wei Wu",
+        "Xiaohai Liu",
+        "Jikun Liu",
+        "Chenxiong Wang",
+        "Lun Qu",
+        "Zongqiang Chen",
+        "Wei Cai",
+        "Mengxin Ren",
+        "Jingjun Xu"
+      ],
+      "published": "2026-11-26",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29T11:03:38+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Laser & Photonics Review",
+      "doi": "10.1002/lpor.72255",
+      "doi_url": "https://doi.org/10.1002/lpor.72255",
+      "url": "https://doi.org/10.1002/lpor.72255",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/lpor.72255",
+      "openalex_id": "W7240259984",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "submm_optics"
+      ],
+      "scores": {
+        "submm_optics": 12.0
+      },
+      "matched": {
+        "submm_optics": [
+          "metasurface",
+          "terahertz"
+        ]
+      },
+      "primary_topic": "submm_optics"
+    },
+    {
+      "id": "p_9d32320676e5",
+      "title": "Design and analysis of miniaturized wideband rectangular grid array antenna enabling 5G mm-Wave n260/n261 communications",
+      "abstract": "This article introduces a miniature and wideband rectangular grid array antenna for 5G millimeter-wave (mm-Wave) n260/n261 range applications. This antenna design consists of a linear 1 × 4 rectangular patch array with dimensions of 30 × 10 × 0.8 mm 3. The developed antenna has a wide impedance bandwidth of 35.6 to 42.7 GHz, ensuring comprehensive coverage of the n260/n261 frequency bands. The antenna has a large impedance spectrum and a directed radiation pattern, with gain ranging from 8.8 to 13.1 dB across the operational frequency range. Simulation findings are experimentally validated using an antenna prototype, and they correlate well with the measurement data. The antenna's radiation parameters, such as reflection coefficient, radiation patterns, gain, and efficiency, are rigorously analysed to ensure that it performs properly. In addition, the antenna is investigated under bending conditions along both the X- and Y-axes to evaluate its flexibility and conformability. Under X-axis bending, the measured gain reaches approximately 13 dB near 42 GHz, while the corresponding radiation efficiency remains around 82-85%. For Y-axis bending, a measured gain of approximately 12 dB is obtained near 42 GHz, with radiation efficiency of about 80-82%. These results demonstrate that the proposed antenna maintains satisfactory electromagnetic performance under deformation. In contrast to prior research on mm-Wave antennas, the new design provides an attractive trade-off between small size, wideband impedance performance, full n260/n261 band coverage, and high gain in a single-layered compact array. With its wideband performance, outstanding directional gain, compact size, and flexibility, the suggested design is an excellent contender for use in next-generation 5G mm-Wave wireless devices.",
+      "summary": "This article introduces a miniature and wideband rectangular grid array antenna for 5G millimeter-wave (mm-Wave) n260/n261 range applications. These results demonstrate that the proposed antenna maintains satisfactory electromagnetic performance under deformation.",
+      "authors": [
+        "S. Meha Soman",
+        "A. Ameelia Roseline"
+      ],
+      "published": "2026-11-26",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29T11:03:38+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Scientific Reports",
+      "doi": "10.1038/s41598-026-81711-7",
+      "doi_url": "https://doi.org/10.1038/s41598-026-81711-7",
+      "url": "https://doi.org/10.1038/s41598-026-81711-7",
+      "pdf_url": "https://www.nature.com/articles/s41598-026-81711-7_reference.pdf",
+      "openalex_id": "W7240046488",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "telescope_design"
+      ],
+      "scores": {
+        "telescope_design": 39.0
+      },
+      "matched": {
+        "telescope_design": [
+          "design",
+          "developed",
+          "prototype",
+          "antenna",
+          "antennas",
+          "millimeter",
+          "mm-wave",
+          "performance"
+        ]
+      },
+      "primary_topic": "telescope_design"
+    },
+    {
+      "id": "p_f7f55dfef55d",
+      "title": "An explainable machine-learning surrogate frameworûûk for multiparameter predictions of wideband substrate-integrated waveguide antenna",
+      "abstract": "The cost of repeated full-wave electromagnetic simulation dominates millimetre-wave antenna design. For rapid design and optimisation, this work reports a defected ground structure (DGS) loaded half-mode substrate integrated waveguide (HMSIW) antenna for the 24-44 GHz band. The antenna is developed in four verified stages: a multi-slot, stub-loaded patch bisected along the SIW virtual magnetic wall and etched with a periodic rectangular DGS in the ground plane; it yields a 20 GHz impedance bandwidth about a 31.5 GHz resonance, with 5.6 dBi gain and 54% radiation efficiency. A Latin hypercube sampled set of 1,202 valid samples from 1500 High frequency Structure Simulator (HFSS), spans sixteen geometric and via parameters. Nine standalone regressors and output-specific stacked ensembles are compared on a held-out test set: stacking is best for gain (coefficient of determination R2 = 0.915, and a standalone Extra Trees model is best for bandwidth (R2 = 0.961, with a mean absolute error, MAE, of 0.469 GHz). SHapley Additive exPlanations (SHAP) analysis recovers physically consistent bounded design rules, identifying slot length, cavity length and electrical aperture size as the important governing parameters. These findings indicate that hand-engineered physics features in this design space serve interpretability rather than raw accuracy.",
+      "summary": "The cost of repeated full-wave electromagnetic simulation dominates millimetre-wave antenna design. For rapid design and optimisation, this work reports a defected ground structure (DGS) loaded half-mode substrate integrated waveguide (HMSIW) antenna for the 24-44 GHz band.",
+      "authors": [
+        "Jeba Saral Darling",
+        "Velmathi Guruviah",
+        "K. J. Jegadish Kumar"
+      ],
+      "published": "2026-11-26",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29T11:03:38+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Scientific Reports",
+      "doi": "10.1038/s41598-026-79123-8",
+      "doi_url": "https://doi.org/10.1038/s41598-026-79123-8",
+      "url": "https://doi.org/10.1038/s41598-026-79123-8",
+      "pdf_url": "https://www.nature.com/articles/s41598-026-79123-8_reference.pdf",
+      "openalex_id": "W7240083576",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "submm_optics",
+        "telescope_design"
+      ],
+      "scores": {
+        "submm_optics": 12.0,
+        "telescope_design": 21.0
+      },
+      "matched": {
+        "submm_optics": [
+          "millimetre",
+          "waveguide"
+        ],
+        "telescope_design": [
+          "antenna",
+          "aperture",
+          "design",
+          "developed",
+          "millimetre"
+        ]
+      },
+      "primary_topic": "telescope_design"
+    },
+    {
       "id": "p_2c5ac112d219",
       "title": "Ultrafast Multiplexed Chiroptical Switching in Terahertz Metasurfaces",
       "abstract": "Active chiral metasurfaces offer dynamic control of terahertz polarization for chiral sensing, waveplate operation, and polarization-encoded information processing. However, planar platforms have largely relied on modulating pre-existing polarization pathways, and dynamic spectral multiplexing of opposite-helicity outputs and polarization rotation within a single ultrafast device remains challenging. Mechanically reconfigurable three-dimensional architectures have demonstrated related multistate control, but their structural complexity constrains modulation speed. Here, ultrafast multiplexed chiroptical switching is realized in a planar-patterned bilayer terahertz metasurface. Femtosecond photodoping of a polycrystalline-silicon (poly-Si) resonator transiently activates interlayer coupling between fourfold-symmetric twisted cross-wires. The activated coupling acquires opposite effective phases for the right- and left-circularly polarized eigenmodes, lifting their degeneracy and shifting their resonances in opposite spectral directions. This photoinduced helicity-mode splitting reorganizes a weak chiroptical baseline into three spectrally separated states: an LCP-dominant elliptical state, a nearly pure rotated linear polarization state, and an RCP-dominant elliptical state. The multiplexed response relaxes with a characteristic time of approximately 20 ps, governed by photocarrier relaxation in the poly-Si resonator. These results establish photoinduced helicity-mode splitting as a compact route to ultrafast multichannel chiroptical control in planar terahertz photonics.",
@@ -152,7 +437,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -196,7 +481,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -217,9 +502,9 @@
       },
       "matched": {
         "superconducting_materials": [
-          "transition temperature",
           "superconductor",
-          "superconductors"
+          "superconductors",
+          "transition temperature"
         ]
       },
       "primary_topic": "superconducting_materials"
@@ -238,7 +523,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -246,7 +531,7 @@
       "doi": "10.1093/rasti/rzag096",
       "doi_url": "https://doi.org/10.1093/rasti/rzag096",
       "url": "https://doi.org/10.1093/rasti/rzag096",
-      "pdf_url": "",
+      "pdf_url": "https://academic.oup.com/rasti/advance-article-pdf/doi/10.1093/rasti/rzag096/74115479/rzag096.pdf",
       "openalex_id": "W7225183839",
       "oa": true,
       "type": "article",
@@ -259,12 +544,12 @@
       },
       "matched": {
         "telescope_design": [
+          "antenna",
+          "architecture",
           "design",
           "designed",
-          "radio telescope",
-          "architecture",
-          "antenna",
           "interferometer",
+          "radio telescope",
           "telescope"
         ]
       },
@@ -283,7 +568,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -306,8 +591,8 @@
         "submm": [
           "far infrared",
           "far-infrared",
-          "star formation",
-          "galaxy"
+          "galaxy",
+          "star formation"
         ]
       },
       "primary_topic": "submm"
@@ -322,7 +607,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -363,7 +648,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -408,7 +693,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -457,7 +742,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -498,7 +783,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -506,7 +791,7 @@
       "doi": "10.1038/s41598-026-75040-y",
       "doi_url": "https://doi.org/10.1038/s41598-026-75040-y",
       "url": "https://doi.org/10.1038/s41598-026-75040-y",
-      "pdf_url": "",
+      "pdf_url": "https://www.nature.com/articles/s41598-026-75040-y.pdf",
       "openalex_id": "W7240081356",
       "oa": true,
       "type": "article",
@@ -519,8 +804,8 @@
       },
       "matched": {
         "submm": [
-          "millimeter",
-          "astronomy"
+          "astronomy",
+          "millimeter"
         ]
       },
       "primary_topic": "submm"
@@ -625,6 +910,87 @@
       "primary_topic": "resonators"
     },
     {
+      "id": "p_559575d6b580",
+      "title": "Multigap and Multisymmetric Superconductivity in the Heavy-Fermion Metal PrOs4Sb12",
+      "abstract": "The filled skutterudite compound PrOs4Sb12 is one of the few heavy-fermion superconductors that demonstrate time-reversal symmetry breaking below their critical temperature. However, various measurements suggest a fully gapped structure rather than the presence of nodal quasiparticles. Interestingly, a general symmetry-based analysis of superconducting gap nodes led to the conclusion that PrOs4Sb12 can host chiral superconductivity. The underlying gap structure is further complicated by the multiband effects. Based on a comprehensive study of the temperature dependence of the lower critical field, a multiband and multisymmetric scenario has been proposed, in which the superconducting condensate is composed of a sign-changing smaller gap and a large isotropic s-wave gap. This suggests that the focus should be on the properties within the deep superconducting state, where the effects of putative chiral superconductivity could be dominant.",
+      "summary": "The filled skutterudite compound PrOs4Sb12 is one of the few heavy-fermion superconductors that demonstrate time-reversal symmetry breaking below their critical temperature. However, various measurements suggest a fully gapped structure rather than the presence of nodal quasiparticles.",
+      "authors": [
+        "Tomasz Cichorek"
+      ],
+      "published": "2026-11-25",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29T11:03:38+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Acta Physica Polonica A",
+      "doi": "10.12693/aphyspola.150.s117",
+      "doi_url": "https://doi.org/10.12693/aphyspola.150.s117",
+      "url": "https://doi.org/10.12693/aphyspola.150.s117",
+      "pdf_url": "https://appol.ifpan.edu.pl/index.php/appa/article/download/150_S117/150_S117",
+      "openalex_id": "W7240054822",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 28.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "compound",
+          "critical temperature",
+          "quasiparticles",
+          "superconducting gap",
+          "superconducting",
+          "superconductivity",
+          "superconductors"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_b45846701a7a",
+      "title": "Magnetic Penetration Depth in High-Temperature Superconductors: Four Decades of Probing the Superconducting Condensate",
+      "abstract": "The temperature-dependent magnetic penetration depth λ(T) has evolved over the four decades following the discovery of high-temperature superconductivity from a phenomenological electrodynamic parameter into one of the most incisive probes of the superconducting condensate and the symmetry of the pairing state. This review traces that evolution: from the London and Pippard foundations, through the systematics of modern measurement techniques, to the experiments on ultra-clean cuprate crystals that established the d-wave pairing model, and onward to heavy-fermion and topological superconductors. Particular attention is devoted to the contribution of the Wrocław laboratories, including studies of the anisotropic penetration depth of magnetically aligned La2-xSrxCuO4 powders across the entire phase diagram, which provided early bulk thermodynamic evidence for nodal pairing at and below optimal doping, for disorder-driven node smearing, and for a crossover towards Bardeen-Cooper-Schrieffer-like behaviour on the overdoped side.",
+      "summary": "The temperature-dependent magnetic penetration depth λ(T) has evolved over the four decades following the discovery of high-temperature superconductivity from a phenomenological electrodynamic parameter into one of the most incisive probes of the superconducting condensate and the symmetry of the pairing state. This review traces that evolution: from the London and Pippard foundations, through the systematics of modern measurement techniques, to the…",
+      "authors": [
+        "A. Zalewski"
+      ],
+      "published": "2026-11-25",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29T11:03:38+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Acta Physica Polonica A",
+      "doi": "10.12693/aphyspola.150.s285",
+      "doi_url": "https://doi.org/10.12693/aphyspola.150.s285",
+      "url": "https://doi.org/10.12693/aphyspola.150.s285",
+      "pdf_url": "https://appol.ifpan.edu.pl/index.php/appa/article/download/150_S285/150_S285",
+      "openalex_id": "W7239896321",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 19.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "crystals",
+          "superconducting",
+          "superconductivity",
+          "superconductors"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
       "id": "p_a93bd622f5e6",
       "title": "Superconducting State in High-Pressure Hydrides Within the Eliashberg-Equation Formalism: Scope of Applicability and Perspectives",
       "abstract": "We analyze the present status of the theoretical description of superconductivity in hydrogen-rich compounds under high pressure, with particular emphasis on the Eliashberg-equation formalism. The starting point is the currently accepted microscopic picture, according to which in the most important hydrides, such as H3S and LaH10, Cooper pairing is driven primarily by the electron-phonon interactions. We show, however, that a quantitative description of the thermodynamic properties of the superconducting state depends not only on how the Eliashberg equations are solved, but above all on the quality of the input description of the crystal structure, the spectral function α2F(ω), and the treatment of Coulomb repulsion and nonadiabatic effects. We discuss the hierarchy of approximations used in the contemporary literature, from the McMillan-Allen-Dynes formula through the isotropic Eliashberg equations to full-band, anisotropic treatments that include anharmonicity and vertex corrections. We argue that, for high-pressure hydrides, the largest uncertainties in the theoretical description do not presently originate from the Eliashberg formalism itself, but from the need to combine the structural sector, the spectral function α2F(ω), and the superconducting-state description in a mutually consistent way.",
@@ -635,7 +1001,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -674,7 +1040,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -714,7 +1080,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -761,7 +1127,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -813,7 +1179,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -821,7 +1187,7 @@
       "doi": "10.12693/aphyspola.150.s151",
       "doi_url": "https://doi.org/10.12693/aphyspola.150.s151",
       "url": "https://doi.org/10.12693/aphyspola.150.s151",
-      "pdf_url": "",
+      "pdf_url": "https://appol.ifpan.edu.pl/index.php/appa/article/download/150_S151/150_S151",
       "openalex_id": "W7239716853",
       "oa": true,
       "type": "article",
@@ -852,7 +1218,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -897,7 +1263,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -937,7 +1303,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -992,7 +1358,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1036,7 +1402,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1074,7 +1440,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1121,7 +1487,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1159,7 +1525,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1167,7 +1533,7 @@
       "doi": "10.12693/aphyspola.150.s240",
       "doi_url": "https://doi.org/10.12693/aphyspola.150.s240",
       "url": "https://doi.org/10.12693/aphyspola.150.s240",
-      "pdf_url": "",
+      "pdf_url": "https://appol.ifpan.edu.pl/index.php/appa/article/download/150_S240/150_S240",
       "openalex_id": "W7239864643",
       "oa": true,
       "type": "article",
@@ -1200,7 +1566,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1247,7 +1613,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1335,7 +1701,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1484,7 +1850,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1525,7 +1891,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1577,7 +1943,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1670,7 +2036,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1726,7 +2092,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1776,7 +2142,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1844,7 +2210,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1887,7 +2253,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2000,7 +2366,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2048,7 +2414,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2091,7 +2457,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2137,7 +2503,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2179,7 +2545,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2218,7 +2584,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2260,7 +2626,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2309,7 +2675,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2366,7 +2732,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2415,7 +2781,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2504,7 +2870,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2573,7 +2939,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2621,7 +2987,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2659,7 +3025,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2698,7 +3064,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2736,7 +3102,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2785,7 +3151,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2824,7 +3190,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2879,7 +3245,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2935,7 +3301,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2976,7 +3342,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3029,7 +3395,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3078,7 +3444,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3156,7 +3522,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3226,7 +3592,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3274,7 +3640,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3317,7 +3683,7 @@
       ],
       "published": "2026-11-23",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3355,7 +3721,7 @@
       ],
       "published": "2026-11-23",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3401,7 +3767,7 @@
       ],
       "published": "2026-11-23",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3443,7 +3809,7 @@
       ],
       "published": "2026-11-23",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3484,7 +3850,7 @@
       ],
       "published": "2026-11-23",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3528,7 +3894,7 @@
       ],
       "published": "2026-11-23",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3573,7 +3939,7 @@
       ],
       "published": "2026-11-23",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3616,7 +3982,7 @@
       ],
       "published": "2026-11-23",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3656,7 +4022,7 @@
       ],
       "published": "2026-11-23",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3726,7 +4092,7 @@
         "N. C. Ferree",
         "K. Fichman",
         "S. Galli",
-        "A. E. Gambrel",
+        "Anne E. Gambrel",
         "A. K. Gao",
         "F. Ge",
         "F. Guidi",
@@ -3772,7 +4138,7 @@
         "A. Simpson",
         "Joshua A. Sobrin",
         "Antony A. Stark",
-        "J. B. Stephen",
+        "J. Stephen",
         "C. Trendafilova",
         "J. D. Vieira",
         "A. G. Vieregg",
@@ -3785,7 +4151,7 @@
       ],
       "published": "2026-11-23",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3834,7 +4200,7 @@
       ],
       "published": "2026-11-23",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3891,7 +4257,7 @@
       ],
       "published": "2026-11-23",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3934,7 +4300,7 @@
       ],
       "published": "2026-11-23",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3967,8 +4333,8 @@
     {
       "id": "p_f72011ada9d5",
       "title": "Correlated Charge Order Intertwined With Time-Reversal Symmetry-Breaking Nodal Superconductivity in the Kagome Superconductor CeRu3Si2",
-      "abstract": "Kagome materials provide a platform for exploring flat-band-driven symmetry-breaking quantum states. Here, we introduce CeRu 3 Si 2, a kagome superconductor in which our first-principles calculations show the coexistence of Ru -orbital kagome flat bands and flat bands derived from -states. X-ray diffraction reveals a dominant 1/2 charge order with a much weaker 1/3 component persisting up to room temperature. Deep within the charge-ordered state, magnetoresistance emerges below 80 K and strengthens further below 30 K. Zero-field muon spin-rotation measurements show no time-reversal symmetry (TRS) breaking in the normal state, in contrast to and. However, an applied magnetic field induces weak magnetism. Across the family (=La, Y, Ce), the superconducting transition temperature scales linearly with the onset temperature of normal-state TRS breaking and the magnitude of the field-induced magnetic response, revealing a direct positive correlation between normal-state symmetry breaking and superconductivity. Furthermore, we identify that is the first 132-type kagome compound to host nodal superconductivity together with spontaneous internal magnetic fields, suggestive of intrinsic TRS breaking in the superconducting state. These results establish as a unique platform where kagome-derived - and -electron flat bands coexist with rich hierarchy of electronic orders.",
-      "summary": "Kagome materials provide a platform for exploring flat-band-driven symmetry-breaking quantum states. Here, we introduce CeRu 3 Si 2, a kagome superconductor in which our first-principles calculations show the coexistence of Ru -orbital kagome flat bands and flat bands derived from -states.",
+      "abstract": "Kagome materials provide a platform for exploring flat-band-driven symmetry-breaking quantum states. Here, we introduce CeRu3Si2, a kagome superconductor in which our first-principles calculations show the coexistence of Ru d -orbital kagome flat bands and flat bands derived from Ce 4 + 4 f -states. X-ray diffraction reveals a dominant 1/2 charge order with a much weaker 1/3 component persisting up to room temperature. Deep within the charge-ordered state, magnetoresistance emerges below 80 K and strengthens further below 30 K. Zero-field muon spin-rotation measurements show no time-reversal symmetry (TRS) breaking in the normal state, in contrast to LaRu 3 Si 2 and YRu 3 Si 2. However, an applied magnetic field induces weak magnetism. Across the A Ru 3 Si 2 family (A =La, Y, Ce), the superconducting transition temperature T c scales linearly with the onset temperature of normal-state TRS breaking T TRSB and the magnitude of the field-induced magnetic response, revealing a direct positive correlation between normal-state symmetry breaking and superconductivity. Furthermore, we identify that CeRu 3 Si 2 is the first 132-type kagome compound to host nodal superconductivity together with spontaneous internal magnetic fields, suggestive of intrinsic TRS breaking in the superconducting state. These results establish CeRu 3 Si 2 as a unique platform where kagome-derived d - and f -electron flat bands coexist with rich hierarchy of electronic orders.",
+      "summary": "Kagome materials provide a platform for exploring flat-band-driven symmetry-breaking quantum states. Here, we introduce CeRu3Si2, a kagome superconductor in which our first-principles calculations show the coexistence of Ru d -orbital kagome flat bands and flat bands derived from Ce 4 + 4 f -states.",
       "authors": [
         "O. Gerguri",
         "P. Kràl",
@@ -3995,7 +4361,7 @@
       ],
       "published": "2026-11-23",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -4037,7 +4403,7 @@
       ],
       "published": "2026-11-23",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "arXiv"
       ],
@@ -4077,7 +4443,7 @@
       ],
       "published": "2026-11-23",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "arXiv"
       ],
@@ -8147,7 +8513,7 @@
       ],
       "published": "2026-11-17",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -8902,8 +9268,8 @@
     {
       "id": "p_65cd9fac1e5a",
       "title": "Low-loss frequency-tunable Josephson junction array cavities on Ge/SiGe heterostructures with a tapered etching approach",
-      "abstract": "Ge/SiGe heterostructures represent a promising platform for hosting various quantum devices such as quantum dot spin qubits, Andreev spin qubits and gate-tunable transmons. However, the compatibility of such heterostructures with high-quality-factor microwave superconducting cavities remains a challenge due to defects in the material stack. In this work, we present an approach to enhance the coherence of cavity modes on a reverse-graded Ge/SiGe heterostructure, which consists of etching the full ∼ 1.6 μm-thick Ge/SiGe stack down to its starting high-resistivity Si substrate, in order to pattern superconducting cavities directly on it. We engineer the mesa step to be tapered, so that it can be easily climbed by the superconducting cavities to reach the structures defined above the Ge quantum well. Using this approach, we observe internal quality factors of Q i ≈ 10 000 -20 000 for high-impedance frequency-tunable Josephson junction array resonators, limited by the junction fabrication, and Q i ≈ 100 000 for 50 Ω coplanar waveguide Nb lift-off resonators. These Q i are preserved despite the overlap with the mesa structure in the climbing region, and are comparable to the ones obtained for identical resonators fabricated on a high-resistivity Si wafer reference. Thereby, this work paves a practical path toward superconductor-semiconductor hybrid devices, immediately applicable to emerging technologies on planar Ge.",
-      "summary": "Ge/SiGe heterostructures represent a promising platform for hosting various quantum devices such as quantum dot spin qubits, Andreev spin qubits and gate-tunable transmons. In this work, we present an approach to enhance the coherence of cavity modes on a reverse-graded Ge/SiGe heterostructure, which consists of etching the full ∼ 1.6 μm-thick Ge/SiGe stack down to its starting high-resistivity Si substrate, in order to pattern superconducting cavities…",
+      "abstract": "Ge/SiGe heterostructures represent a promising platform for hosting various quantum devices such as quantum dot spin qubits, Andreev spin qubits and gate-tunable transmons. However, the compatibility of such heterostructures with high-quality-factor microwave superconducting cavities remains a challenge due to defects in the material stack. In this work, we present an approach to enhance the coherence of cavity modes on a reverse-graded Ge/SiGe heterostructure, which consists of etching the full ∼ 1.6 μ m -thick Ge/SiGe stack down to its starting high-resistivity Si substrate, in order to pattern superconducting cavities directly on it. We engineer the mesa step to be tapered, so that it can be easily climbed by the superconducting cavities to reach the structures defined above the Ge quantum well. Using this approach, we observe internal quality factors of Q i ≈ 10 000 - 20 000 for high-impedance frequency-tunable Josephson junction array resonators, limited by the junction fabrication, and Q i ≈ 100 000 for 50 Ω coplanar waveguide Nb lift-off resonators. These Q i are preserved despite the overlap with the mesa structure in the climbing region, and are comparable to the ones obtained for identical resonators fabricated on a high-resistivity Si wafer reference. Thereby, this work paves a practical path toward superconductor-semiconductor hybrid devices, immediately applicable to emerging technologies on planar Ge.",
+      "summary": "Ge/SiGe heterostructures represent a promising platform for hosting various quantum devices such as quantum dot spin qubits, Andreev spin qubits and gate-tunable transmons. In this work, we present an approach to enhance the coherence of cavity modes on a reverse-graded Ge/SiGe heterostructure, which consists of etching the full ∼ 1.6 μ m -thick Ge/SiGe stack down to its starting high-resistivity Si substrate, in order to pattern superconducting cavities…",
       "authors": [
         "Franco De Palma",
         "Elena Acinapura",
@@ -8917,7 +9283,7 @@
       ],
       "published": "2026-11-16",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-22T10:16:21+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -13141,7 +13507,7 @@
       ],
       "published": "2026-11-05",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -13737,7 +14103,7 @@
       ],
       "published": "2026-11-03",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -13894,7 +14260,7 @@
       ],
       "published": "2026-11-03",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-11-28T11:55:38+08:00",
+      "last_seen": "2026-11-29T11:03:38+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"

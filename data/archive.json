@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T11:03:38+08:00",
-    "generated_label": "2026-11-29 11:03",
-    "today": "2026-11-29",
+    "generated_at": "2026-11-30T11:27:57+08:00",
+    "generated_label": "2026-11-30 11:27",
+    "today": "2026-11-30",
     "timezone_label": "UTC+8",
     "lookback_days": 7,
     "archive_days": 60,
-    "paper_count": 442,
-    "new_count": 8,
-    "digest_url": "digests/2026-11-29.md",
+    "paper_count": 452,
+    "new_count": 10,
+    "digest_url": "digests/2026-11-30.md",
     "archive_url": "digests/index.md"
   },
   "topics": [
@@ -79,6 +79,380 @@
   ],
   "papers": [
     {
+      "id": "p_2ebf8634ac2e",
+      "title": "Very Long Baseline Interferometry in Optics Principles Instrumentation Advancements and Future Directions in High Resolution Astronomy",
+      "abstract": "Very-Long-Baseline Interferometry (VLBI) is an advanced astronomical observation technique that enables extremely high angular resolution through the coordinated operation of geographically separated telescopes. Although conventional VLBI is predominantly associated with radio astronomy, its underlying optical principles are closely related to long-baseline optical and infrared interferometry. The development of optical interferometric systems has expanded the ability of astronomers to investigate compact celestial objects, stellar surfaces, circumstellar environments, binary systems and the regions surrounding supermassive black holes. This review examines the fundamental optical principles associated with long-baseline interferometry, with particular attention to light collection, optical path control, coherence preservation, beam combination, fringe detection and image reconstruction. It also discusses the roles of adaptive optics, optical fibres, integrated optical components, precision metrology and advanced photodetection in improving interferometric performance. Established facilities, including the Very Large Telescope Interferometer and the Center for High Angular Resolution Astronomy array, demonstrate the scientific capabilities of modern optical and near-infrared interferometry. Particular attention is given to the differences between radiofrequency VLBI and optical interferometry, especially in relation to atmospheric disturbances, coherence time, signal detection and baseline architecture. Recent developments in optical beam combiners and long-distance fibre-based interferometry indicate opportunities for future improvements in measurement precision and system integration. The review further identifies important engineering challenges associated with extending optical interferometry towards substantially longer baselines. The discussion establishes optical interferometry as an important complementary approach to conventional radio VLBI and highlights its potential contribution to future high-resolution astronomical observations.",
+      "summary": "Very-Long-Baseline Interferometry (VLBI) is an advanced astronomical observation technique that enables extremely high angular resolution through the coordinated operation of geographically separated telescopes. Recent developments in optical beam combiners and long-distance fibre-based interferometry indicate opportunities for future improvements in measurement precision and system integration.",
+      "authors": [
+        "Muhammad Arif Bin Jalil",
+        "Abubakar Sahabi"
+      ],
+      "published": "2026-11-30",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30T11:27:57+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "International Journal for Research in Applied Science and Engineering Technology",
+      "doi": "10.22214/ijraset.2026.85882",
+      "doi_url": "https://doi.org/10.22214/ijraset.2026.85882",
+      "url": "https://doi.org/10.22214/ijraset.2026.85882",
+      "pdf_url": "https://doi.org/10.22214/ijraset.2026.85882",
+      "openalex_id": "W7240551926",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "telescope_design"
+      ],
+      "scores": {
+        "telescope_design": 37.0
+      },
+      "matched": {
+        "telescope_design": [
+          "architecture",
+          "development",
+          "optics",
+          "instrumentation",
+          "interferometer",
+          "performance",
+          "radio astronomy",
+          "telescope",
+          "telescopes"
+        ]
+      },
+      "primary_topic": "telescope_design"
+    },
+    {
+      "id": "p_8d81faf7b144",
+      "title": "Tantalum-capped niobium superconducting resonators: high internal quality factor and temporal stability via surface passivation",
+      "abstract": "Superconducting coplanar waveguide resonators are essential components in quantum processors, where their internal quality factor ($$Q_{\\textrm{i}}$$) is relevant to qubit coherence and readout. In Nb devices, microwave losses at millikelvin temperatures are strongly influenced by two-level systems (TLS) associated with the complex NbO $$_x$$ surface oxide. To mitigate these losses, we investigate a surface-engineering approach in which Nb films are capped in situ with a thin Ta layer to suppress Nb $$_2$$ O $$_5$$ formation and replace the native NbO $$_x$$ interface with a Ta-based oxide. We fabricate Nb/Ta bilayer and reference Nb resonators on high-resistivity Si using identical DC sputtering and wet etching conditions, and characterize their performance at millikelvin temperatures. Fresh Ta-capped devices exhibit internal quality factors up to $$2.4 \\times 10^{6}$$ in the near-single-photon regime, with power dependence consistent with reduced TLS-related loss at the metal-air interface. A control Nb device fabricated under the same process shows comparatively lower $$Q_{\\textrm{TLS}}$$, consistent with the beneficial effect of the Ta capping layer. Furthermore, ageing tests performed on Nb/Ta resonators after six months reveal a moderate reduction in $$Q_{\\textrm{TLS}}$$ relative to their initial values, yet their TLS loss remains 1.6 times lower (median) than that of newly fabricated Nb-only devices. These results suggest that thin Ta capping reduces TLS loss in Nb resonators and that a substantial part of this advantage is retained after six months of storage, while remaining compatible with Nb-based fabrication workflows.",
+      "summary": "Superconducting coplanar waveguide resonators are essential components in quantum processors, where their internal quality factor ($$Q_{\\textrm{i}}$$) is relevant to qubit coherence and readout. Furthermore, ageing tests performed on Nb/Ta resonators after six months reveal a moderate reduction in $$Q_{\\textrm{TLS}}$$ relative to their initial values, yet their TLS loss remains 1.6 times lower (median) than that of newly fabricated Nb-only devices.",
+      "authors": [
+        "Anas Alkhazaleh",
+        "Juan Villegas",
+        "Florent Ravaux",
+        "Alexey Zharinov"
+      ],
+      "published": "2026-11-28",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30T11:27:57+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Scientific Reports",
+      "doi": "10.1038/s41598-026-81905-z",
+      "doi_url": "https://doi.org/10.1038/s41598-026-81905-z",
+      "url": "https://doi.org/10.1038/s41598-026-81905-z",
+      "pdf_url": "",
+      "openalex_id": "W7154160333",
+      "oa": true,
+      "type": "article",
+      "citations": 2,
+      "topics": [
+        "resonators",
+        "superconducting_materials"
+      ],
+      "scores": {
+        "resonators": 48.0,
+        "superconducting_materials": 26.0
+      },
+      "matched": {
+        "resonators": [
+          "coplanar",
+          "coplanar waveguide",
+          "microwave",
+          "quality factor",
+          "resonators",
+          "superconducting",
+          "superconducting resonators"
+        ],
+        "superconducting_materials": [
+          "films",
+          "niobium",
+          "superconducting",
+          "tantalum"
+        ]
+      },
+      "primary_topic": "resonators"
+    },
+    {
+      "id": "p_381e42a68f45",
+      "title": "Quantum fluctuations and the emergence of in-gap Higgs mode in superconductors",
+      "abstract": "We extend the well-established action of the Higgs mode in $s$-wave superconductors to include quantum fluctuations (QFs). We find that already one-loop quantum corrections to the Higgs propagator shift its eigenfrequency below the superconducting energy gap $2Δ$. Consequently, the Higgs mode appears as an undamped pole below the quasiparticle continuum, leading to drastically sharper experimental signatures. We demonstrate this by calculating two characteristic fingerprints of the Higgs mode, namely in Third Harmonic Generation (THG) and inelastic Raman scattering signals. More generally, gaps measured in $s$-wave superconductors with different experimental techniques (such as scanning tunneling microscope and Raman scattering) may be different due to fluctuation corrections. Since already arbitrarily weak QFs lead to the shift and to the new pole, our results shed some light on other amplitude modes even for systems with weak QFs, including charge density waves, (anti-) ferromagnets, or cold atom fermionic condensates.",
+      "summary": "We extend the well-established action of the Higgs mode in $s$-wave superconductors to include quantum fluctuations (QFs). Since already arbitrarily weak QFs lead to the shift and to the new pole, our results shed some light on other amplitude modes even for systems with weak QFs, including charge density waves, (anti-) ferromagnets, or cold atom fermionic condensates.",
+      "authors": [
+        "Sida Tian",
+        "Naoto Tsuji",
+        "Dirk Manske"
+      ],
+      "published": "2026-11-28",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30T11:27:57+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Physical Review Research",
+      "doi": "10.1103/grw9-8tjd",
+      "doi_url": "https://doi.org/10.1103/grw9-8tjd",
+      "url": "https://doi.org/10.1103/grw9-8tjd",
+      "pdf_url": "",
+      "openalex_id": "W7154687600",
+      "oa": true,
+      "type": "article",
+      "citations": 1,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 17.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "energy gap",
+          "quasiparticle",
+          "superconducting",
+          "superconductors"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_d0552410903c",
+      "title": "Interstellar Cloud and Core Morphologies: A Minimum-Hypothesis Gravitational Reassessment in the Era of Herschel, Planck, and ALMA",
+      "abstract": "We revisit the minimum-hypothesis model proposed by Fleck (1992), in which the observed nonspherical shapes of self-gravitating molecular clouds and dense cores are governed primarily by their own anisotropic gravitational fields, and test its predictions against modern multi-wavelength observations from Herschel, Planck, Gaia, and the Atacama Large Millimeter/submillimeter Array (ALMA). Contemporary submillimeter continuum surveys and three-dimensional dust extinction reconstructions confirm that molecular clouds and prestellar cores rarely exhibit spherical symmetry, instead displaying projected axial ratios clustering around ⟨p⟩ ≃ 0.5 alongside ubiquitous filamentary networks. Assuming quasi-hydrostatic balance along the minor axis/axes against thermal and nonthermal turbulent pressures, anisotropic self-gravity predicts mean intrinsic axial ratios of ⟨qo⟩ ≃ ⟨qp⟩ ≃ 0.3 for turbulent molecular clouds and q ≃ 0.2 for thermally supported dense cores. While Planck dust polarization and Herschel Gould Belt observations underscore the role of large-scale magnetic fields and supersonic turbulence in assembling parent filaments, purely gravitational amplification of initial asphericities remains a robust, scale-free mechanism capable of driving the flattening and elongation of dynamically evolving, sub-virial or quasi-virialized clumps and cores prior to fragmentation.",
+      "summary": "We revisit the minimum-hypothesis model proposed by Fleck (1992), in which the observed nonspherical shapes of self-gravitating molecular clouds and dense cores are governed primarily by their own anisotropic gravitational fields, and test its predictions against modern multi-wavelength observations from Herschel, Planck, Gaia, and the Atacama Large Millimeter/submillimeter Array (ALMA). Contemporary submillimeter continuum surveys and three-dimensional…",
+      "authors": [
+        "Hideyuki Kamaya"
+      ],
+      "published": "2026-11-28",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30T11:27:57+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.24625752",
+      "doi_url": "https://doi.org/10.5281/zenodo.24625752",
+      "url": "https://doi.org/10.5281/zenodo.24625752",
+      "pdf_url": "",
+      "openalex_id": "W7240530280",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "submm",
+        "molecular"
+      ],
+      "scores": {
+        "submm": 30.0,
+        "molecular": 36.0
+      },
+      "matched": {
+        "submm": [
+          "alma",
+          "dust",
+          "herschel",
+          "interstellar",
+          "millimeter",
+          "observations",
+          "submillimeter"
+        ],
+        "molecular": [
+          "alma",
+          "dense cores",
+          "dust polarization",
+          "magnetic",
+          "magnetic fields",
+          "molecular clouds",
+          "planck",
+          "polarization",
+          "turbulence"
+        ]
+      },
+      "primary_topic": "molecular"
+    },
+    {
+      "id": "p_2f5fa75320d2",
+      "title": "Data repository of the paper \"Quantum displacement sensing with a superconducting microwave cavity containing more than 1000 thermal photons\"",
+      "abstract": "This data repository contains the information necessary to reproduce the main results of the paper “Quantum displacement sensing with a superconducting microwave cavity containing more than 1000 thermal photons”. The repository contains both the data required to generate the figures of the main manuscript and the supplemental material, as well as source code for running the experiments and simulations presented in the paper. There are two main folders: simulation_code (which consists of the training code and the baseline simulations) and experiment_code (which covers the experimental code). The corresponding requirements for running them are in the zipped folder. The data folder contains all simulation and experimental raw and processed data generated. The figures folder contains all the plots presented in the manuscript.",
+      "summary": "This data repository contains the information necessary to reproduce the main results of the paper “Quantum displacement sensing with a superconducting microwave cavity containing more than 1000 thermal photons”. The repository contains both the data required to generate the figures of the main manuscript and the supplemental material, as well as source code for running the experiments and simulations presented in the paper.",
+      "authors": [
+        "Sridhar Prabhu",
+        "Saeed A. Khan",
+        "Mandar M. Sohoni",
+        "Ishaan Kannan",
+        "Xingrui Song",
+        "Mathieu Ouellet",
+        "Ryotatsu Yanagimoto",
+        "Saswata Roy",
+        "Alen Senanian",
+        "Jordan S. Cotler",
+        "Valla Fatemi",
+        "Peter L. McMahon"
+      ],
+      "published": "2026-11-28",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30T11:27:57+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.24617924",
+      "doi_url": "https://doi.org/10.5281/zenodo.24617924",
+      "url": "https://doi.org/10.5281/zenodo.24617924",
+      "pdf_url": "",
+      "openalex_id": "W7240548790",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "resonators"
+      ],
+      "scores": {
+        "resonators": 20.0
+      },
+      "matched": {
+        "resonators": [
+          "cavity",
+          "microwave",
+          "superconducting"
+        ]
+      },
+      "primary_topic": "resonators"
+    },
+    {
+      "id": "p_bdc8fea97b53",
+      "title": "Coupling Non-Equilibrium Interface Chemistry with Multiphase Interstellar Flow Dynamics: An Extension of the SKS Model in the JWST and ALMA Er",
+      "abstract": "The multiphase interstellar flow model formulated by Shaviv, Kamaya, and Schcekinov (SKS model) in the late 1990s altered our understanding of the interstellar medium (ISM) by replacing classical static pressure-equilibrium assumptions with a dynamic fluid framework driven by non-linear thermal instabilities, phase transitions (evaporation/condensation), and 'void waves.' While this hydrodynamic framework elegantly explained the origin of supersonic velocity dispersions within cold clouds, its formulation originally treated the chemical state of the gas in local thermodynamic or chemical equilibrium. Recent high-resolution spectroscopic observations from the James Webb Space Telescope (JWST) and the Atacama Large Millimeter/submillimeter Array (ALMA) have revealed significant over-abundances of endothermic molecular ions (e.g., CH+, OH+) at the boundaries between the Warm Neutral Medium (WNM) and the Cold Neutral Medium (CNM). In this work, we present a formal extension of the Kamaya model by self-consistently coupling 1D/2D compressible hydrodynamics with a time-dependent, non-equilibrium astrochemical network across phase boundaries. We find that the dynamic advection timescale of gas transitioning through the sharp thermal interfaces is substantially shorter than the chemical relaxation timescale. This mismatch leads to the injection of unrelaxed atomic ions into dense regions and drives massive endothermic reaction loops. Our results successfully replicate the observed spatial distribution and column densities of CH+ without requiring fine-tuned turbulent dissipation parameters, affirming that phase-boundary hydrodynamics inherently dictate the chemical architecture of the ISM.",
+      "summary": "The multiphase interstellar flow model formulated by Shaviv, Kamaya, and Schcekinov (SKS model) in the late 1990s altered our understanding of the interstellar medium (ISM) by replacing classical static pressure-equilibrium assumptions with a dynamic fluid framework driven by non-linear thermal instabilities, phase transitions (evaporation/condensation), and 'void waves.' While this hydrodynamic framework elegantly explained the origin of supersonic…",
+      "authors": [
+        "Hideyuki Kamaya"
+      ],
+      "published": "2026-11-28",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30T11:27:57+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.24625630",
+      "doi_url": "https://doi.org/10.5281/zenodo.24625630",
+      "url": "https://doi.org/10.5281/zenodo.24625630",
+      "pdf_url": "",
+      "openalex_id": "W7240544055",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "submm",
+        "telescope_design"
+      ],
+      "scores": {
+        "submm": 27.0,
+        "telescope_design": 19.0
+      },
+      "matched": {
+        "submm": [
+          "submillimeter",
+          "millimeter",
+          "alma",
+          "interstellar",
+          "ism",
+          "observations",
+          "telescope"
+        ],
+        "telescope_design": [
+          "architecture",
+          "alma",
+          "millimeter",
+          "submillimeter",
+          "telescope"
+        ]
+      },
+      "primary_topic": "submm"
+    },
+    {
+      "id": "p_a55f4e07f598",
+      "title": "Modelled properties of the nitrogen-based electride superconductor Nb 5 Ir 3 N under pressure",
+      "abstract": "The discovery and study of superconducting electrides have opened new avenues in condensed matter physics, driven by their intriguing multifunctionality. This work investigates the ternary nitride superconductor Nb5Ir3N under pressures ranging from 0 to 20 GPa via the density functional theory. Estimated structural parameters agree well with the available data, confirming their reliability and supporting the validity of the analysis. Well-converged Birch-Murnaghan equations of state and negative formation enthalpy, together with evaluated elastic constants and phonon spectra, confirm the stability of Nb5Ir3N over the entire pressure range. Pressure-dependent elastic parameters are investigated. The compound is categorized as ductile. Elastic anisotropy factors indicate that Nb5Ir3N remains anisotropic, with the degree of anisotropy decreasing as pressure increases. Electronic band structure and density of states are calculated with and without spin-orbit coupling to investigate its influence on the band structure. Calculated optical response reveals substantial intraband contributions in the low-energy region, intense ultraviolet absorption, and strong reflectivity. Pressure-induced superconducting features are discussed qualitatively. A subtle pressure-dependent increase in the Debye temperature, Coulomb pseudopotential, and phonon spectrum, along with a decrease in the density of states at the Fermi level, contributes to the reduction in the electron-phonon coupling constant and the superconducting transition temperature of Nb5Ir3N.",
+      "summary": "The discovery and study of superconducting electrides have opened new avenues in condensed matter physics, driven by their intriguing multifunctionality. Calculated optical response reveals substantial intraband contributions in the low-energy region, intense ultraviolet absorption, and strong reflectivity.",
+      "authors": [
+        "M.A.H. Shah",
+        "J. H. Abir",
+        "S. H. Naqib"
+      ],
+      "published": "2026-11-27",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30T11:27:57+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "RSC Advances",
+      "doi": "10.1039/d6ra09060e",
+      "doi_url": "https://doi.org/10.1039/d6ra09060e",
+      "url": "https://doi.org/10.1039/d6ra09060e",
+      "pdf_url": "https://pubs.rsc.org/ra/article-pdf/doi/10.1039/d6ra09060e/15162395/d6ra09060e.pdf",
+      "openalex_id": "W7213529790",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 17.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "compound",
+          "superconducting",
+          "superconductor",
+          "transition temperature"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_33cb98b2e329",
+      "title": "Effective models of topological vortices - line tension, reconnection and linking, from superfluids to nuclei",
+      "abstract": "Quantised vortex lines appear in superfluid helium, superconductors, liquid crystals, plasmas, the flux tubes of quantum chromodynamics and cosmology. This paper collects what is established about them and assembles it into a modular effective model of lines: tension (or none, for phase singularities of a coherent wave), coupling to the bulk, endings on charges, reconnection, conserved linking, breaking of confined lines, and a quantum layer of superposed regroupings. Line energies span about 60 orders of magnitude, each an energy density times a core area, checked independently for niobium and compared with measured line energies of helium, nematics, niobium and the QCD flux tube. Five conditional lemmas follow, each with its assumptions, including a bound on uncompensated links between bound electrons below 2.4e-13 eV/nm from helium Rydberg series. Applications cover nuclei, hadronisation, Cooper pairs and plasmas; a final section relates the model to the liquid-crystal field models of particles (Landau-de Gennes-Skyrme, LdGS) and to native calculations, and a test matrix lists observables and falsifiers. Contributions of the author and AI collaborators are summarised in the paper.",
+      "summary": "Quantised vortex lines appear in superfluid helium, superconductors, liquid crystals, plasmas, the flux tubes of quantum chromodynamics and cosmology. Line energies span about 60 orders of magnitude, each an energy density times a core area, checked independently for niobium and compared with measured line energies of helium, nematics, niobium and the QCD flux tube.",
+      "authors": [
+        "Jarek Duda"
+      ],
+      "published": "2026-11-27",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30T11:27:57+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.24584652",
+      "doi_url": "https://doi.org/10.5281/zenodo.24584652",
+      "url": "https://doi.org/10.5281/zenodo.24584652",
+      "pdf_url": "",
+      "openalex_id": "W7240235139",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 15.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "crystal",
+          "crystals",
+          "niobium",
+          "superconductors"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
       "id": "p_711be39cb9dc",
       "title": "Microstrip Patch Antenna Design for 5 G Networks using Temporal Multi-Graph Convolutional Neural Networks",
       "abstract": "Antenna technology for wireless networks is evolving to fulfill the demands of new applications, including 5G mobile networks. The effectiveness of millimeter-wave 5 G radio networks relies on efficient communication to reduce transmission delays, minimize inter-cell interference, and enhance security. A Microstrip Patch Antenna design for 5G Networks using Temporal Channel Reconfiguration Multi-Graph Convolutional Neural Networks (PAD-5G-TCRMCNN) is proposed. Initially, two different substrates are used: Rogers RT5880 and FR-4. The antennas are processed using Computer Simulation Technology (CST) software for antenna design and simulation. Then, TCRMCNN is utilized to design antenna parameters, like return loss, bandwidth, and voltage standing wave ratio, which are subsequently employed to design the microstrip patch antenna (MPA). Then, the proposed PAD-5G-TCRMCNN method is implemented, and the performance metrics, such as Return Loss, Bandwidth, Gain, Directivity, Efficiency, RMSE, and VSWR are analyzed. The performance of the proposed PAD-5G-TCRMCNN framework is evaluated using return loss, bandwidth, gain, directivity, radiation efficiency, VSWR, and prediction error. The obtained results demonstrate the electromagnetic performance of the proposed antenna configurations at the target operating frequency of 28 GHz. Published antenna designs are discussed only as literature benchmarks because differences in substrate properties, antenna dimensions, geometrical configurations, and simulation or measurement conditions prevent direct percentage-based performance comparison.",
@@ -91,7 +465,7 @@
       ],
       "published": "2026-11-27",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -112,9 +486,9 @@
       },
       "matched": {
         "telescope_design": [
-          "design",
           "antenna",
           "antennas",
+          "design",
           "millimeter",
           "performance"
         ]
@@ -151,7 +525,7 @@
       ],
       "published": "2026-11-27",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -182,6 +556,55 @@
       "primary_topic": "submm"
     },
     {
+      "id": "p_38e4851004a4",
+      "title": "Can integrated photometry and large-scale environment constrain the formation of polar rings in galaxies?",
+      "abstract": "Polar-ring galaxies (PRGs) contain structures rotating in strongly misaligned planes that may form through mergers, tidal accretion, or filamentary gas supply. We test whether integrated photometry and present-day environments constrain these pathways. We fit two-component star-formation histories to GALEX, SDSS, and WISE photometry of nine PRGs with CIGALE and characterize their environments using Voronoi tessellation and DisPerSE applied to SDSS spectroscopic galaxies. For seven targets at $z \\geq 0.02$, we test 12 combinations of reconstruction scale and persistence threshold. Filament assignments account for reconstruction variability, filament widths inferred from galaxy-density profiles, and estimated halo virial radii. Star-formation rates span 0.014 to 0.944 solar masses per year. Bayesian estimates of the secondary star-formation decline timescale, $τ_2$, span 1.23 to 1.86 Gyr, with uncertainties of 1.21 to 1.41 Gyr and strongly overlapping intervals. The lack of far-infrared coverage of the dust-emission peak limits constraints on obscured star formation. SPRC056 is robustly filament-associated, SPRC260 lies in a transition regime, and SPRC027, UGC7576, and UGC7388 are robustly filament-distant. SPRC069 is sensitive to the reconstruction, while SPRC179 remains distant in every configuration but fails the formal spine-stability criterion. The data do not establish a relation between $τ_2$ and filament proximity. The reconstructed environments identify systems where filamentary supply is geometrically plausible at the observed epoch, but the integrated photometry cannot distinguish the formation pathways. Spatially resolved stellar-population and gas-kinematic measurements of the ring and host are needed to connect them to the inferred environment.",
+      "summary": "Polar-ring galaxies (PRGs) contain structures rotating in strongly misaligned planes that may form through mergers, tidal accretion, or filamentary gas supply. We test whether integrated photometry and present-day environments constrain these pathways.",
+      "authors": [
+        "O. V. Kompaniiets",
+        "O. S. Pastoven",
+        "D. V. Dobrycheva",
+        "O. O. Hetmantsev",
+        "I. B. Vavilova",
+        "I. O. Izviekova",
+        "M. Yu. Vasylenko"
+      ],
+      "published": "2026-11-26",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30T11:27:57+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · astro-ph.GA",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2611.36005v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.36005v1",
+      "arxiv_id": "2611.36005",
+      "arxiv_url": "https://arxiv.org/abs/2611.36005v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "submm"
+      ],
+      "scores": {
+        "submm": 16.0
+      },
+      "matched": {
+        "submm": [
+          "far infrared",
+          "far-infrared",
+          "star formation",
+          "dust",
+          "galaxies",
+          "galaxy"
+        ]
+      },
+      "primary_topic": "submm"
+    },
+    {
       "id": "p_5a15765ed5ec",
       "title": "TiO 2 -PMMA Composite Films With Controlled Permittivity and Thickness for Antireflection Coatings on High-Permittivity Surfaces",
       "abstract": "High reflection losses at interfaces of air and materials of high dielectric permittivity limit the performance of millimeter-wave (mmWave) and sub-terahertz (sub-THz) devices. Inspired by quarter-wave antireflective (AR) coatings applied in optical components, here we explore the feasibility of such matching layers to be used in mmWave frequencies important for future sixth-generation (6G) telecommunication. In our efforts, we demonstrate that uniform coatings of composites of TiO 2 nanoparticles and polymethyl methacrylate (PMMA) having engineered permittivity and thickness that are applied on surfaces of Si wafers and polycrystalline Al 2 O 3 substrates can substantially suppress Fresnel reflections, hence improving their transmittance up to ~90% (for Si) and ~85% (for Al 2 O 3) at 400 GHz in good agreement with finite-element simulations. We also show that the attenuation ratio and definition of the stop band of a dual split-ring resonator (DSRR) filter array designed and implemented for 300 GHz on Al 2 O 3 substrate can be significantly improved with the use of quarter-wave coatings due to reduced reflection losses in the upper tail of the band at around 400 GHz.",
@@ -201,7 +624,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -253,7 +676,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -304,7 +727,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -342,7 +765,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -363,14 +786,14 @@
       },
       "matched": {
         "telescope_design": [
-          "design",
-          "developed",
-          "prototype",
           "antenna",
           "antennas",
+          "design",
+          "developed",
           "millimeter",
           "mm-wave",
-          "performance"
+          "performance",
+          "prototype"
         ]
       },
       "primary_topic": "telescope_design"
@@ -387,7 +810,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -437,7 +860,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -481,7 +904,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -523,7 +946,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -568,7 +991,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -607,7 +1030,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -648,7 +1071,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -693,7 +1116,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -742,7 +1165,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -783,7 +1206,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -910,6 +1333,99 @@
       "primary_topic": "resonators"
     },
     {
+      "id": "p_b1f2c3df1d44",
+      "title": "CCAT: LED mapping of the 850 GHz instrument module for Prime-Cam on FYST",
+      "abstract": "The 850 GHz instrument module for Prime-Cam on the Fred Young Submillimeter Telescope (FYST) utilizes large-format arrays of superconducting microwave kinetic inductance detectors (MKIDs) to enable high-density submillimeter surveys. However, fabrication-induced variations introduce resonant frequency scatter and spectral collisions, degrading readout fidelity and detector yield. This work presents the design, implementation, and characterization of a cryogenic, Charlieplexed LED mapping system developed as a fully engineered subsystem to systematically associate measured resonator frequencies with their physical positions on the array. Tested at 100 mK, the automated mapping methodology demonstrates high robustness, achieving a 99.7\\% tracking yield by successfully mapping 11,576 out of 11,608 designed resonators across 11 active networks. The array exhibited a mean fractional frequency scatter of $3.43\\pm0.92\\%$, revealing macroscopic geometric gradients and fabrication artifacts across the focal plane. The mapping algorithm successfully resolved resonator-pixel coordinates, even under conditions of spectral overlap or localized LED failure, by leveraging optical spillover from adjacent pixels. Spatial variations in the coupling quality factor ($Q_c$) were also characterized, tracking an alternating-row pattern introduced by feedline routing asymmetries. These high-fidelity spatial-frequency maps provide the critical empirical baseline required for a post-fabrication lithographic capacitor trimming pipeline to eliminate frequency collisions and maximize final detector yield.",
+      "summary": "The 850 GHz instrument module for Prime-Cam on the Fred Young Submillimeter Telescope (FYST) utilizes large-format arrays of superconducting microwave kinetic inductance detectors (MKIDs) to enable high-density submillimeter surveys. Tested at 100 mK, the automated mapping methodology demonstrates high robustness, achieving a 99.7\\% tracking yield by successfully mapping 11,576 out of 11,608 designed resonators across 11 active networks.",
+      "authors": [
+        "James R. Burgoyne",
+        "Jonah J. Lee",
+        "Jordan D. Wheeler",
+        "Jason E. Austermann",
+        "James A. Beall",
+        "Scott C. Chapman",
+        "Anthony I. Huber",
+        "Johannes Hubmayr",
+        "Matthew Koc",
+        "Joel Ullom",
+        "Anna K. Vaskuri",
+        "Michael R. Vissers",
+        "Ruixuan",
+        "Xie",
+        "the CCAT collaboration"
+      ],
+      "published": "2026-11-25",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30T11:27:57+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "Proc. SPIE 14156, Millimeter, Submillimeter, and Far-Infrared Detectors and Instrumentation for Astronomy XIII, 141561G (2026)",
+      "journal_ref": "Proc. SPIE 14156, Millimeter, Submillimeter, and Far-Infrared Detectors and Instrumentation for Astronomy XIII, 141561G (2026)",
+      "doi": "10.1117/12.3104056",
+      "doi_url": "https://doi.org/10.1117/12.3104056",
+      "url": "https://arxiv.org/abs/2611.35296v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35296v1",
+      "arxiv_id": "2611.35296",
+      "arxiv_url": "https://arxiv.org/abs/2611.35296v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "mkid",
+        "submm",
+        "resonators",
+        "telescope_design"
+      ],
+      "scores": {
+        "mkid": 49.0,
+        "submm": 16.0,
+        "resonators": 31.0,
+        "telescope_design": 41.0
+      },
+      "matched": {
+        "mkid": [
+          "cryogenic",
+          "focal plane",
+          "kinetic inductance",
+          "kinetic inductance detectors",
+          "microwave kinetic inductance detectors",
+          "mkids",
+          "readout",
+          "resonator",
+          "resonators",
+          "submillimeter"
+        ],
+        "submm": [
+          "ccat",
+          "submillimeter",
+          "telescope"
+        ],
+        "resonators": [
+          "ghz",
+          "kinetic inductance",
+          "microwave",
+          "mkids",
+          "quality factor",
+          "resonator",
+          "resonators",
+          "superconducting"
+        ],
+        "telescope_design": [
+          "850 ghz",
+          "ccat",
+          "design",
+          "designed",
+          "developed",
+          "focal plane",
+          "instrument",
+          "submillimeter",
+          "telescope"
+        ]
+      },
+      "primary_topic": "mkid"
+    },
+    {
       "id": "p_559575d6b580",
       "title": "Multigap and Multisymmetric Superconductivity in the Heavy-Fermion Metal PrOs4Sb12",
       "abstract": "The filled skutterudite compound PrOs4Sb12 is one of the few heavy-fermion superconductors that demonstrate time-reversal symmetry breaking below their critical temperature. However, various measurements suggest a fully gapped structure rather than the presence of nodal quasiparticles. Interestingly, a general symmetry-based analysis of superconducting gap nodes led to the conclusion that PrOs4Sb12 can host chiral superconductivity. The underlying gap structure is further complicated by the multiband effects. Based on a comprehensive study of the temperature dependence of the lower critical field, a multiband and multisymmetric scenario has been proposed, in which the superconducting condensate is composed of a sign-changing smaller gap and a large isotropic s-wave gap. This suggests that the focus should be on the properties within the deep superconducting state, where the effects of putative chiral superconductivity could be dominant.",
@@ -919,7 +1435,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -943,8 +1459,8 @@
           "compound",
           "critical temperature",
           "quasiparticles",
-          "superconducting gap",
           "superconducting",
+          "superconducting gap",
           "superconductivity",
           "superconductors"
         ]
@@ -961,7 +1477,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1001,7 +1517,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1040,7 +1556,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1080,7 +1596,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1127,7 +1643,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1179,7 +1695,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1218,7 +1734,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1263,7 +1779,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1303,7 +1819,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1358,7 +1874,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1402,7 +1918,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1440,7 +1956,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1487,7 +2003,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1525,7 +2041,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1566,7 +2082,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1613,7 +2129,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1701,7 +2217,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1850,7 +2366,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1891,7 +2407,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1943,7 +2459,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2036,7 +2552,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2092,7 +2608,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2142,7 +2658,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2210,7 +2726,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2253,7 +2769,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2366,7 +2882,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2414,7 +2930,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2457,7 +2973,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2503,7 +3019,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2545,7 +3061,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2584,7 +3100,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2626,7 +3142,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2675,7 +3191,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2732,7 +3248,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2781,7 +3297,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2870,7 +3386,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2939,7 +3455,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2987,7 +3503,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3025,7 +3541,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3064,7 +3580,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3102,7 +3618,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3151,7 +3667,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3190,7 +3706,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3245,7 +3761,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3301,7 +3817,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3342,7 +3858,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3395,7 +3911,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3444,7 +3960,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3522,7 +4038,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3592,7 +4108,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3640,7 +4156,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -9283,7 +9799,7 @@
       ],
       "published": "2026-11-16",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -13507,7 +14023,7 @@
       ],
       "published": "2026-11-05",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -14103,7 +14619,7 @@
       ],
       "published": "2026-11-03",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-11-29T11:03:38+08:00",
+      "last_seen": "2026-11-30T11:27:57+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"

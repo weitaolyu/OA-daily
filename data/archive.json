@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T11:27:57+08:00",
-    "generated_label": "2026-11-30 11:27",
-    "today": "2026-11-30",
+    "generated_at": "2026-12-01T18:57:06+08:00",
+    "generated_label": "2026-12-01 18:57",
+    "today": "2026-12-01",
     "timezone_label": "UTC+8",
     "lookback_days": 7,
     "archive_days": 60,
-    "paper_count": 452,
-    "new_count": 10,
-    "digest_url": "digests/2026-11-30.md",
+    "paper_count": 486,
+    "new_count": 34,
+    "digest_url": "digests/2026-12-01.md",
     "archive_url": "digests/index.md"
   },
   "topics": [
@@ -79,6 +79,919 @@
   ],
   "papers": [
     {
+      "id": "p_18c3aacc7d0e",
+      "title": "Superfluid Stiffness and the BKT Transition Temperature in Models for Cuprate Superconductors",
+      "abstract": "The superconducting transition temperature of the cuprates reflects an interplay between pairing strength and phase stiffness. We compute the doping- and temperature-dependent superfluid stiffness of the two-dimensional Hubbard model using cellular dynamical mean-field theory on a $2\\times2$ plaquette. We use the impurity natural orbitals renormalization group (iNORG) impurity solver at zero temperature and the bold hybridization quantum Monte Carlo (BHQMC) impurity solver at finite temperature. The self-consistent iNORG calculations at zero temperature establish that a gauge-covariant twist of the self-energy, which incorporates vertex corrections beyond the bubble approximation, reproduces the superfluid stiffness to within a few percent. For cuprate-relevant parameters, the calculated stiffness has the experimentally observed order of magnitude and doping dependence, and increases with hole doping while the superconducting gap decreases. Combining the microscopic stiffness with the BKT universal-jump criterion yields a superconducting dome in which the underdoped regime is limited by low phase stiffness, while the overdoped regime is limited by the weakening of superconductivity. The resulting maximum transition scale occurs near optimal doping and lies in the experimentally relevant range for cuprate superconductors.",
+      "summary": "The superconducting transition temperature of the cuprates reflects an interplay between pairing strength and phase stiffness. We compute the doping- and temperature-dependent superfluid stiffness of the two-dimensional Hubbard model using cellular dynamical mean-field theory on a $2\\times2$ plaquette.",
+      "authors": [
+        "Yueyi Wang",
+        "Jiaming Wang",
+        "P\\\"aivi T\\\"orm\\\"a",
+        "Kristjan Haule"
+      ],
+      "published": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · cond-mat.supr-con",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2611.39040",
+      "pdf_url": "https://arxiv.org/pdf/2611.39040",
+      "arxiv_id": "2611.39040",
+      "arxiv_url": "https://arxiv.org/abs/2611.39040",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 24.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "superconducting gap",
+          "transition temperature",
+          "superconducting",
+          "superconductivity",
+          "superconductors"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_9f9b7fdae9b2",
+      "title": "Nonreciprocal noise of superconducting fluctuations",
+      "abstract": "Current noise carries information about the stochastic dynamics of collective degrees of freedom that is not contained in linear transport coefficients. Here we formulate the theory of nonequilibrium noise in noncentrosymmetric superconductors in the fluctuation-dominated regime above the critical temperature. The theory is based on the stochastic time-dependent Ginzburg-Landau equation derived microscopically for such systems. Its relaxation rate and Langevin forces contain kinetic Lifshitz invariants. These are the dynamical counterparts of the Lifshitz invariants of the free energy, which determine the spectrum of fluctuating Cooper pairs. We show that the height of the Josephson noise peak of a voltage-biased tunnel junction depends on the helical wave vector of the pairing state, that the paraconductivity current noise of a current-carrying film is nonreciprocal, and that the odd part of the noise power obeys a nonlinear fluctuation relation with the magnetochiral-anisotropy current. We also find that the third cumulant of the fluctuation current is finite in equilibrium. It is odd in the magnetic field and is determined by the same invariants. We derive the equilibrium counting statistics of the fluctuation current. These effects can be studied by noise spectroscopy and nanoscale magnetometry of two-dimensional noncentrosymmetric superconductors.",
+      "summary": "Current noise carries information about the stochastic dynamics of collective degrees of freedom that is not contained in linear transport coefficients. We show that the height of the Josephson noise peak of a voltage-biased tunnel junction depends on the helical wave vector of the pairing state, that the paraconductivity current noise of a current-carrying film is nonreciprocal, and that the odd part of the noise power obeys a nonlinear fluctuation…",
+      "authors": [
+        "Alex Levchenko"
+      ],
+      "published": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · cond-mat.supr-con",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2611.38419",
+      "pdf_url": "https://arxiv.org/pdf/2611.38419",
+      "arxiv_id": "2611.38419",
+      "arxiv_url": "https://arxiv.org/abs/2611.38419",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 17.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "critical temperature",
+          "film",
+          "superconducting",
+          "superconductors"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_1cf87f558a25",
+      "title": "Interplay between superconductivity and magnetization in strongly coupled disordered SF junctions",
+      "abstract": "We investigate the superconducting proximity effect in a disordered heterostructure consisting of a bulk superconductor and a thin ferromagnetic layer. Cooper pairs penetrating into the ferromagnet reduce its magnetic stiffness and can drive a transition to a spatially nonuniform magnetic state. Using the semiclassical formalism, we account for the spatial variations of superconducting correlations and determine the effective ferromagnetic stiffness of the SF bilayer. We also argue that the system undergoes a continuous phase transition from the uniform into the helical magnetic state and construct the full phase diagram at arbitrary temperatures. We have solved the general problem numerically and also obtained a number of analytical results in the limits of weak and strong ferromagnets for the equilibrium wave vector of the emergent helical magnetic state.",
+      "summary": "We investigate the superconducting proximity effect in a disordered heterostructure consisting of a bulk superconductor and a thin ferromagnetic layer. We have solved the general problem numerically and also obtained a number of analytical results in the limits of weak and strong ferromagnets for the equilibrium wave vector of the emergent helical magnetic state.",
+      "authors": [
+        "A. V. Levin",
+        "P. M. Ostrovsky"
+      ],
+      "published": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · cond-mat.dis-nn",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2611.38226",
+      "pdf_url": "https://arxiv.org/pdf/2611.38226",
+      "arxiv_id": "2611.38226",
+      "arxiv_url": "https://arxiv.org/abs/2611.38226",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 16.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "proximity effect",
+          "superconducting",
+          "superconductivity",
+          "superconductor"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_8696e333f71f",
+      "title": "High-gain and broadband 1×4 rectangular microstrip antenna array for 28 GHz 5G applications",
+      "abstract": "Millimeter-wave (mmWave) communication systems at 28 GHz are key to fifth generation (5G) networks due to their high bandwidth and data rates. However, mmWave signals suffer from severe propagation losses, which demand antenna systems capable of providing high gain while maintaining a broad impedance bandwidth. This work presents a compact four-element rectangular microstrip antenna array fabricated on a Rogers RT5880 substrate (er=2.2, thickness=0.45 mm, and tan d=0.0009), designed to operate at 28 GHz. The antenna achieves approximately 14 dBi gain and an impedance bandwidth close to 1 GHz. Radiation patterns demonstrate stable directional performance and high efficiency. The results obtained highlight the suitability of the proposed antenna array as a compact and efficient solution for 5G mobile terminals and small-scale base station applications.",
+      "summary": "Millimeter-wave (mmWave) communication systems at 28 GHz are key to fifth generation (5G) networks due to their high bandwidth and data rates. The results obtained highlight the suitability of the proposed antenna array as a compact and efficient solution for 5G mobile terminals and small-scale base station applications.",
+      "authors": [
+        "Ghizlane Mounir",
+        "Jamal El Abbadi"
+      ],
+      "published": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Bulletin of Electrical Engineering and Informatics",
+      "doi": "10.11591/eei.v15i6.12034",
+      "doi_url": "https://doi.org/10.11591/eei.v15i6.12034",
+      "url": "https://doi.org/10.11591/eei.v15i6.12034",
+      "pdf_url": "https://beei.org/index.php/EEI/article/download/12034/5149",
+      "openalex_id": "W7236706490",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "telescope_design"
+      ],
+      "scores": {
+        "telescope_design": 20.0
+      },
+      "matched": {
+        "telescope_design": [
+          "designed",
+          "antenna",
+          "millimeter",
+          "mmwave",
+          "performance"
+        ]
+      },
+      "primary_topic": "telescope_design"
+    },
+    {
+      "id": "p_21f4f5911ab0",
+      "title": "Energy injection versus scaling symmetry as solutions to the Hubble tension after ACT DR6 and DESI DR2",
+      "abstract": "We test two ways to raise the Hubble constant inferred from the cosmic microwave background, energy injection before recombination and a scaling symmetry of the cosmological observables, using Planck, ACT DR6, CMB lensing, DESI DR2 baryon acoustic oscillations and Pantheon+ supernovae, with and without the SH0ES calibration. Without SH0ES, minimal thermo-coupled early dark energy gives H_0=69.2\\kms at its best fit; at H_0=71\\kms its effective $\\chi^2$ lies $16.2$ above the \\LCDM{} minimum, while axion-like early dark energy lies $8.7$ below it. Planck polarization at $200\\le\\ell<400$ accounts for most of the penalty in the thermo-coupled model. The scaling symmetry, realized with a mirror dark sector and correlated changes in the fine-structure constant $\\alpha$ and the electron mass, admits fits at H_0\\simeq72--75\\kms after refitting the cosmological parameters. At the scaling benchmark $\\lambda=1.077$, the synchronous and exact-copy dark-atom models give a cosmic age of $12.75$\\,Gyr. Relative to \\LCDM{}, their effective $\\chi^2$ changes by $-1.7$ and $-3.3$ without SH0ES, and by $-31.4$ and $-33.0$ with SH0ES. For a thermal mirror sector present during nucleosynthesis at this benchmark, the best-fit change in $\\alpha$ is $-2.43\\%$ when only $\\alpha$ varies and $-3.65\\%$ at fixed hydrogen binding energy, for our baseline inputs. Both shifts have the opposite sign to the recombination shift. Electron--positron annihilation can drive the latter through a scalar field. Equivalence-principle tests then require a switch of the coupling, here a second field. In this two-field example the origin of the damping remains open, as does the origin of the mirror baryon asymmetry if the sector is produced after nucleosynthesis. The data thus do not exclude the scaling symmetry, but a complete model that realizes it is still missing.",
+      "summary": "We test two ways to raise the Hubble constant inferred from the cosmic microwave background, energy injection before recombination and a scaling symmetry of the cosmological observables, using Planck, ACT DR6, CMB lensing, DESI DR2 baryon acoustic oscillations and Pantheon+ supernovae, with and without the SH0ES calibration. Without SH0ES, minimal thermo-coupled early dark energy gives H_0=69.2\\kms at its best fit; at H_0=71\\kms its effective $\\chi^2$…",
+      "authors": [
+        "Asantha Cooray",
+        "Alessandro Melchiorri"
+      ],
+      "published": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · astro-ph.CO",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2611.38373",
+      "pdf_url": "https://arxiv.org/pdf/2611.38373",
+      "arxiv_id": "2611.38373",
+      "arxiv_url": "https://arxiv.org/abs/2611.38373",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "submm_optics"
+      ],
+      "scores": {
+        "submm_optics": 12.0
+      },
+      "matched": {
+        "submm_optics": [
+          "cmb",
+          "cosmic microwave background",
+          "mirror"
+        ]
+      },
+      "primary_topic": "submm_optics"
+    },
+    {
+      "id": "p_dc022b5c8450",
+      "title": "A long-lived millimietre flare and quiescent variability of the planet-host M-dwarf star AU Microscopii at 2 mm with ALMA",
+      "abstract": "We assess how variable the young planet-host M-dwarf AU Microscopii is at 3 mm, and ask whether its variability can affect photometry of the debris belt. We use 7.8 h of archival ALMA Band 3 (106 GHz) observations from 2025 January-June. Visibility fits to six quiescent May-June epochs give a mean stellar flux density of 0.28 +/- 0.02 mJy, about twenty times the photospheric prediction; two estimators give intrinsic epoch-to-epoch rms amplitudes of 8 and 11 per cent of the mean, and the belt flux density is 0.94 +/- 0.05 mJy. On January 19 the first 6-s integration of the second of that day's three observations, after a calibration gap, reached 29.2 mJy; the rise was unobserved, and the true maximum may have been higher. The flux fell by a factor of 4.6 in 90 s, but excess emission persisted for about 40 min, with a fitted slow decay time of 30-38 min (depending on fit window and quiescent level) and a recorded isotropic-equivalent Band 3 excess energy of (2.8-3.2) x 10^27 erg. On May 26 two peaks 86 s apart reached 10.1 and 10.6 mJy in total flux density, followed by a decay with a fitted slow e-folding time of 8.1 min. Both events are consistent with compact emission at the stellar position within the astrometric uncertainties. The star exceeded our activity threshold during 15.8 per cent of the sampled exposure, mostly on January 19. Flagging the brightest integrations leaves a prolonged stellar excess. With a separate stellar amplitude fitted in each execution, the inferred belt flux differed from its quiescent mean by +5.4 +/- 8.2 per cent in January and -3.7 +/- 6.5 per cent in May, including flux-scale uncertainty; neither difference is significant.",
+      "summary": "We assess how variable the young planet-host M-dwarf AU Microscopii is at 3 mm, and ask whether its variability can affect photometry of the debris belt. On January 19 the first 6-s integration of the second of that day's three observations, after a calibration gap, reached 29.2 mJy; the rise was unobserved, and the true maximum may have been higher.",
+      "authors": [
+        "Glenn J. White"
+      ],
+      "published": "2026-12-01",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · astro-ph.SR",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2611.38838",
+      "pdf_url": "https://arxiv.org/pdf/2611.38838",
+      "arxiv_id": "2611.38838",
+      "arxiv_url": "https://arxiv.org/abs/2611.38838",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "submm"
+      ],
+      "scores": {
+        "submm": 9.0
+      },
+      "matched": {
+        "submm": [
+          "alma",
+          "observations"
+        ]
+      },
+      "primary_topic": "submm"
+    },
+    {
+      "id": "p_4d802f4aa298",
+      "title": "Unified tight-binding description of the electronic structure and Ising protection of superconductivity in misfit layered compounds",
+      "abstract": "Misfit layered compounds (MLCs) offer a unique bulk platform for realizing exotic quantum states typically associated with two-dimensional transition-metal dichalcogenides (TMDs), most notably Ising-protected superconductivity. Yet a theoretical description capturing their electronic structure beyond the simplistic picture of electronically isolated TMD layers has been lacking. Here, we develop a unified tight-binding model for metal dichalcogenide-based MLCs, parameterized by extensive density-functional theory (DFT) calculations across multiple structural configurations and chemical compositions. We show that the intervening tetragonal layers play an active role beyond charge reservoirs: they mediate a significant interlayer spin-orbit coupling entirely absent in the standard rigid-band picture. This emergent interlayer spin-orbit coupling is essential for reproducing the DFT band structure of bulk MLCs and, when incorporated into Bogoliubov--de Gennes calculations, provides a microscopic mechanism for the Ising protection of superconductivity by strongly enhancing the in-plane critical field. Our framework establishes MLCs as a distinct class of three-dimensional materials with intrinsically coupled layers and emergent spin-orbit phenomena.",
+      "summary": "Misfit layered compounds (MLCs) offer a unique bulk platform for realizing exotic quantum states typically associated with two-dimensional transition-metal dichalcogenides (TMDs), most notably Ising-protected superconductivity. We show that the intervening tetragonal layers play an active role beyond charge reservoirs: they mediate a significant interlayer spin-orbit coupling entirely absent in the standard rigid-band picture.",
+      "authors": [
+        "G. A. Bobkov",
+        "I. A. Shvets",
+        "I. V. Bobkova"
+      ],
+      "published": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Physical review. B./Physical review. B",
+      "doi": "10.1103/jbyd-1rvg",
+      "doi_url": "https://doi.org/10.1103/jbyd-1rvg",
+      "url": "https://arxiv.org/abs/2607.19308",
+      "pdf_url": "https://arxiv.org/pdf/2607.19308",
+      "openalex_id": "W7170060346",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 18.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "compounds",
+          "materials",
+          "superconductivity"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_7d051d370173",
+      "title": "Tunable Majorana corner modes in a quantum spin Hall superconductor heterostructure overlaid with magnetic meron textures",
+      "abstract": "We propose a tunable platform for realizing two dimensional second order topological superconductivity (SOTSC) in a quantum spin Hall insulator superconductor heterostructure coupled to noncollinear magnetic textures. The system consists of a d-wave superconducting substrate, a quantum spin Hall layer, and a magnetic layer hosting meron antimeron pairs or isolated merons and antimerons. Treating the superconducting order self consistently within an extended Hubbard model and solving the Bogoliubov de Gennes equations, we show that the d-wave pairing remains finite, although spatially modulated, over a broad range of exchange coupling, staggered mass, and spin orbit coupling. For a meron antimeron pair lattice, the quasiparticle spectrum exhibits two exchange driven gap closings that separate three phases: a SOTSC phase with eight Majorana corner modes (MCMs), a second phase with four MCMs, and a topologically trivial gapped superconducting phase. Isolated merons display qualitatively similar higher-order topological phases. An effective low-energy edge theory attributes the tunability of their number to the competition between exchange induced and d-wave superconducting edge masses, whose relative strengths are modified self consistently by the magnetic texture. For comparison, a proximitized s-wave superconductor supports four MCMs but does not exhibit a tunable change in their number. Our results establish meronic spin textures as a route toward controlling multiple MCMs in hybrid quantum materials.",
+      "summary": "We propose a tunable platform for realizing two dimensional second order topological superconductivity (SOTSC) in a quantum spin Hall insulator superconductor heterostructure coupled to noncollinear magnetic textures. Our results establish meronic spin textures as a route toward controlling multiple MCMs in hybrid quantum materials.",
+      "authors": [
+        "Ohidul Alam",
+        "Bhairab Mondal",
+        "Arijit Saha",
+        "Ashis K. Nandy"
+      ],
+      "published": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · cond-mat.mes-hall",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2611.40790v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.40790v1",
+      "arxiv_id": "2611.40790",
+      "arxiv_url": "https://arxiv.org/abs/2611.40790v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 20.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "materials",
+          "quasiparticle",
+          "superconducting",
+          "superconductivity",
+          "superconductor"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_d58b9031a161",
+      "title": "Stripelike superconducting enhancement and coexisting magnetic texture in an infinite-layer nickelate",
+      "abstract": "Despite their promise as structural and electronic analogs to cuprates, nickelate thin films consistently exhibit broadened superconducting transitions in many experiments that remain poorly understood. Local measurements are ideal for revealing the presence of defects or competing phases, which may cause this transition broadening through a phase-separation. Here, we use scanning SQUID microscopy to investigate local superfluid density and magnetic texture of optimally doped Nd1-xEuxNiO2 (NENO) (x=0.25) grown via molecular beam epitaxy. We observed a weakly-magnetic texture coexisting with superconductivity. Spatially resolved susceptibility imaging reveals a highly non-uniform superconducting state, characterized by a robust stripe-like enhancement pattern appearing near the phase transition. By resolving the mesoscopic landscape of electronic and magnetic inhomogeneities, these findings suggest that a competing magnetic phase is a primary contributor to the unusually broad superconducting transitions of these optimally doped NENO samples. Understanding the uncovered superconducting enhancement may provide a path to raising superconducting temperatures in these materials.",
+      "summary": "Despite their promise as structural and electronic analogs to cuprates, nickelate thin films consistently exhibit broadened superconducting transitions in many experiments that remain poorly understood. Local measurements are ideal for revealing the presence of defects or competing phases, which may cause this transition broadening through a phase-separation.",
+      "authors": [
+        "Ryan P. Laing",
+        "Dung Vu",
+        "Jacob D Pfund",
+        "Wenzheng Wei",
+        "F. J. Walker",
+        "Haiyan Tan",
+        "Pavel A. Volkov",
+        "Rodrigo Castillo-Garza",
+        "Menka Jain",
+        "Charles Ahn",
+        "Ilya Sochnikov"
+      ],
+      "published": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Physical review. B./Physical review. B",
+      "doi": "10.1103/7blg-3zwc",
+      "doi_url": "https://doi.org/10.1103/7blg-3zwc",
+      "url": "https://arxiv.org/abs/2609.15958",
+      "pdf_url": "https://arxiv.org/pdf/2609.15958",
+      "openalex_id": "W7213340362",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 22.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "films",
+          "materials",
+          "superconducting",
+          "superconductivity",
+          "thin films"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_1eb859d4ecdf",
+      "title": "Opposite-mirror-parity scattering as the origin of superconductivity in strained bilayer nickelates",
+      "abstract": "We study the electronic structure and doping-dependent instabilities of strained La$_3$Ni$_2$O$_7$ thin films using first-principles and functional renormalization group methods. We demonstrate that ordering tendencies are governed by Fermi surface scattering between electrons of opposite mirror parity. Under moderate hole doping, when the $d_{z^2}$ bonding band becomes incipient or crosses the Fermi level, robust $s_{\\pm}$-wave superconductivity emerges from cooperative interlayer pairing reinforced by two competing spin-density-wave fluctuations. Compressive strain favors superconductivity in NiO$_2$ bilayers slightly away from the interface, whereas tensile strain induces pair-breaking nesting that suppresses pairing. Our results establish a unified microscopic scenario for superconductivity in pressurized bulk and strained thin-film nickelates, providing new insights into high-T$_c$ pairing in correlated quantum materials.",
+      "summary": "We study the electronic structure and doping-dependent instabilities of strained La$_3$Ni$_2$O$_7$ thin films using first-principles and functional renormalization group methods. Our results establish a unified microscopic scenario for superconductivity in pressurized bulk and strained thin-film nickelates, providing new insights into high-T$_c$ pairing in correlated quantum materials.",
+      "authors": [
+        "Congcong Le",
+        "Jun Zhan",
+        "Xianxin Wu",
+        "Jiangping Hu"
+      ],
+      "published": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Physical review. B./Physical review. B",
+      "doi": "10.1103/vpms-wrpg",
+      "doi_url": "https://doi.org/10.1103/vpms-wrpg",
+      "url": "http://arxiv.org/abs/2501.14665",
+      "pdf_url": "https://arxiv.org/pdf/2501.14665",
+      "openalex_id": "W4406841353",
+      "oa": true,
+      "type": "article",
+      "citations": 49,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 32.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "film",
+          "films",
+          "materials",
+          "pair breaking",
+          "superconductivity",
+          "thin film",
+          "thin films"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_0f404cfaaae6",
+      "title": "Multiwavelength Variability Properties of Maser Emission, Molecular Gas Excitation, and Mid-infrared Emission in the G35.20-0.74N Star-forming Complex",
+      "abstract": "We present a multiwavelength time-domain study of the high-mass star-forming region G35.20-0.74N (G35.2N), combining long-term 6.7 GHz CH 3 OH maser monitoring from the Tianma 65 m Radio Telescope and the iMet program with five epochs of archival Atacama Large Millimeter/submillimeter Array observations of thermal CH 3 OH lines and NEOWISE W2-band photometry. The region contains two prominent cores, Core A and Core B, with a projected separation of approximately 4000 au. Rotational diagram analysis reveals the rotational temperatures vary between 198 and 237 K for Core A and between 152 and 167 K for Core B across the five epochs. The temporal variations of the rotational temperatures show broadly similar long-term trends to the flux densities of their associated maser components, suggesting a physical link between molecular gas conditions and maser variability in both cores. The maser component F4, associated with Core B, exhibits a candidate periodic variation with a period of approximately 1800 days. The NEOWISE W2-band light curve exhibits long-term trends similar to those of the F5 maser component associated with Core A. A time-delay analysis over a selected interval indicates that the F4 maser component associated with Core B may follow the W2 variability with a delay of 852 days. If Core A dominates the W2 variability, this delay could reflect the propagation of a radiative heating front from Core A to Core B. These results show that joint maser, thermal-line, and mid-infrared monitoring can disentangle intrinsic core activity from external radiative feedback, enabling quantification of distant radiative modulation of maser excitation in high-mass star formation.",
+      "summary": "We present a multiwavelength time-domain study of the high-mass star-forming region G35.20-0.74N (G35.2N), combining long-term 6.7 GHz CH 3 OH maser monitoring from the Tianma 65 m Radio Telescope and the iMet program with five epochs of archival Atacama Large Millimeter/submillimeter Array observations of thermal CH 3 OH lines and NEOWISE W2-band photometry. Rotational diagram analysis reveals the rotational temperatures vary between 198 and 237 K for…",
+      "authors": [
+        "Teng-Yuan Wei",
+        "Xi Chen",
+        "Shi-Min Song",
+        "Meizhu Liu"
+      ],
+      "published": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "The Astrophysical Journal",
+      "doi": "10.3847/1538-4357/aebc76",
+      "doi_url": "https://doi.org/10.3847/1538-4357/aebc76",
+      "url": "https://doi.org/10.3847/1538-4357/aebc76",
+      "pdf_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aebc76/pdf",
+      "openalex_id": "W7241610071",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "submm"
+      ],
+      "scores": {
+        "submm": 16.0
+      },
+      "matched": {
+        "submm": [
+          "submillimeter",
+          "millimeter",
+          "star formation",
+          "observations",
+          "telescope"
+        ]
+      },
+      "primary_topic": "submm"
+    },
+    {
+      "id": "p_ed3451c00117",
+      "title": "Identifying contributions to the superconducting diode effect through nonreciprocal superconducting properties",
+      "abstract": "Nonreciprocal superconducting responses provide a sensitive probe of superconducting states in systems where inversion and time-reversal symmetries are broken. However, in the superconducting diode effect (SDE), where the critical current differs for opposite current directions, nonreciprocity can also arise from vortex-induced contributions caused by minute magnetic field misalignment, complicating its interpretation. Here, we investigate a noncentrosymmetric $[Nb/V/Ta]_{40}$ superlattice and demonstrate nonreciprocity in all three fundamental superconducting properties: the critical current, critical field, and superconducting transition temperature. By measuring the angular dependence of the nonreciprocal critical field $ΔB_{\\mathrm{c} 2}$, we separate the contribution of misalignment-induced out-of-plane vortices from the in-plane response. We identify a sharply enhanced SDE emerging near $B_{\\mathrm{c} 2}$, accompanied by nonreciprocal responses in $T_{\\mathrm{c}}$. These observations exhibit phenomenology similar to that reported in layered superconductors, where an orbital-FFLO state with finite-momentum Cooper pairing has been reported. Our results establish a protocol for assessing out-of-plane vortex contributions to the superconducting diode effect and demonstrate that nonreciprocal responses provide complementary probes of unconventional superconducting states.",
+      "summary": "Nonreciprocal superconducting responses provide a sensitive probe of superconducting states in systems where inversion and time-reversal symmetries are broken. Our results establish a protocol for assessing out-of-plane vortex contributions to the superconducting diode effect and demonstrate that nonreciprocal responses provide complementary probes of unconventional superconducting states.",
+      "authors": [
+        "Ryo Iijima",
+        "Hisakazu Matsuki",
+        "Fugo Tokoro",
+        "Susumu Hirata",
+        "Akito Daido",
+        "Ryusuke Hisatomi",
+        "Yoichi Shiota",
+        "Shutaro Karube",
+        "Youichi Yanase",
+        "Teruo Ono"
+      ],
+      "published": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Physical Review Materials",
+      "doi": "10.1103/rbgw-kfls",
+      "doi_url": "https://doi.org/10.1103/rbgw-kfls",
+      "url": "https://arxiv.org/abs/2611.10669",
+      "pdf_url": "https://arxiv.org/pdf/2611.10669",
+      "openalex_id": "W7225693393",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 13.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "superconducting",
+          "superconductors",
+          "transition temperature"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_95c4f9dfab88",
+      "title": "Ideal topological flat bands in two-dimensional moiré heterostructures with type-II band alignment",
+      "abstract": "Topological flat bands play an essential role in inducing exotic interacting physics, ranging from fractional Chern insulators to superconductivity, in moir'e materials. In this work, we propose a design principle for realizing topological flat bands with “ideal quantum geometry”, namely the trace of Fubini-Study metric equals to the Berry curvature, in a class of two-dimensional moir'e heterostructures with type-II band alignment. We first introduce a moir'e Chern-band model to describe this system and show that topological flat bands can be realized in this model when the moir'e superlattice potential is stronger than the type-II atomic band gap of the heterostructure. Next, we map this model into a topological heavy fermion model that consists of a localized orbital for “f-electron” and a conducting band for “c-electron”. We find that both the flatness and quantum geometry of the flat band in the topological heavy fermion model depend on the energy gap between c-electron and f-electron bands at { Γ } which is experimentally controllable via external gate voltages. This tunability will allow us to realize an ideal topological flat band with zero band-width and ideal quantum geometry. Our design strategy of topological flat bands is insensitive of twist angle. We also discuss possible material candidates for moir'e heterostructures with type-II band alignment.",
+      "summary": "Topological flat bands play an essential role in inducing exotic interacting physics, ranging from fractional Chern insulators to superconductivity, in moir'e materials. We first introduce a moir'e Chern-band model to describe this system and show that topological flat bands can be realized in this model when the moir'e superlattice potential is stronger than the type-II atomic band gap of the heterostructure.",
+      "authors": [
+        "Yunzhe Liu",
+        "Anoj Aryal",
+        "Kaijie Yang",
+        "Dumitru Călugăru",
+        "Zhenyao Fang",
+        "Haoyu Hu",
+        "Qimin Yan",
+        "Bogdan Andrei Bernevig",
+        "Chao-Xing Liu"
+      ],
+      "published": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Physical review. B./Physical review. B",
+      "doi": "10.1103/xr7d-nd6b",
+      "doi_url": "https://doi.org/10.1103/xr7d-nd6b",
+      "url": "http://arxiv.org/abs/2507.06168",
+      "pdf_url": "https://arxiv.org/pdf/2507.06168",
+      "openalex_id": "W4416062368",
+      "oa": true,
+      "type": "article",
+      "citations": 12,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 15.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "energy gap",
+          "material",
+          "materials",
+          "superconductivity"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_cab6ee0ac9fe",
+      "title": "From cores to the inner envelope: Tracing variations in the dust emissivity index of the L1448 protostars",
+      "abstract": "The (sub-)millimeter dust emissivity index ($\\beta$) has been widely used as a proxy for dust grain evolution. In star-forming regions, $\\beta$ has been measured either on large scales using single-dish data or on small scales with interferometry, but these regimes have rarely been connected. We aim to assess, in a controlled environment, whether dust properties vary from the initial reservoir in the host cloud down to disk-forming scales, using the L1448 Perseus clump and its protostars as a template. We determine the radial variations of $\\beta$ at mm wavelengths, from cloud scales ($\\sim 10^4$ au) using single-dish IRAM-30m/NIKA2 dual-wavelength observations, to the inner envelopes ($\\sim 10^2$ au) using ALMA Band 3 and Band 6 observations, analyzing both datasets jointly to constrain the variations of $\\beta$ within the clump. This approach traces $\\beta$ continuously from cloud scales down to the inner envelope, filling the gap that usually divides single-dish and interferometric measurements. We find a continuous monotonic decrease of $\\beta$ (from 2.0 to 0.3) over two orders of magnitude in spatial scale. We discuss potential physical processes and observational biases that could drive this correlation between the mm dust emissivity index and the scale probed in L1448. Our results suggest that dust properties already evolve at cloud scales (30000 > r > 15000 au), with $\\beta$ decreasing with gas density, and that this propagates to the cores formed out of this material. In the L1448 protostellar envelopes probed at scales r < 15000 au, we observe a relationship $\\beta \\propto n^{-0.17}$ at densities $n > 10^5$ cm$^{-3}$. If this change in $\\beta$ is due to dust grain size evolution, our results challenge current dust growth models, which cannot produce grains significantly larger than a dozen microns at typical protostellar densities.",
+      "summary": "The (sub-)millimeter dust emissivity index ($\\beta$) has been widely used as a proxy for dust grain evolution. We find a continuous monotonic decrease of $\\beta$ (from 2.0 to 0.3) over two orders of magnitude in spatial scale.",
+      "authors": [
+        "A. Zuleta",
+        "A. J. Maury",
+        "L. Cacciapuoti",
+        "J. M. Girart",
+        "V. Valdivia",
+        "L. Testi",
+        "B. Ladjelate"
+      ],
+      "published": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · astro-ph.SR",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2611.41191v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.41191v1",
+      "arxiv_id": "2611.41191",
+      "arxiv_url": "https://arxiv.org/abs/2611.41191v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "submm"
+      ],
+      "scores": {
+        "submm": 12.0
+      },
+      "matched": {
+        "submm": [
+          "alma",
+          "dust",
+          "millimeter",
+          "observations"
+        ]
+      },
+      "primary_topic": "submm"
+    },
+    {
+      "id": "p_17b541819bc2",
+      "title": "Fresnel lens time-to-space encoding for single-shot ultrabroadband terahertz spectroscopy",
+      "abstract": "Single-shot terahertz waveform detection captures irreversible and shot-dependent phenomena inaccessible to repeated delay scanning. Most established schemes use approximately linear temporal encoding, so a fixed number of resolved spatial points imposes a trade-off between temporal sampling and observation window. Here, we demonstrate the use of a Fresnel lens to produce controlled, approximately quadratic time-to-space encoding for single-shot terahertz detection. The calibrated nonuniform mapping spans 2.4 ps with local groove-defined temporal increments down to 12 fs. Combined with coherent air-based nonlinear detection, the encoder enables field-resolved single-shot measurements of freely propagating THz pulses from a two-color air plasma driven by a tabletop 1-kHz Ti:sapphire amplifier. The reconstructed waveforms contain spectral content beyond 10 THz and agree with conventional delay scans. We further demonstrate transmission-mode single-shot terahertz time-domain spectroscopy of silicon and shot-to-shot monitoring of droplet-induced perturbations to the air-plasma source. These results show that a simple, low-cost Fresnel lens can provide nonuniform temporal encoding that combines high temporal resolution with a comparatively large observation window.",
+      "summary": "Single-shot terahertz waveform detection captures irreversible and shot-dependent phenomena inaccessible to repeated delay scanning. Combined with coherent air-based nonlinear detection, the encoder enables field-resolved single-shot measurements of freely propagating THz pulses from a two-color air plasma driven by a tabletop 1-kHz Ti:sapphire amplifier.",
+      "authors": [
+        "Alexander Holm Ohrt",
+        "Man Tou Wong",
+        "William Vang Carstensen",
+        "Long Cheng",
+        "In Hyeok Choi",
+        "Keith Adam Nelson",
+        "Binbin Zhou",
+        "Peter Uhd Jepsen"
+      ],
+      "published": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · physics.optics",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2611.40833v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.40833v1",
+      "arxiv_id": "2611.40833",
+      "arxiv_url": "https://arxiv.org/abs/2611.40833v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "submm"
+      ],
+      "scores": {
+        "submm": 13.0
+      },
+      "matched": {
+        "submm": [
+          "observation",
+          "terahertz",
+          "thz"
+        ]
+      },
+      "primary_topic": "submm"
+    },
+    {
+      "id": "p_0e3ea95b679c",
+      "title": "Enhancing the Sensitivity of Amorphous MoSi SNSPDs by Helium Ion Irradiation",
+      "abstract": "Helium-ion irradiation has emerged as an effective post-processing technique for superconducting nanowire single-photon detectors (SNSPDs), but most studies have focused on polycrystalline superconductors, while the effects on amorphous materials remain less understood. This study investigates He-ion irradiation of amorphous MoSi SNSPDs with varying He fluences and examines the impact on detector sensitivity, transport properties and material composition of the thin films. The results reveal that intrinsic photon sensitivity increases with increasing He-ion fluence, while the switching current decreases substantially. Analysis of the irradiated thin films shows a significant reduction in the transition temperature and a mild increase in sheet resistance with increasing ion fluence, attributed to a decrease in the electrically active film thickness and stoichiometry changes in the superconductor. Stopping and Range of Ions in Matter (SRIM) simulations indicate irradiation-induced intermixing at the interfaces between the MoSi layer and both the capping and substrate layers. Based on these findings, a phenomenological model is proposed that relates the observed intermixing to changes in the effective superconducting thickness. These results provide insights into the mechanisms behind irradiation-induced changes in the superconducting material. He-ion irradiation can thus enhance the sensitivity of amorphous silicide-based SNSPDs, with potential for extending detection towards longer wavelengths.",
+      "summary": "Helium-ion irradiation has emerged as an effective post-processing technique for superconducting nanowire single-photon detectors (SNSPDs), but most studies have focused on polycrystalline superconductors, while the effects on amorphous materials remain less understood. The results reveal that intrinsic photon sensitivity increases with increasing He-ion fluence, while the switching current decreases substantially.",
+      "authors": [
+        "Fabian Wietschorke",
+        "Stefanie Grotowski",
+        "Jonas Wiebe",
+        "Julian Sickinger",
+        "Matthias Althammer",
+        "Rudolf Gross",
+        "Jonathan J. Finley",
+        "Kai Müller"
+      ],
+      "published": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · cond-mat.supr-con",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2611.41014v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.41014v1",
+      "arxiv_id": "2611.41014",
+      "arxiv_url": "https://arxiv.org/abs/2611.41014v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 44.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "film",
+          "films",
+          "material",
+          "materials",
+          "mosi",
+          "superconducting",
+          "superconductor",
+          "superconductors",
+          "thin films",
+          "transition temperature"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_e2aa8d3e4b7d",
+      "title": "Convergent electronic-photonic systems for future XG wireless communication",
+      "abstract": "The next wireless revolution will be driven by the convergence of vast spectral resources, intelligent networks and advanced hardware platforms. As carrier frequencies advance toward the terahertz (THz) band (0.1-10 THz), future networks gain access to bandwidths capable of supporting data rates beyond 100 Gbps, while facing challenges in power generation, propagation loss, device integration, beam control and scalability. In this Review, we argue that THz communication will emerge as a convergent electronic-photonic platform that combines the compactness, integrability and programmability of electronics with the bandwidth, phase coherence and low-loss distribution capabilities of photonics. We examine the device and system foundations of this convergence, including THz sources, amplifiers, antennas, modulators, photonic interconnects, hybrid terahertz free-space-optical (TeraFSO) links and AI-enabled communication and hardware-design frameworks. By positioning THz wireless and TeraFSO systems as complementary technologies, we outline a roadmap for adaptive, ultra-high-capacity communication networks beyond 6G.",
+      "summary": "The next wireless revolution will be driven by the convergence of vast spectral resources, intelligent networks and advanced hardware platforms. As carrier frequencies advance toward the terahertz (THz) band (0.1-10 THz), future networks gain access to bandwidths capable of supporting data rates beyond 100 Gbps, while facing challenges in power generation, propagation loss, device integration, beam control and scalability.",
+      "authors": [
+        "Nikhil Navaratna",
+        "Muhammad Helmi Bin Azmi",
+        "Sonu Kumar",
+        "Rithwik Premanand",
+        "G. Arun Kumar",
+        "A. S. Madhukumar",
+        "Arokiaswami Alphones",
+        "Aarthy Nagarajan",
+        "Ranjan Singh"
+      ],
+      "published": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · physics.app-ph",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2611.40537v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.40537v1",
+      "arxiv_id": "2611.40537",
+      "arxiv_url": "https://arxiv.org/abs/2611.40537v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "telescope_design"
+      ],
+      "scores": {
+        "telescope_design": 14.0
+      },
+      "matched": {
+        "telescope_design": [
+          "antennas",
+          "design",
+          "terahertz",
+          "thz"
+        ]
+      },
+      "primary_topic": "telescope_design"
+    },
+    {
+      "id": "p_89d3f8a8eca2",
+      "title": "Characterisation of Superconducting Qubits up to 2 K",
+      "abstract": "Superconducting transmons are conventionally operated at millikelvin temperatures, motivating the development of Josephson-junction technologies with larger superconducting energy gaps. In this study, we fabricate Nb/Al/AlOx/Al/Nb multilayer transmons and investigate their microwave response between 50 mK and 2 K. Usadel-equation calculations using literature-based material parameters predict a proximity-enhanced gap in a 10 nm Al layer of approximately 85% of the bulk Nb value. At 50 mK, a device with an 8.755 GHz qubit transition exhibits energy-relaxation times of 1.5-2.5 us and Ramsey dephasing times of 2.0-3.0 us. Time-domain measurements track the evolution of these coherence times to 400 mK. Power-dependent resonator spectroscopy reveals an identifiable dispersive signature up to 2 K, albeit with substantial deterioration near the highest temperature. The dressed-resonance frequency shift and inverse quality-factor change exhibit Bose-Einstein-like temperature dependences, consistent with a driven open-system circuit-QED model. In contrast, an Al-based reference circuit measured in the same cryostat shows substantial degradation by 500 mK. These results establish the persistence of a coupled microwave response at elevated temperature.",
+      "summary": "Superconducting transmons are conventionally operated at millikelvin temperatures, motivating the development of Josephson-junction technologies with larger superconducting energy gaps. Power-dependent resonator spectroscopy reveals an identifiable dispersive signature up to 2 K, albeit with substantial deterioration near the highest temperature.",
+      "authors": [
+        "Songyuan Zhao",
+        "Valentino Seferai",
+        "Wridhdhisom Karar",
+        "Martin Weides"
+      ],
+      "published": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · quant-ph",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2611.40907v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.40907v1",
+      "arxiv_id": "2611.40907",
+      "arxiv_url": "https://arxiv.org/abs/2611.40907v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "resonators",
+        "superconducting_materials"
+      ],
+      "scores": {
+        "resonators": 20.0,
+        "superconducting_materials": 14.0
+      },
+      "matched": {
+        "resonators": [
+          "ghz",
+          "microwave",
+          "quality factor",
+          "resonator",
+          "superconducting"
+        ],
+        "superconducting_materials": [
+          "material",
+          "multilayer",
+          "superconducting"
+        ]
+      },
+      "primary_topic": "resonators"
+    },
+    {
+      "id": "p_b93ed7860ed1",
+      "title": "A triple band metamaterial absorber for EMI shielding at mmWave base station",
+      "abstract": "Electromagnetic interference (EMI) mitigation is a crucial parameter that requires efficient and reliable performance for fifth-generation (5G) communication systems due to the use of high-power transmission chains and dense phased-array architecture. In this study, a novel metamaterial absorber (MMA) covering frequencies of 24.5, 27 and 29 GHz is presented with an absorption rate of more than 98% at all resonant frequencies. The absorber was designed based on the unit cell concept along with the lattice pair approach in Ansys HFSS software and was simulated using a Floquet port as the boundary condition. The parameters related to absorption performance with respect to reflection coefficient (S 11), electric field distribution, volume, surface current density, and results related to transverse electric (TE) and transverse magnetic (TM) waves at various angles (0°, 10°, 20°) were analyzed. The proposed MMA has high absorption efficiency, polarization insensitivity, and angular stability, making it suitable for EMI suppression in mmWave 5G base station environments, particularly for mitigating harmonic radiation and leakage from antenna feed networks and RF front-end modules. The simulated 3-dB absorption bandwidths at the three resonances are approximately 0.85 (at 24.5 GHz), 0.92 (at 27 GHz), and 0.78 GHz (at 29 GHz), yielding fractional bandwidths of 3.5%, 3.4% and 2.7% respectively. Experimental measurements on a fabricated 16 × 28 unit-cell array validate absorption above 85% at all three resonances, with simulated electromagnetic interference (EMI) shielding effectiveness exceeding 25 dB, confirming the design as a practical candidate for next-generation 5G base station EMI shielding.",
+      "summary": "Electromagnetic interference (EMI) mitigation is a crucial parameter that requires efficient and reliable performance for fifth-generation (5G) communication systems due to the use of high-power transmission chains and dense phased-array architecture. The parameters related to absorption performance with respect to reflection coefficient (S 11), electric field distribution, volume, surface current density, and results related to transverse electric (TE)…",
+      "authors": [
+        "Swetha Amit",
+        "Arvind Kumar G",
+        "Pushpa B R",
+        "Rohit Pathak",
+        "Gaurav Jayaswal",
+        "Nadyah Alanazi"
+      ],
+      "published": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Journal of King Saud University - Science",
+      "doi": "10.25259/jksus_788_2026",
+      "doi_url": "https://doi.org/10.25259/jksus_788_2026",
+      "url": "https://doi.org/10.25259/jksus_788_2026",
+      "pdf_url": "https://jksus.org/content/185/2026/0/1/pdf/JKSUS_788_2026.pdf",
+      "openalex_id": "W7241626719",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "submm_optics",
+        "telescope_design"
+      ],
+      "scores": {
+        "submm_optics": 16.0,
+        "telescope_design": 26.0
+      },
+      "matched": {
+        "submm_optics": [
+          "metamaterial",
+          "mmwave"
+        ],
+        "telescope_design": [
+          "design",
+          "designed",
+          "architecture",
+          "antenna",
+          "mmwave",
+          "performance"
+        ]
+      },
+      "primary_topic": "telescope_design"
+    },
+    {
+      "id": "p_c698ba63f4ec",
+      "title": "A Wideband Millimeter-Wave Slot-Loaded Beam-Scanning Antenna Array",
+      "abstract": "In this paper, a millimeter-wave (mm-wave) slot-loaded antenna array is proposed for wideband beam scanning applications. The antenna achieves bandwidth enhancement by integrating slots, five circular patches and cross reflector. Based on the principle of heterogeneous beam elements (HBE), two kinds of 1 × 4 array arrangements are designed and compared. The second kind array with the antisymmetric and isolated slots shows the symmetrical radiation pattern and wider scanning angle, which is selected for the design of the 1 × 8 antenna array. The 1 × 8 antenna array is fabricated and measured, and measured results exhibit an operational bandwidth of 24-41 GHz and the beam scanning coverage of ±55° at 26 GHz and ±45° at 36 GHz, with the higher port isolation of more than 20 dB. Due to the wideband mm-wave beam scanning ability, this design represents a candidate solution for 5G/B5G wireless communications.",
+      "summary": "In this paper, a millimeter-wave (mm-wave) slot-loaded antenna array is proposed for wideband beam scanning applications. The 1 × 8 antenna array is fabricated and measured, and measured results exhibit an operational bandwidth of 24-41 GHz and the beam scanning coverage of ±55° at 26 GHz and ±45° at 36 GHz, with the higher port isolation of more than 20 dB.",
+      "authors": [
+        "Yanfeng Meng",
+        "许光辉",
+        "Luyu Zhao",
+        "Yingsong Li",
+        "Lixia Yang",
+        "Zhixiang Huang"
+      ],
+      "published": "2026-11-30",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Microwave and Optical Technology Letters",
+      "doi": "10.1002/mop.70762",
+      "doi_url": "https://doi.org/10.1002/mop.70762",
+      "url": "https://doi.org/10.1002/mop.70762",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/mop.70762",
+      "openalex_id": "W7241647216",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "telescope_design"
+      ],
+      "scores": {
+        "telescope_design": 29.0
+      },
+      "matched": {
+        "telescope_design": [
+          "design",
+          "designed",
+          "reflector",
+          "antenna",
+          "millimeter",
+          "mm-wave"
+        ]
+      },
+      "primary_topic": "telescope_design"
+    },
+    {
       "id": "p_2ebf8634ac2e",
       "title": "Very Long Baseline Interferometry in Optics Principles Instrumentation Advancements and Future Directions in High Resolution Astronomy",
       "abstract": "Very-Long-Baseline Interferometry (VLBI) is an advanced astronomical observation technique that enables extremely high angular resolution through the coordinated operation of geographically separated telescopes. Although conventional VLBI is predominantly associated with radio astronomy, its underlying optical principles are closely related to long-baseline optical and infrared interferometry. The development of optical interferometric systems has expanded the ability of astronomers to investigate compact celestial objects, stellar surfaces, circumstellar environments, binary systems and the regions surrounding supermassive black holes. This review examines the fundamental optical principles associated with long-baseline interferometry, with particular attention to light collection, optical path control, coherence preservation, beam combination, fringe detection and image reconstruction. It also discusses the roles of adaptive optics, optical fibres, integrated optical components, precision metrology and advanced photodetection in improving interferometric performance. Established facilities, including the Very Large Telescope Interferometer and the Center for High Angular Resolution Astronomy array, demonstrate the scientific capabilities of modern optical and near-infrared interferometry. Particular attention is given to the differences between radiofrequency VLBI and optical interferometry, especially in relation to atmospheric disturbances, coherence time, signal detection and baseline architecture. Recent developments in optical beam combiners and long-distance fibre-based interferometry indicate opportunities for future improvements in measurement precision and system integration. The review further identifies important engineering challenges associated with extending optical interferometry towards substantially longer baselines. The discussion establishes optical interferometry as an important complementary approach to conventional radio VLBI and highlights its potential contribution to future high-resolution astronomical observations.",
@@ -89,7 +1002,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -112,13 +1025,293 @@
         "telescope_design": [
           "architecture",
           "development",
-          "optics",
           "instrumentation",
           "interferometer",
+          "optics",
           "performance",
           "radio astronomy",
           "telescope",
           "telescopes"
+        ]
+      },
+      "primary_topic": "telescope_design"
+    },
+    {
+      "id": "p_e1eb20a237a1",
+      "title": "Topological Self-Healing Physical Intelligence in Continuous Ginzburg-Landau Fields",
+      "abstract": "Ensuring resilience at the physical layer against data anomalies without introducing software-level algorithmic latency remains a critical challenge in non-equilibrium physical computing. Here, we demonstrate that a continuous macroscopic quantum field governed by the time-dependent Ginzburg--Landau (TDGL) equations exhibits autonomous functional self-healing driven by dynamic topological defect nucleation. By breaking spatial inversion symmetry in a 50-fluxoid superconducting ring crystal through non-reciprocal advection flow, the order parameter field self-organizes into a low-dimensional topological manifold characterized by an oscillatory, spatiotemporally circulating memory profile. Under severe chaotic over-injection, the internal viscosity of the medium establishes a passive incubation buffer before triggering a localized topological phase transition. This transition decouples a central vortex pair that acts as a hardware-native physical interlock, sequestering excess kinetic energy and protecting peripheral functional domains. Once the perturbation ends, the system monitors its macroscopic thermodynamic dissipation velocity as an autonomous trigger for online readout recalibration, reducing the inference mean squared error by over two orders of magnitude to match the post-repair geometry. Supported by concrete nanofabrication blueprints in thin-film niobium and theoretical extensions to photonic and cold-atom platforms, this work establishes a universal physical framework for topological material intelligence in open dissipative systems.",
+      "summary": "Ensuring resilience at the physical layer against data anomalies without introducing software-level algorithmic latency remains a critical challenge in non-equilibrium physical computing. Here, we demonstrate that a continuous macroscopic quantum field governed by the time-dependent Ginzburg--Landau (TDGL) equations exhibits autonomous functional self-healing driven by dynamic topological defect nucleation.",
+      "authors": [
+        "Takasshi Hikihara"
+      ],
+      "published": "2026-11-29",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · nlin.PS",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2611.39269v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.39269v1",
+      "arxiv_id": "2611.39269",
+      "arxiv_url": "https://arxiv.org/abs/2611.39269v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 24.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "crystal",
+          "film",
+          "material",
+          "niobium",
+          "superconducting",
+          "thin film"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_3541d6150658",
+      "title": "Reconciling $γ$-band Fermi-surface topologies in bilayer nickelate thin films: evidence for a three-dimensional Lifshitz transition",
+      "abstract": "Despite extensive studies of bilayer nickelates, a unified picture of the Fermi-surface topology of the d_(z^2 )-derived $\\gamma$ band remains lacking. Here, we use photon-energy-dependent angle-resolved photoemission spectroscopy to investigate La1.5Pr1.5Ni2O7 thin films across a series of epitaxial strain states. From tensile to compressive strain, the d_(x^2-y^2 )-derived $\\beta$ Fermi surface systematically expands, while the flat $\\gamma$ band top shifts to lower energy. With its pronounced three-dimensional dispersion, the $\\gamma$ band crosses the Fermi energy only over part of the measured kz range in the strongly compressively strained, superconducting SrLaAlO4-grown film, but throughout the measured kz range under the other strain conditions, revealing a strain-driven three-dimensional Lifshitz transition. Oxygen deficiency similarly shifts the $\\gamma$ band upward, tuning it across the same Lifshitz boundary. Under both strain and oxygen tuning, $\\gamma$-band changes are accompanied by pronounced differences in the Hall response, suggesting a connection to multiband transport. Together, these results support epitaxial strain and oxygen deficiency as distinct means of tuning three-dimensional $\\gamma$-band Fermi-surface topology. More broadly, this strain-oxygen-kz framework helps reconcile disparate $\\gamma$-band observations and guides further exploration of their connection to superconductivity.",
+      "summary": "Despite extensive studies of bilayer nickelates, a unified picture of the Fermi-surface topology of the d_(z^2 )-derived $\\gamma$ band remains lacking. With its pronounced three-dimensional dispersion, the $\\gamma$ band crosses the Fermi energy only over part of the measured kz range in the strongly compressively strained, superconducting SrLaAlO4-grown film, but throughout the measured kz range under the other strain conditions, revealing a strain-driven…",
+      "authors": [
+        "Pengxu Ran",
+        "Jiexiong Sun",
+        "Runnan Wu",
+        "Haoyuan Yan",
+        "Zhen Wang",
+        "Tongrui Li",
+        "Xinzhe Luo",
+        "Mao Ye",
+        "Jishan Liu",
+        "Zhengtai Liu",
+        "Jing Tao",
+        "Donglai Feng",
+        "Juan Jiang"
+      ],
+      "published": "2026-11-29",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · cond-mat.supr-con",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2611.39754v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.39754v1",
+      "arxiv_id": "2611.39754",
+      "arxiv_url": "https://arxiv.org/abs/2611.39754v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 28.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "film",
+          "films",
+          "superconducting",
+          "superconductivity",
+          "thin films"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_0c611d405112",
+      "title": "Competing magnetism and weakly anisotropic superconductivity in pressurized single-crystal La$_3$Ni$_2$O$_7$",
+      "abstract": "Unconventional high-temperature superconductivity often emerges as magnetic order is destabilized, but whether the recently discovered bilayer nickelates follow this organizing principle remains unresolved. Here we use polarization-resolved electronic Raman spectroscopy to map the pressure evolution of magnetism and superconductivity in single-crystalline La$_3$Ni$_2$O$_7$. In addition to the known spin-density wave, we uncover a field-sensitive collective mode below approximately 130~K between 9 and 14~GPa. Its symmetry and pressure evolution point to a competing double-$Q$ magnetic/charge instability that strengthens on approaching the pressure-induced structural transition, but disappears as superconductivity develops. In the superconducting regime, symmetry-selective pair-breaking excitations provide direct determination of the gap structure in pressurized bulk La$_3$Ni$_2$O$_7$. A simultaneous analysis of the \\Blg and \\BZg responses reveals nodeless, weakly anisotropic multiband $s$-wave gaps on the resolved Fermi-surface pockets and disfavors the proposed $d$-wave state. By connecting the pressure-driven competition and suppression of magnetic orders with the emergence and gap symmetry of superconductivity, our results identify fluctuations among competing magnetic states as a plausible ingredient for pairing. Taken together, these findings establish bilayer nickelates as a new platform for disentangling universal links between collective electronic fluctuations and unconventional pairing from material-specific forms of order across correlated superconductors.",
+      "summary": "Unconventional high-temperature superconductivity often emerges as magnetic order is destabilized, but whether the recently discovered bilayer nickelates follow this organizing principle remains unresolved. A simultaneous analysis of the \\Blg and \\BZg responses reveals nodeless, weakly anisotropic multiband $s$-wave gaps on the resolved Fermi-surface pockets and disfavors the proposed $d$-wave state.",
+      "authors": [
+        "Hengyuan Zhang",
+        "Deyuan Hu",
+        "Jun Shu",
+        "Junfeng Chen",
+        "Lauro B. Braz",
+        "Dengjing Wang",
+        "Chaoxin Huang",
+        "Bing Shen",
+        "Ilya M. Eremin",
+        "Hualei Sun",
+        "Ge He",
+        "Jun Shen andMeng Wang"
+      ],
+      "published": "2026-11-29",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · cond-mat.supr-con",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2611.39741v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.39741v1",
+      "arxiv_id": "2611.39741",
+      "arxiv_url": "https://arxiv.org/abs/2611.39741v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 28.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "crystal",
+          "material",
+          "pair breaking",
+          "superconducting",
+          "superconductivity",
+          "superconductors"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_1239cd34f095",
+      "title": "A Step-by-Step Superconducting Quantum Chip Design Tutorial: from Theory to Simulation",
+      "abstract": "This paper provides a step-by-step tutorial on superconducting qubit chip design. It covers the design of the coplanar waveguide, feedline, resonator, flux-bias line, transmon qubit, and the interactions among these components. Finally, the design of a 3-qubit chip with two coupled qubits is demonstrated. Each design is accompanied by basic physics and engineering theory, followed by simulations and calculations using Ansys High Frequency Structure Simulator (HFSS), Q3D Extractor, Maxwell 3D Design, and/or Quantum Metal. YouTube videos are produced to demonstrate the setup and simulation procedures for each section, and the Quantum Metal source code and HFSS projects are available on GitHub. Each section contains suggested exercises for students to practice the theory and skills learned. The pyEPR package, run through Quantum Metal, is used to calculate transmon-resonator cross-Kerr and transmon anharmonicity. After the tutorial, the students will have a better understanding of the concepts and calculations of the scattering matrix, quality factor, qubit lifetime, magnetic flux quantum, cross-Kerr, and anharmonicity. They will also master the skills and know-how to perform eigenmode, scattering-matrix, magnetostatic, and energy-participation-ratio (EPR) simulations and calculations.",
+      "summary": "This paper provides a step-by-step tutorial on superconducting qubit chip design. Finally, the design of a 3-qubit chip with two coupled qubits is demonstrated.",
+      "authors": [
+        "Hiu Yung Wong",
+        "James Saslow",
+        "Shreyan Juvvadi"
+      ],
+      "published": "2026-11-29",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · quant-ph",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2611.40118v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.40118v1",
+      "arxiv_id": "2611.40118",
+      "arxiv_url": "https://arxiv.org/abs/2611.40118v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "resonators"
+      ],
+      "scores": {
+        "resonators": 22.0
+      },
+      "matched": {
+        "resonators": [
+          "coplanar",
+          "coplanar waveguide",
+          "quality factor",
+          "resonator",
+          "superconducting"
+        ]
+      },
+      "primary_topic": "resonators"
+    },
+    {
+      "id": "p_ef3cb29f3aeb",
+      "title": "Vortex Core-to-Soliton Conversion in a Mesoscopic Superconducting Grain",
+      "abstract": "We study an Abrikosov vortex trapped in a circular superconducting grain of radius $R_0$, coupled to a film of the same material through a closed resistive interface with dimensionless resistance $\\Gamma$. We use two-dimensional Ginzburg--Landau theory near $T_c$, with interface conditions derived from Usadel theory, and follow the vortex as the coupling weakens ($\\Gamma$ increases). For an isolated vortex in the zero-field limit, we find two parameter-free results. First, for a nearly transparent interface ($\\Gamma\\to0^+$), the centered vortex is stable against small displacements only if $r_0=R_0/\\xi_{\\mathrm{GL}}(T)<r_0^*\\simeq0.85$, where $\\xi_{\\mathrm{GL}}(T)$ is the coherence length. Second, in small grains ($r_0\\to0$), it loses stability at $\\Gamma_{\\mathrm{tr}}\\simeq4/(3r_0)$. At larger $\\Gamma$, the vortex core moves continuously toward the interface. When the core reaches it, the order parameter vanishes only on the grain side, and the core is absorbed. The winding inside the grain then changes from one to zero, while the fields and the free energy evolve continuously. The resulting state is an interfacial relative-phase soliton without a point core. The phase still winds by $2\\pi$ around the grain but not inside it, and the missing winding is carried by a $2\\pi$ kink of the phase difference across the interface. This state is the Josephson-vortex configuration of a closed (Corbino) weak link, but here it forms from a trapped Abrikosov vortex. At a finite magnetic field, neighboring vortices confine the trapped one, and we model this effect with a circular cell that has a fixed outer boundary. In this cell, the onset of vortex displacement changes from continuous to first order at a tricritical point as the grain radius increases. For still larger grains, the vortex switches directly from the centered state to the soliton, with hysteresis.",
+      "summary": "We study an Abrikosov vortex trapped in a circular superconducting grain of radius $R_0$, coupled to a film of the same material through a closed resistive interface with dimensionless resistance $\\Gamma$. First, for a nearly transparent interface ($\\Gamma\\to0^+$), the centered vortex is stable against small displacements only if $r_0=R_0/\\xi_{\\mathrm{GL}}(T)<r_0^*\\simeq0.85$, where $\\xi_{\\mathrm{GL}}(T)$ is the coherence length.",
+      "authors": [
+        "A. A. Golubov",
+        "M. Yu. Kupriyanov",
+        "M. M. Khapaev",
+        "A. S. Mel'nikov",
+        "V. S. Stolyarov"
+      ],
+      "published": "2026-11-28",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · cond-mat.supr-con",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2611.39153v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.39153v1",
+      "arxiv_id": "2611.39153",
+      "arxiv_url": "https://arxiv.org/abs/2611.39153v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 14.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "film",
+          "material",
+          "superconducting"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_1bd4752506cd",
+      "title": "Experimental Demonstration and Linewidth Analysis of Dual-Cascaded All-Optical and Electro-Optical SOA-MZI Mixers for Concurrent Up and Down Frequency Mixing",
+      "abstract": "This paper presents the first experimental demonstration of a dual-cascaded semiconductor optical amplifier Mach-Zehnder interferometer (SOA-MZI) system for simultaneous up- and down-frequency mixing, comparing all-optical and electro-optical configurations under both standard and differential modulation modes. The system carries OFDM- 16-QAM data at 1 GHz and produces concurrent mixed replicas at frequencies up to 235 GHz; all centered at 1550 Under optimal operating conditions (input signal power of -10 dBm, optical pulse source power of 5 dBm, SOA bias current of 400 mA), the electro-optical configuration achieves a maximum simultaneous output power of 28.8 dBm and an optical conversion gain (OCG) of 38.8 dB, outperforming the all-optical configuration (23 dBm, 33 dB OCG). Beam quality measurements confirm M2 values of 1.2 and 1.45 for the electro-optical and all-optical outputs, respectively. At a cyclic prefix of 10%, the electro-optical cascaded system achieves error vector magnitude (EVM) values of 10% and 12% for down- and up-conversion approximately 6% lower than the all-optical counterpart and supports OFDM-1024-QAM transmission at 6.96 Gbit/s with EVM below 1%. As a novel contribution, the spectral linewidths of all four cascaded configurations (all-optical standard, all-optical differential, electro-optical standard, and electro-optical differential) are characterized using a self-interferometric method across modulation frequencies from 50 MHz to 1 GHz. Linewidth is found to broaden with modulation frequency in all cases, driven by carrier density fluctuations and refractive index variations within the SOA-MZI. The electro-optical differential configuration achieves the narrowest linewidth of 80 kHz at 1 GHz, the lowest value reported for any cascaded SOA-MZI mixing system, while the all-optical standard configuration exhibits the broadest response. These linewidth results provide a new frequency-stability metric for cascaded photonic mixers and confirm the superiority of the electro-optical differential design. The improved linewidth and conversion performance observed in the electro-optical differential configuration are attributed to enhanced carrier-density stabilization, reduced amplified spontaneous emission (ASE) accumulation, and mitigation of nonlinear phase fluctuations inside the cascaded SOA-MZIs. Furthermore, differential modulation improves gain symmetry between the interferometric arms, resulting in lower phase noise and enhanced frequency stability. Overall, applying differential modulation to the electro-optical cascaded system reduces harmonic distortion by more than half compared to standard mode (from 7.7% to 3.6% for up-conversion and from 6.7% to 2% for down-conversion), improves long-term power stability to 0.66% RMS, and delivers approximately 6 dB gain in electrical conversion gain (ECG) across the full mixing band. These results establish the electro-optical differential cascaded SOA-MZI architecture as a high-performance platform for broadband Radio-over-Fiber applications at millimeter-wave frequencies.",
+      "summary": "This paper presents the first experimental demonstration of a dual-cascaded semiconductor optical amplifier Mach-Zehnder interferometer (SOA-MZI) system for simultaneous up- and down-frequency mixing, comparing all-optical and electro-optical configurations under both standard and differential modulation modes. These linewidth results provide a new frequency-stability metric for cascaded photonic mixers and confirm the superiority of the electro-optical…",
+      "authors": [
+        "Hassan Termos",
+        "Kassem Kallas"
+      ],
+      "published": "2026-11-28",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Insights of Electrical Engineering and Technology",
+      "doi": "10.64897/ieet.2026v2i1.001",
+      "doi_url": "https://doi.org/10.64897/ieet.2026v2i1.001",
+      "url": "https://doi.org/10.64897/ieet.2026v2i1.001",
+      "pdf_url": "https://www.achpub.com/IEET/article/download/89/46",
+      "openalex_id": "W7240536793",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "telescope_design"
+      ],
+      "scores": {
+        "telescope_design": 18.0
+      },
+      "matched": {
+        "telescope_design": [
+          "design",
+          "architecture",
+          "interferometer",
+          "millimeter",
+          "performance"
         ]
       },
       "primary_topic": "telescope_design"
@@ -136,7 +1329,7 @@
       ],
       "published": "2026-11-28",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -144,7 +1337,7 @@
       "doi": "10.1038/s41598-026-81905-z",
       "doi_url": "https://doi.org/10.1038/s41598-026-81905-z",
       "url": "https://doi.org/10.1038/s41598-026-81905-z",
-      "pdf_url": "",
+      "pdf_url": "https://www.nature.com/articles/s41598-026-81905-z_reference.pdf",
       "openalex_id": "W7154160333",
       "oa": true,
       "type": "article",
@@ -179,8 +1372,8 @@
     {
       "id": "p_381e42a68f45",
       "title": "Quantum fluctuations and the emergence of in-gap Higgs mode in superconductors",
-      "abstract": "We extend the well-established action of the Higgs mode in $s$-wave superconductors to include quantum fluctuations (QFs). We find that already one-loop quantum corrections to the Higgs propagator shift its eigenfrequency below the superconducting energy gap $2Δ$. Consequently, the Higgs mode appears as an undamped pole below the quasiparticle continuum, leading to drastically sharper experimental signatures. We demonstrate this by calculating two characteristic fingerprints of the Higgs mode, namely in Third Harmonic Generation (THG) and inelastic Raman scattering signals. More generally, gaps measured in $s$-wave superconductors with different experimental techniques (such as scanning tunneling microscope and Raman scattering) may be different due to fluctuation corrections. Since already arbitrarily weak QFs lead to the shift and to the new pole, our results shed some light on other amplitude modes even for systems with weak QFs, including charge density waves, (anti-) ferromagnets, or cold atom fermionic condensates.",
-      "summary": "We extend the well-established action of the Higgs mode in $s$-wave superconductors to include quantum fluctuations (QFs). Since already arbitrarily weak QFs lead to the shift and to the new pole, our results shed some light on other amplitude modes even for systems with weak QFs, including charge density waves, (anti-) ferromagnets, or cold atom fermionic condensates.",
+      "abstract": "We extend the well-established action of the Higgs mode in s-wave superconductors to include quantum fluctuations (QFs). We find that already one-loop quantum corrections to the Higgs propagator shift its eigenfrequency below the superconducting energy gap 2∆. We interpret this as the consequence of level repulsing between the low-energy Higgs mode with the higher-energy quasiparticle pair generations. Consequently, the Higgs mode appears as an undamped pole below the quasiparticle continuum, leading to drastically sharper experimental signatures. We demonstrate this by calculating two characteristic fingerprints of the Higgs mode, namely in Third Harmonic Generation (THG) and inelastic Raman scattering signals. More generally, gaps measured in s-wave superconductors with different experimental techniques (such as scanning tunneling microscope and Raman scattering) may be different due to fluctuation corrections. Since already arbitrarily weak QFs lead to the shift and to the new pole, our results shed some light on other amplitude modes even for systems with weak QFs, including charge density waves, (anti-) ferromagnets, or cold atom fermionic condensates.",
+      "summary": "We extend the well-established action of the Higgs mode in s-wave superconductors to include quantum fluctuations (QFs). Since already arbitrarily weak QFs lead to the shift and to the new pole, our results shed some light on other amplitude modes even for systems with weak QFs, including charge density waves, (anti-) ferromagnets, or cold atom fermionic condensates.",
       "authors": [
         "Sida Tian",
         "Naoto Tsuji",
@@ -188,7 +1381,7 @@
       ],
       "published": "2026-11-28",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -227,7 +1420,7 @@
       ],
       "published": "2026-11-28",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -293,7 +1486,7 @@
       ],
       "published": "2026-11-28",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -331,7 +1524,7 @@
       ],
       "published": "2026-11-28",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -354,23 +1547,316 @@
       },
       "matched": {
         "submm": [
-          "submillimeter",
-          "millimeter",
           "alma",
           "interstellar",
           "ism",
+          "millimeter",
           "observations",
+          "submillimeter",
           "telescope"
         ],
         "telescope_design": [
-          "architecture",
           "alma",
+          "architecture",
           "millimeter",
           "submillimeter",
           "telescope"
         ]
       },
       "primary_topic": "submm"
+    },
+    {
+      "id": "p_3c4d513a7a0c",
+      "title": "The embedded cluster RCW 108 I. An ALMA perspective on feedback-associated compact cores",
+      "abstract": "RCW 108 is a young embedded HII region and molecular cloud complex in the Ara OB1 association. Its central massive stellar population, including the O9-type source IRS 29, makes the region a suitable target for studying the compact dense-gas structures that form in the vicinity of massive stars. In this work, we use ALMA Band 6 data to investigate the compact continuum core population in RCW 108 and to examine whether its spatial distribution is consistent with feedback-associated compression. We identify 33 compact cores in RCW 108 based on ALMA continuum observations. The majority of these cores are distributed along arc-like molecular structures around the central embedded stellar population. For all 14 cores above ${1.0}\\,M_\\odot$, we detect C$^{18}$O emission. Several cores have low virial parameters and are consistent with being gravitationally bound or prone to collapse under the adopted assumptions. From the 233.0 GHz continuum emission, we estimate a total continuum core mass of $M_{\\rm total}={69.4}^{+{29.9}}_{-{21.3}}\\,M_{\\odot}$. The core mass function above ${1.0}\\,M_\\odot$ has a maximum-likelihood slope of $α_{\\rm CMF} = {1.79}^{+{0.26}}_{-{0.16}}$. Para-H$_2$CO line ratios indicate warm molecular gas, with kinetic temperatures of $\\approx$81-114 K for four cores, all located in the arc-like filaments. The spatial coincidence between continuum cores, arc-like molecular gas, and the central massive stellar population is consistent with a scenario in which feedback from IRS 29 and the embedded cluster may have influenced the dense-gas morphology of RCW 108. The presence of cores with low virial parameters $α_{\\rm vir}$ and the warm molecular gas, indicative of local heating, are consistent with the possibility of ongoing or future star formation in the compact gas structures.",
+      "summary": "RCW 108 is a young embedded HII region and molecular cloud complex in the Ara OB1 association. For all 14 cores above ${1.0}\\,M_\\odot$, we detect C$^{18}$O emission.",
+      "authors": [
+        "F. Peißker",
+        "N. Schneider",
+        "S. Kabanovic",
+        "S. Dannhauer",
+        "Á. Sánchez-Monge",
+        "R. Simon",
+        "E. Bordier",
+        "L. Labadie",
+        "R. Grellmann",
+        "C. Nagar",
+        "P. Schilke",
+        "M. Wiegand",
+        "L. Großekathöfer",
+        "N. Schmökel",
+        "M. Melamed",
+        "S. Pfalzner"
+      ],
+      "published": "2026-11-27",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · astro-ph.GA",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2611.37446v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37446v1",
+      "arxiv_id": "2611.37446",
+      "arxiv_url": "https://arxiv.org/abs/2611.37446v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "submm"
+      ],
+      "scores": {
+        "submm": 13.0
+      },
+      "matched": {
+        "submm": [
+          "alma",
+          "molecular cloud",
+          "star formation",
+          "observations"
+        ]
+      },
+      "primary_topic": "submm"
+    },
+    {
+      "id": "p_e83dd1587fa8",
+      "title": "The Dusty Selection Function: How Reddening-Map Errors Bias Stage-IV Cosmology",
+      "abstract": "A limiting factor for the cosmological reach of Stage-IV galaxy surveys is how well we know the galaxy selection function. Galaxy samples are selected on photometry that has been corrected for Milky Way extinction, so any error of the reddening map is imprinted on the density of the sample. We measure this imprint in the photometric emission-line galaxies of the DESI Legacy Imaging Surveys, which are selected with the Schlegel, Finkbeiner & Davis (SFD98) map. An error of 10 mmag in E(B-V) changes the density of this sample by 9.5%, and that of the DESI DR1 spectroscopic sample by about 11%. We then measure how much of this imprint survives the corrections in use today. In the photometric sample, a correction with an absolute reddening map leaves 60-80% of its amplitude. In the DR1 sample, the imaging weights estimated with reddening-difference templates still leave 30-50% of the amplitude. Two far-infrared maps---SFD98 and Planck GNILC---also contain large-scale structure, which we detect through their correlation with CMB lensing. For SFD98 this adds at least 5-6% to the galaxy--lensing cross-spectrum. We then study what this means for a Rubin LSST $\\times$ Simons Observatory analysis. For a sample with the same response, $f_{\\rm NL}$ and $\\Omega_m$ are biased by 1-2$\\sigma$ after a correction with an absolute reddening map. The bias of $\\sigma_8$ exceeds 1$\\sigma$ once the photometric redshift scatter is known to 10% of its value, and reaches 2-3$\\sigma$ when it is known exactly. The neutrino mass is biased by 1-2$\\sigma$ in either direction, including to a formally negative value. A bias below 0.5$\\sigma$ in $f_{\\rm NL}$ requires a response about half that of these galaxies. We recommend that the response to a reddening error be measured for every tomographic bin, and that samples be selected with a reddening map that has been tested for extragalactic signal.",
+      "summary": "A limiting factor for the cosmological reach of Stage-IV galaxy surveys is how well we know the galaxy selection function. We measure this imprint in the photometric emission-line galaxies of the DESI Legacy Imaging Surveys, which are selected with the Schlegel, Finkbeiner & Davis (SFD98) map.",
+      "authors": [
+        "Tanveer Karim",
+        "Abhishek Maniyar"
+      ],
+      "published": "2026-11-27",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · astro-ph.CO",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2611.38370v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38370v1",
+      "arxiv_id": "2611.38370",
+      "arxiv_url": "https://arxiv.org/abs/2611.38370v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "submm"
+      ],
+      "scores": {
+        "submm": 13.0
+      },
+      "matched": {
+        "submm": [
+          "far infrared",
+          "far-infrared",
+          "galaxies",
+          "galaxy",
+          "observatory"
+        ]
+      },
+      "primary_topic": "submm"
+    },
+    {
+      "id": "p_c95a4ee84ca6",
+      "title": "The Cosmic Himalayas Extended Field (CHEF). I. A Multiwavelength Master Catalog Centered on an Extreme Quasar Concentration and Its Extended Environment",
+      "abstract": "We present the multiwavelength master catalog of the Cosmic Himalayas Extended Field (CHEF), about 1 deg$^2$ of deep imaging around the Cosmic Himalayas. This concentration of 11 quasars at $z=2.16$-$2.20$ is the densest quasar overdensity in the $\\sim$10,000 deg$^2$ SDSS footprint. Twenty-four bands, from GALEX far-ultraviolet to JCMT/SCUBA-2 850 $\\mu$m, come from public surveys of SDSS Stripe 82 and our CFHT, Subaru, CTIO, and JCMT observations. The GALEX and u bands bracket the Lyman break at $z\\approx2.2$, and the J and K bands the Balmer break. Three narrowbands isolate Ly$\\alpha$ and H$\\alpha$ at the structure redshift, and the 850 $\\mu$m map traces dust-obscured star formation. Sources detected independently in optical, near-infrared, and narrowband images are cross-matched into 456,513 objects with uniform photometry and measured completeness. The optical catalog reaches 5$\\sigma$ depths of about 26 mag in ugri. The catalog gives photometric redshifts, rest-frame colors, structure-membership classes, and, for 382,799 objects, stellar masses and star-formation rates. The photometric redshifts scatter by 3% in $1+z$ for spectroscopic galaxies at $z<1.6$ and by 10%, with 22% outliers, at $z\\approx2$ for COSMOS2020 galaxies degraded to our depths. A compilation of 6,237 spectra gives secure redshifts for 4,102 sources, including 24 H$\\alpha$ emitters newly confirmed with Keck/MOSFIRE. Value-added samples list H$\\alpha$ and Ly$\\alpha$ emitters, color-selected star-forming and passive galaxies, submillimeter sources, and spectroscopic quasars. Outside the structure, the field's galaxies, active nuclei, and dusty sources from low redshift to $z>3$ form a protocluster-field counterpart to blank-field surveys. The survey page will host the products (https://cosmic-himalayas.github.io/chef/).",
+      "summary": "We present the multiwavelength master catalog of the Cosmic Himalayas Extended Field (CHEF), about 1 deg$^2$ of deep imaging around the Cosmic Himalayas. Sources detected independently in optical, near-infrared, and narrowband images are cross-matched into 456,513 objects with uniform photometry and measured completeness.",
+      "authors": [
+        "Yongming Liang",
+        "Masami Ouchi",
+        "Sebastiano Cantalupo",
+        "Xiaohui Fan",
+        "Zheng Cai",
+        "Mingyu Li",
+        "Nobunari Kashikawa",
+        "Masayuki Tanaka",
+        "Hidenobu Yajima",
+        "Kentaro Nagamine",
+        "Yuto Kuwayama",
+        "Yuri Oku",
+        "Keita Fukushima",
+        "Hyunbae Park",
+        "Rhythm Shimakawa",
+        "Tadayuki Kodama",
+        "Naveen Reddy",
+        "Charles Steidel",
+        "Kei Ito",
+        "Yuichi Harikane",
+        "Tomokazu Kiyota",
+        "Dongsheng Sun",
+        "Kazuhiro Shimasaku",
+        "Masafusa Onoue",
+        "Takuma Izumi",
+        "Andrea Travascio",
+        "Martin Elvis",
+        "Giuseppina Fabbiano",
+        "Weichen Wang",
+        "Haibin Zhang",
+        "Khee-Gan Lee",
+        "Yunjing Wu",
+        "J. Xavier Prochaska",
+        "John Silverman",
+        "Fangxia An",
+        "Hisakazu Uchiyama",
+        "Junya Arita",
+        "Xin Wang",
+        "Takanobu Kirihara",
+        "Chenghao Zhu",
+        "Zhenya Zheng",
+        "Benjamin Horowitz",
+        "Dongdong Shi",
+        "Denis Burgarella",
+        "Hao Zhang",
+        "Jiaqi Lin"
+      ],
+      "published": "2026-11-27",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · astro-ph.GA",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2611.38140v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38140v1",
+      "arxiv_id": "2611.38140",
+      "arxiv_url": "https://arxiv.org/abs/2611.38140v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "submm"
+      ],
+      "scores": {
+        "submm": 19.0
+      },
+      "matched": {
+        "submm": [
+          "dust",
+          "galaxies",
+          "observations",
+          "scuba-2",
+          "star formation",
+          "submillimeter"
+        ]
+      },
+      "primary_topic": "submm"
+    },
+    {
+      "id": "p_2e137fe2aca8",
+      "title": "Investigating the highly ionized gas in UM 461: a reionization era analog",
+      "abstract": "We investigate the ionized gas within a local ($z\\sim0$) metal-poor blue compact dwarf galaxy, UM 461, by making use of the far-ultraviolet (FUV), near-ultraviolet (NUV), optical, mid-infrared, and far-infrared (FIR) spectroscopy obtained using Hubble, the Very Large Telescope (VLT), Spitzer, and Herschel, respectively. The NUV observations of the brightest star-forming region in UM 461 (R1) show a large equivalent width of the rest frame [C III], C III] $\\lambda\\lambda1907,9$ doublet ($18.46\\pm1.03$ \\AA), comparable to those of the galaxies from the epoch of reionization (EoR). Together with a high FIR [O III] 88$\\mu$m/[C II] 157$\\mu$m ($>1$) line ratio, also characteristic of EoR galaxies, this establishes UM 461 as their local analogue. Furthermore, we detect several highly ionized nebular lines in R1 such as He II $\\lambda4686$ (ionization potential (IP) $\\sim54$ eV), C IV $\\lambda\\lambda1548,50$ (IP $\\sim$48 eV) and [Ar IV] $\\lambda4740$ (IP $\\sim$41 eV), which denote the presence of a hard ionizing radiation field. This could originate from weak-winded WNE stars or a stellar initial mass function with a high ($>100~M_\\odot$) upper limit. This analysis shows UV diagnostics using C III], Si III] and He II perform better than the commonly used optical emission line ratio diagrams in metal-poor galaxies. The spatially-resolved optical data allowed us to establish there are no radial gradients of O/H, N/O, S/O, or Ar/O within this galaxy. This work demonstrates the potential of indirectly identifying highly ionized galaxies with extreme UV characteristics with FIR data, while also unveiling the detailed physical insights offered by local analogues.",
+      "summary": "We investigate the ionized gas within a local ($z\\sim0$) metal-poor blue compact dwarf galaxy, UM 461, by making use of the far-ultraviolet (FUV), near-ultraviolet (NUV), optical, mid-infrared, and far-infrared (FIR) spectroscopy obtained using Hubble, the Very Large Telescope (VLT), Spitzer, and Herschel, respectively. Furthermore, we detect several highly ionized nebular lines in R1 such as He II $\\lambda4686$ (ionization potential (IP) $\\sim54$ eV), C…",
+      "authors": [
+        "Oskar Aranguré",
+        "Nimisha Kumari",
+        "Claus Leitherer",
+        "Joris Witstok",
+        "Christophe Morisset",
+        "Renske Smit",
+        "Aida Wofford"
+      ],
+      "published": "2026-11-27",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · astro-ph.GA",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2611.38199v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38199v1",
+      "arxiv_id": "2611.38199",
+      "arxiv_url": "https://arxiv.org/abs/2611.38199v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "submm"
+      ],
+      "scores": {
+        "submm": 16.0
+      },
+      "matched": {
+        "submm": [
+          "far infrared",
+          "far-infrared",
+          "galaxies",
+          "galaxy",
+          "herschel",
+          "observations",
+          "telescope"
+        ]
+      },
+      "primary_topic": "submm"
+    },
+    {
+      "id": "p_c09583de28f5",
+      "title": "High-Q Superconducting Quarter-Wave Resonator for Cavity Levitodynamics",
+      "abstract": "Superconducting radio-frequency (SRF) resonators with high intrinsic quality factors ($Q_0$) provide long photon lifetimes, enabling high-coherence quantum memories and strong coupling to quantum systems. Magnetically levitated oscillators reach similarly high mechanical quality factors because they eliminate mechanical clamping and minimize thermal-contact losses, making them attractive platforms for precision sensing and hybrid quantum architectures. In this work, we present an electromechanical architecture that couples a high-$Q$ superconducting cavity to a magnetically levitated oscillator. We develop a 5.4 GHz SRF quarter-wave resonator, fabricated from bulk niobium and processed with state-of-the-art high-$Q$ surface treatments, that reaches an intrinsic quality factor of $Q_0 = 3.3\\times10^{9}$ at 1.5 K. A nominally identical cavity coated with Nb$_3$Sn sustains $Q_0 = 5\\times10^{8}$ up to 4 K, comparable to that of a bulk-niobium cavity operated at 2 K, providing a pathway toward higher-temperature operation. We then model the integration of a 1 mm diameter spherical magnet within the cavity and find that both the cavity resonance frequency and its loaded quality factor are highly sensitive to the oscillator displacement, and we identify stable levitation equilibria within the high-field region. Integrating an ultrahigh-coherence superconducting resonator with a levitated macroscopic oscillator opens a regime of cavity levitodynamics, providing new opportunities for magnetomechanics, quantum sensing, and precision measurement.",
+      "summary": "Superconducting radio-frequency (SRF) resonators with high intrinsic quality factors ($Q_0$) provide long photon lifetimes, enabling high-coherence quantum memories and strong coupling to quantum systems. Integrating an ultrahigh-coherence superconducting resonator with a levitated macroscopic oscillator opens a regime of cavity levitodynamics, providing new opportunities for magnetomechanics, quantum sensing, and precision measurement.",
+      "authors": [
+        "Nabin Raut",
+        "Uttar Pudasaini",
+        "Eric Lechner",
+        "Pashupati Dhakal",
+        "Peter Owen",
+        "Robert Rimmer",
+        "Jay Sharping",
+        "Michael E. Tobar",
+        "Andrea Vinante",
+        "Anne-Marie Valente-Feliciano",
+        "Shaoheng Wang"
+      ],
+      "published": "2026-11-27",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · quant-ph",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2611.38326v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38326v1",
+      "arxiv_id": "2611.38326",
+      "arxiv_url": "https://arxiv.org/abs/2611.38326v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "resonators"
+      ],
+      "scores": {
+        "resonators": 51.0
+      },
+      "matched": {
+        "resonators": [
+          "cavity",
+          "ghz",
+          "quality factor",
+          "radio frequency",
+          "resonator",
+          "resonators",
+          "superconducting",
+          "superconducting cavity",
+          "superconducting resonator"
+        ]
+      },
+      "primary_topic": "resonators"
     },
     {
       "id": "p_a55f4e07f598",
@@ -384,7 +1870,7 @@
       ],
       "published": "2026-11-27",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -423,7 +1909,7 @@
       ],
       "published": "2026-11-27",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -465,7 +1951,7 @@
       ],
       "published": "2026-11-27",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -525,7 +2011,7 @@
       ],
       "published": "2026-11-27",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -556,6 +2042,145 @@
       "primary_topic": "submm"
     },
     {
+      "id": "p_f9c57409d077",
+      "title": "Towards Experimentally Realizable Superconductors with Disorder-Aware Guided Diffusion",
+      "abstract": "To address the disconnect between computational predictions and experimental realization in AI-driven superconductor discovery pipelines, we fine-tune a diffusion foundation model on 7,183 metallic compounds with DFT-computed superconducting critical temperature ($T_c$) and predicted substitutional disorder probability, and employ classifier-free guidance to jointly steer generation toward ordered higher-$T_c$ superconductors. Relative to an unguided baseline, our joint guidance triples the fraction of unique generated structures predicted to be ordered and nearly triples their median predicted $T_c$. Structures generated from this model are then passed through a multi-stage screening pipeline that uses machine-learning models to assess disorder probability, novelty, thermodynamic and dynamical stability, and $T_c$. By comparing sets of guided, unguided and elementally substituted structures passed through the same pipeline, we find that joint guidance more than doubles the fraction of stable candidates predicted to superconduct above 5 K relative to unguided generation and nearly triples it relative to elemental substitution. Guidance, however, lowers the fraction of candidates that are thermodynamically stable. Substitution, in contrast, generates far more novel candidates and therefore yields at least as many stable, high-$T_c$ candidates.",
+      "summary": "To address the disconnect between computational predictions and experimental realization in AI-driven superconductor discovery pipelines, we fine-tune a diffusion foundation model on 7,183 metallic compounds with DFT-computed superconducting critical temperature ($T_c$) and predicted substitutional disorder probability, and employ classifier-free guidance to jointly steer generation toward ordered higher-$T_c$ superconductors. By comparing sets of guided,…",
+      "authors": [
+        "Andrew F. Valentini",
+        "Gabriele D. Di Gianluca",
+        "Pawan Prakash",
+        "James Grossmann",
+        "Jung Soo Kim",
+        "Melchior Jean",
+        "Benjamin Geisler",
+        "Gregory R. Stewart",
+        "James J. Hamlin",
+        "Peter J. Hirschfeld",
+        "Richard G. Hennig"
+      ],
+      "published": "2026-11-26",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · cond-mat.supr-con",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2611.36615v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.36615v1",
+      "arxiv_id": "2611.36615",
+      "arxiv_url": "https://arxiv.org/abs/2611.36615v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 20.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "compounds",
+          "critical temperature",
+          "superconducting",
+          "superconductor",
+          "superconductors"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_3fa3cefdf62e",
+      "title": "Tomographic Mapping of Primordial Minihalos through Rotational Emission Lines of Molecular Hydrogen",
+      "abstract": "The formation of the first gravitationally bound structures during the Dark Ages and Cosmic Dawn was accompanied by molecular cooling, driven mainly by rotational transitions of molecular hydrogen (\\(\\mathrm{H}_2\\)). The cumulative emission from unresolved primordial minihalos may produce a diffuse line-intensity background, offering a probe of early structure formation and radiative feedback. We calculate \\(\\mathrm{H}_2\\) rotational line luminosities over a broad range of minihalo masses and formation redshifts, and investigate the resulting three-dimensional intensity distribution and global spectrum over \\(6 \\le z \\le 35\\). We use the \\texttt{CosmoChem} chemical-kinetic and thermal-balance code to model non-equilibrium chemistry and rotational excitation during gravitational collapse and virialization. Halo luminosities are combined with \\texttt{21cmFAST} simulations to construct three-dimensional minihalo number-density and line-intensity fields. We find that \\(\\mathrm{H}_2\\) dominates molecular cooling, with the lowest rotational transitions contributing most. The ortho-\\(\\mathrm{H}_2\\) \\(J=3\\rightarrow1\\) line dominates near the emission peak at \\(ν_{\\mathrm{obs}}\\sim 1.75\\ \\mathrm{THz}\\). Although its spectral shape resembles the Cosmic Infrared Background, its amplitude is about eight orders of magnitude lower in our homogeneous-halo approximation. Internal density inhomogeneities may enhance \\(\\mathrm{H}_2\\) formation through three-body reactions and significantly increase the signal. A two-order-of-magnitude enhancement would bring it closer to the sensitivity of next-generation far-infrared and submillimetre missions such as FOSSIL. Joint observations of ortho- and para-\\(\\mathrm{H}_2\\) transitions could enable multi-line spectral tomography, identifying structures at common redshifts and tracing the spatial distribution of the first gravitationally bound objects.",
+      "summary": "The formation of the first gravitationally bound structures during the Dark Ages and Cosmic Dawn was accompanied by molecular cooling, driven mainly by rotational transitions of molecular hydrogen (\\(\\mathrm{H}_2\\)). We find that \\(\\mathrm{H}_2\\) dominates molecular cooling, with the lowest rotational transitions contributing most.",
+      "authors": [
+        "Yu. Kulinich",
+        "B. Novosyadlyj"
+      ],
+      "published": "2026-11-26",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · astro-ph.GA",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2611.36538v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.36538v1",
+      "arxiv_id": "2611.36538",
+      "arxiv_url": "https://arxiv.org/abs/2611.36538v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "submm"
+      ],
+      "scores": {
+        "submm": 22.0
+      },
+      "matched": {
+        "submm": [
+          "submillimetre",
+          "far infrared",
+          "far-infrared",
+          "thz",
+          "observations"
+        ]
+      },
+      "primary_topic": "submm"
+    },
+    {
+      "id": "p_c09a1d649515",
+      "title": "Reentrant Superconductivity in Strontium Titanate Micropillars Under Elastic Stress",
+      "abstract": "A superconducting pairing mechanism in carrier-doped SrTiO$_3$ remains a fundamental open question. Carefully tuning the material towards its quantum ferroelectric critical point is essential for studying this unconventional superconductivity because of the strong connection between the superconducting and quantum critical ferroelectric states. Strain is a promising tuning parameter, but past experiments on strain-tuned quantum-critical SrTiO$_3$ have yielded unexpected and inconsistent results. We address these challenges by performing scanning SQUID experiments on compressed micropillars of superconducting SrTiO$_3$. Our results reveal two distinct behaviors of the AC susceptibility under compressive stress, wherein the susceptibility is first suppressed at low stress, but then enhanced at high stress. This reentrant superconductivity suggests that the micropillar experiences a domain reorientation and explains previous contradictory experiments in the context of strain-tuning within the quantum critical models of superconductivity. In addition, our newly developed technique provides a unique set of advantages for future experiments on stress- or strain-tuned quantum materials.",
+      "summary": "A superconducting pairing mechanism in carrier-doped SrTiO$_3$ remains a fundamental open question. Our results reveal two distinct behaviors of the AC susceptibility under compressive stress, wherein the susceptibility is first suppressed at low stress, but then enhanced at high stress.",
+      "authors": [
+        "Jacob Franklin",
+        "Joshua Bedard",
+        "Brenna Petrelli",
+        "Ilya Sochnikov"
+      ],
+      "published": "2026-11-26",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01T18:57:06+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · cond-mat.supr-con",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2611.36638v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.36638v1",
+      "arxiv_id": "2611.36638",
+      "arxiv_url": "https://arxiv.org/abs/2611.36638v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 17.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "material",
+          "materials",
+          "superconducting",
+          "superconductivity"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
       "id": "p_38e4851004a4",
       "title": "Can integrated photometry and large-scale environment constrain the formation of polar rings in galaxies?",
       "abstract": "Polar-ring galaxies (PRGs) contain structures rotating in strongly misaligned planes that may form through mergers, tidal accretion, or filamentary gas supply. We test whether integrated photometry and present-day environments constrain these pathways. We fit two-component star-formation histories to GALEX, SDSS, and WISE photometry of nine PRGs with CIGALE and characterize their environments using Voronoi tessellation and DisPerSE applied to SDSS spectroscopic galaxies. For seven targets at $z \\geq 0.02$, we test 12 combinations of reconstruction scale and persistence threshold. Filament assignments account for reconstruction variability, filament widths inferred from galaxy-density profiles, and estimated halo virial radii. Star-formation rates span 0.014 to 0.944 solar masses per year. Bayesian estimates of the secondary star-formation decline timescale, $τ_2$, span 1.23 to 1.86 Gyr, with uncertainties of 1.21 to 1.41 Gyr and strongly overlapping intervals. The lack of far-infrared coverage of the dust-emission peak limits constraints on obscured star formation. SPRC056 is robustly filament-associated, SPRC260 lies in a transition regime, and SPRC027, UGC7576, and UGC7388 are robustly filament-distant. SPRC069 is sensitive to the reconstruction, while SPRC179 remains distant in every configuration but fails the formal spine-stability criterion. The data do not establish a relation between $τ_2$ and filament proximity. The reconstructed environments identify systems where filamentary supply is geometrically plausible at the observed epoch, but the integrated photometry cannot distinguish the formation pathways. Spatially resolved stellar-population and gas-kinematic measurements of the ring and host are needed to connect them to the inferred environment.",
@@ -571,7 +2196,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "arXiv"
       ],
@@ -594,12 +2219,12 @@
       },
       "matched": {
         "submm": [
+          "dust",
           "far infrared",
           "far-infrared",
-          "star formation",
-          "dust",
           "galaxies",
-          "galaxy"
+          "galaxy",
+          "star formation"
         ]
       },
       "primary_topic": "submm"
@@ -624,7 +2249,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -676,7 +2301,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -727,7 +2352,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -765,7 +2390,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -810,7 +2435,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -860,7 +2485,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -904,7 +2529,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -946,7 +2571,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -991,7 +2616,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1030,7 +2655,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1071,7 +2696,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1116,7 +2741,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1165,7 +2790,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1206,7 +2831,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1356,7 +2981,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1435,7 +3060,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1477,7 +3102,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1517,7 +3142,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1556,7 +3181,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1596,7 +3221,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1643,7 +3268,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1695,7 +3320,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1734,7 +3359,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1779,7 +3404,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1819,7 +3444,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1874,7 +3499,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1918,7 +3543,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1956,7 +3581,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2003,7 +3628,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2041,7 +3666,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2082,7 +3707,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2129,7 +3754,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2217,7 +3842,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2366,7 +3991,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2407,7 +4032,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2459,7 +4084,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2552,7 +4177,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2608,7 +4233,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2658,7 +4283,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2726,7 +4351,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2769,7 +4394,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "arXiv"
       ],
@@ -9799,7 +11424,7 @@
       ],
       "published": "2026-11-16",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -14023,7 +15648,7 @@
       ],
       "published": "2026-11-05",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-01T18:57:06+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"

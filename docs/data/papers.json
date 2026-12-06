@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-05T11:39:35+08:00",
-    "generated_label": "2026-12-05 11:39",
-    "today": "2026-12-05",
+    "generated_at": "2026-12-06T11:16:46+08:00",
+    "generated_label": "2026-12-06 11:16",
+    "today": "2026-12-06",
     "timezone_label": "UTC+8",
     "lookback_days": 7,
     "archive_days": 60,
-    "paper_count": 563,
-    "new_count": 0,
-    "digest_url": "digests/2026-12-05.md",
+    "paper_count": 575,
+    "new_count": 12,
+    "digest_url": "digests/2026-12-06.md",
     "archive_url": "digests/index.md"
   },
   "topics": [
@@ -78,6 +78,356 @@
     }
   ],
   "papers": [
+    {
+      "id": "p_6b5f0e2c98a0",
+      "title": "Концептуальная спецификация архитектуры Q-DDA / Q-GPU (Тома 1-9): Некриогенные квантово-цифровые детерминированные вычисления, солитонные диссипативные аттракторы и аппаратные барьеры безопасности ИИ - Моделирование спецификации в соавторстве Gemini (Google AI) - Co-Author / Theoretical & Systems Architecture Synthesis",
+      "abstract": "English Description This 9-volume conceptual specification introduces the Q-DDA (Quantum-Digital Deterministic Architecture) and its flagship silicon-free processor model, the Q-GPU (Quantum Graphics & Physics Processing Unit). Designed to operate at room temperature (T = 300 K) without cryogenic cooling, the architecture addresses two critical challenges of next-generation computing: the physical limits of classical semiconductor scaling and the existential safety risks of unconstrained analog/neuromorphic AI systems. By combining topological optical solitons in thin-film lithium niobate (LNOI) with a novel Dissipative Attractor mechanism governed by the GKSL/Lindblad master equation, Q-DDA collapses probabilistic quantum superpositions into deterministic, single-shot outputs within a 100-picosecond frame cycle. To ensure that machine intelligence remains strictly under human control, the architecture enforces hardware-level isolation barriers, including Resonator Amnesia (zero-state persistence via optical quench pulses), the Topological Axiomatic Corridor (Chern-invariant boundary constraints), and the Digital Air-Lock Gateway (Q-Bus protocol). Structure of the 9-Volume Specification: Vol. 1: Foundations - Overcoming the thermal wall of classical silicon and the cryogenic bottleneck of superconducting qubits. Vol. 2: Dissipative Attractor Mathematics - Lindblad jump operators, Kerr soliton self-trapping, and single-pass error suppression. Vol. 3: Q-GPU Pipeline - Silicon-free rendering via Clifford geometric algebra \\(Cl(3,1)\\) and direct Light Field synthesis without rasterization. Vol. 4: Q-Bus & Digital Gateway - 100-ps synchronous optical framing, side-channel shielding, and hardware security watchdogs. Vol. 5: Q-RAM & VTC Compiler - Passive holographic storage (\"frozen light\" via EIT) and Variational Topological Compilation (Q-World DSL). Vol. 6: SOI & Q-BCI \"Mirror\" - Symmetric Optical Interface for direct physical reality coupling and a non-invasive diamond NV-center brain-computer interface protected by the \"Optical Diode of Consciousness.\" Vol. 7: Quantum Robotics - Zero-latency optical sensory loops and the Deterministic Kinematic Supervisor (DKS). Vol. 8: LNOI Manufacturing - Monolithic heterogeneous integration (Q-Fab 1.0), quantum-dot lasers, and Q-Shield topological packaging. Vol. 9: Quantum Continuum & Glossary - Distributed Q-Net architecture, Net-AirLock invariants, 2026-2040 roadmap, and unified terminology registry. Описание на русском языке Данная 9-томная концептуальная техническая спецификация представляет архитектуру Q-DDA (Квантово-цифровая детерминированная архитектура) и модель бескремниевого процессора Q-GPU (Квантовый графический и физический процессор). Разработанная для работы при комнатной температуре (T = 300 K) без криогенного охлаждения, система решает две ключевые проблемы вычислений будущего: физический предел масштабирования классического кремния и риски потери контроля над саморазвивающимися аналого-нейроморфными системами ИИ. Объединяя топологические оптические солитоны на платформе тонкоплёночного ниобата лития (LNOI) с механизмом Диссипативного Аттрактора (на базе мастер-уравнения ГКСЛ/Линдблада), архитектура Q-DDA за один 100-пикосекундный такт схлопывает вероятностную суперпозицию в детерминированный цифровой результат без многократного усреднения. Для сохранения абсолютного барьера между машиной и человеком в топологию кристалла вшиты аппаратные контуры безопасности: «Амнезия Резонатора» (принудительное обнуление среды импульсом сброса), «Аксиоматический Коридор» и трёхступенчатый «Цифровой Шлюз» протокола Q-Bus. Состав спецификации (Тома 1-9): Том 1: Фундаментальные основы парадигмы и преодоление кризиса кремниевых и криогенных систем. Том 2: Математический аппарат Диссипативного Аттрактора и однопроходное подавление квантовых ошибок. Том 3: Конвейер бескремниевого Q-GPU, алгебра Клиффорда \\(Cl(3,1)\\) и прямой рендеринг светового поля (Light Field). Том 4: Аппаратный «Квантовый Изолятор», пикосекундные тайминги протокола Q-Bus и логика «Цифрового Шлюза». Том 5: Пассивная квантово-оптическая память Q-RAM («замороженный свет» на эффекте EIT) и Вариационно-Топологическая Компиляция (VTC). Том 6: Протокол прямого оптического сопряжения с реальностью (SOI) и нейроинтерфейс Q-BCI «Зеркало» с «Оптическим Диодом Сознания». Том 7: Автономная квантовая робототехника и аппаратный «Детерминированный Кинематический Супервизор» (DKS). Том 8: Промышленная технология производства чипов на ниобате лития (LNOI), интегральные лазеры и топологическая упаковка. Том 9: Глобальный квантовый континуум связи (Q-Net), дорожная карта стандартизации (2026-2040 гг.) и сводный глоссарий.",
+      "summary": "English Description This 9-volume conceptual specification introduces the Q-DDA (Quantum-Digital Deterministic Architecture) and its flagship silicon-free processor model, the Q-GPU (Quantum Graphics & Physics Processing Unit). Designed to operate at room temperature (T = 300 K) without cryogenic cooling, the architecture addresses two critical challenges of next-generation computing: the physical limits of classical semiconductor scaling and the…",
+      "authors": [
+        "Anton M"
+      ],
+      "published": "2026-12-04",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06T11:16:46+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.24803353",
+      "doi_url": "https://doi.org/10.5281/zenodo.24803353",
+      "url": "https://doi.org/10.5281/zenodo.24803353",
+      "pdf_url": "",
+      "openalex_id": "W7242591057",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 12.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "thin film",
+          "film",
+          "superconducting"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_2549ff1aa63b",
+      "title": "Visible dual-comb spectroscopy across more than 100 THz with lithium niobate nanophotonic waveguides",
+      "abstract": "Broadband and high-resolution spectroscopy in the visible and ultraviolet is central to advances in multiple fields, including fundamental quantum physics, biology, atmospheric science and astronomy. Traditionally, these measurements are performed with grating or Fourier-transform spectrometers using incoherent light sources. Leveraging coherent light enables powerful frequency-comb-based techniques, but is limited by the technical complexity of efficiently generating broad spectral bandwidths from relatively narrowband and spectrally distant laser sources. Current visible dual-comb spectrometers require implicit compromises between optical bandwidth, experimental simplicity, and acquisition speed. In this work, we introduce a simple and efficient dual-comb spectrometer that converts robust Er:fiber frequency combs from the near-infrared to the ultraviolet and visible with thin-film lithium niobate (TFLN) nanophotonic waveguides. Using real-time signal processing, we retrieve coherently averaged dual-comb spectra over nearly 120 THz of simultaneous bandwidth in the visible with 100 MHz spectral resolution. With these capabilities, we measure the broadband absorption spectrum of molecular iodine (I2), demonstrating the broadest visible spectral coverage of a dual-comb spectrometer to date. Additional measurements of NO2, atomic rubidium, and atomic sodium further illustrate the achievable combination of spectroscopic bandwidth, resolution, and intrinsic frequency accuracy. Our results demonstrate the powerful integration of low-power frequency combs, nonlinear nanophotonics, and digital signal processing to enable a compact, efficient, and versatile approach to high-resolution mapping of complex absorption spectra across 500 THz in the UV-visible and near-infrared spectral regions for multiple applications beyond the research lab.",
+      "summary": "Broadband and high-resolution spectroscopy in the visible and ultraviolet is central to advances in multiple fields, including fundamental quantum physics, biology, atmospheric science and astronomy. With these capabilities, we measure the broadband absorption spectrum of molecular iodine (I2), demonstrating the broadest visible spectral coverage of a dual-comb spectrometer to date.",
+      "authors": [
+        "Carter Mashburn",
+        "Kristina F. Chang",
+        "Michael Wahl",
+        "Mathieu Walsh",
+        "Daniel I. Herman",
+        "Matthew Heyrich",
+        "Tsung-Han Wu",
+        "Nazanin Hoghooghi",
+        "Ryoto Sekine",
+        "Luis M. Ledezma",
+        "Emily Jerris",
+        "Alireza Marandi",
+        "Jérôme Genest",
+        "Scott A. Diddams"
+      ],
+      "published": "2026-12-04",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06T11:16:46+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Light Science & Applications",
+      "doi": "10.1038/s41377-026-02517-w",
+      "doi_url": "https://doi.org/10.1038/s41377-026-02517-w",
+      "url": "https://doi.org/10.1038/s41377-026-02517-w",
+      "pdf_url": "https://www.nature.com/articles/s41377-026-02517-w.pdf",
+      "openalex_id": "W7128514507",
+      "oa": true,
+      "type": "article",
+      "citations": 1,
+      "topics": [
+        "submm",
+        "submm_optics"
+      ],
+      "scores": {
+        "submm": 11.0,
+        "submm_optics": 16.0
+      },
+      "matched": {
+        "submm": [
+          "astronomy",
+          "thz"
+        ],
+        "submm_optics": [
+          "thz",
+          "waveguides"
+        ]
+      },
+      "primary_topic": "submm_optics"
+    },
+    {
+      "id": "p_d5010d982a6e",
+      "title": "Three-Dimensional Imaging of High-Density Dislocation Networks and Their Interactions Using Multislice Electron Ptychography",
+      "abstract": "The development of novel devices often involves combining functional materials and substrates, each chosen for properties such as low-loss or thermal conductivity. This, however, can introduce a large lattice mismatch and high density of structural defects that may limit device performance by trapping charge or creating leakage pathways. Such is the case for integrating superconducting TiN with a low-loss sapphire substrate. Here we use the depth-sectioning capabilities of multislice electron ptychography to image an epitaxial TiN/sapphire interface, revealing a dense network of dislocations and their atomic-scale interactions in three dimensions. We find misfit dislocations spaced ∼1.6 nm apart and track the out-of-plane crossings of the misfits as well as transitions into threading and screw dislocations, details which are obscured in conventional imaging methods. The ability to correlate specific dislocation types and their interactions in extremely small volumes and at high densities is valuable for understanding structure-property relations even in modern, scaled devices.",
+      "summary": "The development of novel devices often involves combining functional materials and substrates, each chosen for properties such as low-loss or thermal conductivity. We find misfit dislocations spaced ∼1.6 nm apart and track the out-of-plane crossings of the misfits as well as transitions into threading and screw dislocations, details which are obscured in conventional imaging methods.",
+      "authors": [
+        "Eegene Chung",
+        "Anand Ithepalli",
+        "Naomi A. Pieczulewski",
+        "Chia-Hao Lee",
+        "Steven E. Zeltmann",
+        "K. Park",
+        "Celesta S. Chang",
+        "Debdeep Jena",
+        "David A. Muller"
+      ],
+      "published": "2026-12-04",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06T11:16:46+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Nano Letters",
+      "doi": "10.1021/acs.nanolett.6c04799",
+      "doi_url": "https://doi.org/10.1021/acs.nanolett.6c04799",
+      "url": "https://doi.org/10.1021/acs.nanolett.6c04799",
+      "pdf_url": "https://pubs.acs.org/nalefd/article-pdf/doi/10.1021/acs.nanolett.6c04799/69380938/acs.nanolett.6c04799.pdf",
+      "openalex_id": "W7214105900",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 12.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "materials",
+          "superconducting",
+          "tin"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_a61b3e97dc74",
+      "title": "Superconductivity and non-Fermi liquid metals in a charge-1/3 anyon fluid",
+      "abstract": "We revisit the charge-1/3 anyon fluid obtained by doping the ν = 2/3 Jain fractional Chern insulator (FCI). In the standard composite fermion description, the doped anyons fractionalize into three translation-related flavors of secondary composite fermions, whose gauge-mediated interactions drive a robust inter-flavor pairing instability. In our previous work, we analyzed a flavor-asymmetric paired state and obtained a charge-ordered Fermi liquid. Inspired by a recent paper, we consider an alternative flavor-symmetric paired state and show that it is an SC* state: a charge-2e condensate that coexists with residual Z2 topological order. The weak and strong pairing regimes share the same intrinsic topological order but differ in chiral central charge, giving c- = 7/2 and c- = 2. We further show how other proposed effective field theories fit within the same composite fermion description, and argue that across the doping driven FCI-to-superconductor transition, localized anyons evolve into Bogoliubov quasiparticles rather than vortices. At low doping, we identify an approximate SU(3)-symmetric regime in which the system instead realizes a non-Fermi liquid Z3 Orthogonal Metal with three charge-1/3 fermion pockets and no sharp electron quasiparticle. Finally, we comment on the energetics of various possible ground states and discuss implications for experiments in moire materials.",
+      "summary": "We revisit the charge-1/3 anyon fluid obtained by doping the ν = 2/3 Jain fractional Chern insulator (FCI). Inspired by a recent paper, we consider an alternative flavor-symmetric paired state and show that it is an SC* state: a charge-2e condensate that coexists with residual Z2 topological order.",
+      "authors": [
+        "Zhengyan Darius Shi",
+        "T. Senthil"
+      ],
+      "published": "2026-12-04",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06T11:16:46+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Physical review. B./Physical review. B",
+      "doi": "10.1103/q6b9-b43v",
+      "doi_url": "https://doi.org/10.1103/q6b9-b43v",
+      "url": "https://arxiv.org/abs/2606.20403",
+      "pdf_url": "https://arxiv.org/pdf/2606.20403",
+      "openalex_id": "W7165397106",
+      "oa": true,
+      "type": "article",
+      "citations": 21,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 21.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "materials",
+          "quasiparticle",
+          "quasiparticles",
+          "superconductivity",
+          "superconductor"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_b87b794292c3",
+      "title": "Raman scattering at SECUF and its applications to correlated electron systems",
+      "abstract": "Raman scattering is a powerful, contact-free probe of the lattice, charge, and spin degrees of freedom of correlated electron systems, and it is naturally compatible with extreme sample environments. The A5 Raman experimental station of the Synergetic Extreme Condition User Facility (SECUF) in Huairou, Beijing, provides polarization-resolved, micro-focused Raman scattering with temperatures from 1.8 K to 500 K, magnetic fields up to 14 T, and hydrostatic pressures up to about 30 GPa, with a lowest measurable Raman shift of about 10 cm -1 and a spectral resolution of about 0.2 cm -1. This review examines selected A5-associated studies of superconductors, charge-ordered and Mott materials, frustrated magnets, and systems hosting chiral phonons. Rather than treating these results as separate material-specific cases, we identify three recurring roles of Raman spectroscopy: phonon symmetries and polarization selection rules constrain lattice structure and ordering; phonon frequencies, linewidths, and Fano line shapes probe couplings among lattice, charge, and spin degrees of freedom; and field- or helicity-resolved spectra reveal crystal-field excitations and magnetization-coupled phonon responses. These examples also distinguish direct Raman observations from broader physical interpretations, which often rely on complementary transport, second-harmonic generation, neutron or muon measurements, and theoretical modeling. We conclude by discussing how the station’s spectroscopic capabilities support such multi-probe investigations and by identifying opportunities for future studies under combined extreme conditions.",
+      "summary": "Raman scattering is a powerful, contact-free probe of the lattice, charge, and spin degrees of freedom of correlated electron systems, and it is naturally compatible with extreme sample environments. Rather than treating these results as separate material-specific cases, we identify three recurring roles of Raman spectroscopy: phonon symmetries and polarization selection rules constrain lattice structure and ordering; phonon frequencies, linewidths, and…",
+      "authors": [
+        "Tianrui Ding",
+        "Feng Jin",
+        "Qingming Zhang"
+      ],
+      "published": "2026-12-04",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06T11:16:46+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Chinese Physics B",
+      "doi": "10.1088/1674-1056/aeca26",
+      "doi_url": "https://doi.org/10.1088/1674-1056/aeca26",
+      "url": "https://doi.org/10.1088/1674-1056/aeca26",
+      "pdf_url": "https://iopscience.iop.org/article/10.1088/1674-1056/aeca26/pdf",
+      "openalex_id": "W7242651291",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 15.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "crystal",
+          "material",
+          "materials",
+          "superconductors"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_38d5d6c0a114",
+      "title": "Optical Conductivity Signatures of Strong Correlations and Multiband Electronic Structure in Infinite-Layer Nickelates",
+      "abstract": "Since the discovery of superconductivity in infinite-layer nickelates, there have been extensive efforts to unravel their electronic structure and pairing mechanism. In particular, understanding how the electronic structure evolves with doping is essential for clarifying theoretical models of superconductivity in nickelates. Here we present studies of the optical conductivity of Nd1-xSrxNiO2 thin films spanning the full phase diagram 0.025 < x < 0.30 using spectroscopic ellipsometry. The data are consistent with a two-band Drude model, which allows the decomposition of the intraband response into distinct contributions. One is from a ‘narrow’ Drude term which we associate with electron bands, and the other a ‘broad’ Drude term linked to the hole band with strong correlations. Increasing Sr doping leads to an expansion of the hole band spectral weight, and a corresponding reduction in the electron band, indicative of the multiband electronic structure and a doping-driven evolution of the low-energy electronic response. Both doping and temperature-dependent optical spectra display significant spectral weight transfer from high to low energy, a hallmark of strong electronic correlations. In the superconducting state at optimal doping (x = 0.15), both electron and hole bands contribute to the superconducting condensate, suggestive of multiband superconductivity.",
+      "summary": "Since the discovery of superconductivity in infinite-layer nickelates, there have been extensive efforts to unravel their electronic structure and pairing mechanism. Here we present studies of the optical conductivity of Nd1-xSrxNiO2 thin films spanning the full phase diagram 0.025 < x < 0.30 using spectroscopic ellipsometry.",
+      "authors": [
+        "Woo Jin Kim",
+        "Kyuho Lee",
+        "Eun Kyo Ko",
+        "Jaeseok Son",
+        "Yonghun Lee",
+        "Yijun Yu",
+        "S. J. Moon",
+        "Tae Won Noh",
+        "Harold Y. Hwang"
+      ],
+      "published": "2026-12-04",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06T11:16:46+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Physical Review Letters",
+      "doi": "10.1103/6mmg-k9yp",
+      "doi_url": "https://doi.org/10.1103/6mmg-k9yp",
+      "url": "http://arxiv.org/abs/2602.09567",
+      "pdf_url": "https://arxiv.org/pdf/2602.09567",
+      "openalex_id": "W7128626374",
+      "oa": true,
+      "type": "article",
+      "citations": 4,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 15.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "films",
+          "superconducting",
+          "superconductivity",
+          "thin films"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_77d270d3e92d",
+      "title": "Dynamically reconfigurable dual-band circular dichroism in a terahertz hybrid dielectric-graphene metasurface",
+      "abstract": "Circular dichroism (CD) is a crucial physical quantity characterizing the differential response of chiral systems to circularly polarized light, holding broad application value in polarization control, chiral recognition, and high-sensitivity sensing. However, existing metasurface devices predominantly operate in single-band or static regimes, failing to meet the demands for multiband coordinated control and dynamic tunability. To overcome these limitations, we numerically investigate a dynamic metasurface based on a polymethylpentene (TPX)-LiTaO 3 -graphene hybrid platform. By introducing multiple geometric symmetry breakings, two strong and spectrally distinguishable CD resonances are achieved within the target spectral range, thereby enabling a dual-band CD response. The corresponding maximum CD values reach 0.89 and 0.99, with Q factors of 36 283 and 9202, respectively. The CD enhancement mechanism is elucidated through k -space analysis, multipole decomposition, and electric field distributions. Furthermore, dynamic modulation of the dual-band CD is achieved via Fermi level tuning of graphene, which modifies its surface conductivity. The two resonances exhibit distinct absolute CD modulation amplitudes of 0.86 and 0.54, respectively. The sensing performance of the proposed chiral metasurface is evaluated, and the results show that the dual-band CD resonances exhibit different sensitivities to changes in the surrounding refractive index, providing two distinguishable sensing channels. This work presents a novel strategy for dynamically controlling multi-band chiral light fields, with potential applications in electrically tunable terahertz chiral devices and dual-resonance refractive-index sensing.",
+      "summary": "Circular dichroism (CD) is a crucial physical quantity characterizing the differential response of chiral systems to circularly polarized light, holding broad application value in polarization control, chiral recognition, and high-sensitivity sensing. The sensing performance of the proposed chiral metasurface is evaluated, and the results show that the dual-band CD resonances exhibit different sensitivities to changes in the surrounding refractive index,…",
+      "authors": [
+        "Yawei Dou",
+        "Yunping Qi",
+        "Jiayong Hu",
+        "Xiangxian Wang"
+      ],
+      "published": "2026-12-04",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06T11:16:46+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Journal of Physics D Applied Physics",
+      "doi": "10.1088/1361-6463/aebe3a",
+      "doi_url": "https://doi.org/10.1088/1361-6463/aebe3a",
+      "url": "https://doi.org/10.1088/1361-6463/aebe3a",
+      "pdf_url": "https://iopscience.iop.org/article/10.1088/1361-6463/aebe3a/pdf",
+      "openalex_id": "W7225345397",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "submm_optics"
+      ],
+      "scores": {
+        "submm_optics": 16.0
+      },
+      "matched": {
+        "submm_optics": [
+          "metasurface",
+          "terahertz"
+        ]
+      },
+      "primary_topic": "submm_optics"
+    },
+    {
+      "id": "p_b71687055aee",
+      "title": "Discovery of novel Ni-Based Layered Structure and its Derivatives",
+      "abstract": "The recent discovery of superconductivity in La 3 Ni 2 O 7 under pressure, with a transition temperature T c of approximately 80 K, has ignited a renewed interest in exploring novel Ni-based layered structures. Here, by introducing Sb substitution into a known superconducting family La 2 O 2 (Ni 1- x Cu x) 5 Sb 3, we have uncovered La 2 O 2 Ni 5 Sb 3 (Immm) with an orthorhombic distortion persisting up to 825 K and an inferred orthorhombic-to-tetragonal transition possibly above this temperature. Through Cu substitution at the Ni site in La 2 O 2 (Ni 1- x Cu x) 5 Sb 3, we successfully synthesized two novel compounds: LaONi 2- δ Cu 2 Sb 2 (P4/nmm) and LaOCu 2- δ Sb (Cmma). We have detailed the structural evolution with doping and temperature in the above three phases and conducted preliminary measurements of their ambient pressure properties. Further investigations, particularly regarding their high-pressure response, are highly anticipated to unveil unprecedented phenomena in these newly discovered layered structures.",
+      "summary": "The recent discovery of superconductivity in La 3 Ni 2 O 7 under pressure, with a transition temperature T c of approximately 80 K, has ignited a renewed interest in exploring novel Ni-based layered structures. We have detailed the structural evolution with doping and temperature in the above three phases and conducted preliminary measurements of their ambient pressure properties.",
+      "authors": [
+        "Xu Chen",
+        "Jian-gang Guo",
+        "Tianping Ying"
+      ],
+      "published": "2026-12-04",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06T11:16:46+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Chinese Physics B",
+      "doi": "10.1088/1674-1056/aeca20",
+      "doi_url": "https://doi.org/10.1088/1674-1056/aeca20",
+      "url": "https://doi.org/10.1088/1674-1056/aeca20",
+      "pdf_url": "https://iopscience.iop.org/article/10.1088/1674-1056/aeca20/pdf",
+      "openalex_id": "W7242579386",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 14.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "compounds",
+          "superconducting",
+          "superconductivity",
+          "transition temperature"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
     {
       "id": "p_1467a93cf2ea",
       "title": "Quantum displacement sensing with a superconducting microwave cavity containing more than 1000 thermal photons",
@@ -230,7 +580,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -270,7 +620,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -312,7 +662,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -320,7 +670,7 @@
       "doi": "10.12693/aphyspola.150.s173",
       "doi_url": "https://doi.org/10.12693/aphyspola.150.s173",
       "url": "https://doi.org/10.12693/aphyspola.150.s173",
-      "pdf_url": "",
+      "pdf_url": "https://appol.ifpan.edu.pl/index.php/appa/article/download/150_S175/150_S173",
       "openalex_id": "W7242478448",
       "oa": true,
       "type": "article",
@@ -377,7 +727,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -425,7 +775,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv"
       ],
@@ -492,7 +842,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -544,7 +894,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv"
       ],
@@ -592,7 +942,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -680,7 +1030,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv"
       ],
@@ -719,7 +1069,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -769,7 +1119,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv"
       ],
@@ -817,7 +1167,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1033,7 +1383,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1080,7 +1430,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1123,7 +1473,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1169,7 +1519,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1226,7 +1576,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1270,7 +1620,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1311,7 +1661,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1358,7 +1708,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1408,7 +1758,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1453,7 +1803,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1495,7 +1845,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1563,7 +1913,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1619,7 +1969,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1666,7 +2016,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1710,7 +2060,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1754,7 +2104,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1809,7 +2159,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1850,7 +2200,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2134,6 +2484,204 @@
       "primary_topic": "superconducting_materials"
     },
     {
+      "id": "p_7320ecc87b6c",
+      "title": "The ultrafast superconducting diode effect",
+      "abstract": "Nonreciprocal transport is generally observed in superconductors in which time-reversal and inversion symmetries are simultaneously broken. This effect, which may become one of the backbones for future superconducting electronics, arises from asymmetric vortex transport. However, vortex transport is also intrinsically dissipative and limited in speed. Here, we report on the discovery of ultrafast nonreciprocal transport in current-biased centrosymmetric superconductors. For NbN films biased with a quasi-DC supercurrent, picosecond current pulses with the same sign as the bias experience a resistive impedance, whereas pulses of opposite polarity encounter an inductive response. Strikingly, the effect is at least three orders of magnitude faster than in conventional superconducting vortex diodes. We demonstrate rectification of a 100-GHz signal, with dissipation levels of a few fJ per cycle. We foresee potential for superconducting logic elements operating at THz bit rates with aJ energy dissipation per operation.",
+      "summary": "Nonreciprocal transport is generally observed in superconductors in which time-reversal and inversion symmetries are simultaneously broken. We demonstrate rectification of a 100-GHz signal, with dissipation levels of a few fJ per cycle.",
+      "authors": [
+        "E. Wang",
+        "Mariana Chávez-Cervantes",
+        "J. Satapathy",
+        "T. Matsuyama",
+        "Guido Meier",
+        "X. M. Zhang",
+        "L. You",
+        "Filip Marijanović",
+        "J. B. Curtis",
+        "Eugene Demler",
+        "A. Cavalleri"
+      ],
+      "published": "2026-12-01",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06T11:16:46+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Newton",
+      "doi": "10.1016/j.newton.2026.100764",
+      "doi_url": "https://doi.org/10.1016/j.newton.2026.100764",
+      "url": "https://doi.org/10.1016/j.newton.2026.100764",
+      "pdf_url": "",
+      "openalex_id": "W7161775068",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 18.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "films",
+          "nbn",
+          "superconducting",
+          "superconductors"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_8f7c47e1d457",
+      "title": "Radiopurity material assays and radiation exposure projections for superconducting qubit measurements at SNOLAB",
+      "abstract": "Interactions of cosmic rays and other forms of ionizing radiation pose a significant challenge to the reliable operation of state-of-the-art quantum devices and error correction in quantum computing. Such devices are often based on superconducting circuits which are typically fabricated on semiconductor substrates. Shielded by 2 km of rock overburden, the Cryogenic Underground TEst facility (CUTE) at SNOLAB provides a unique ultra-low radiation environment to probe the performance of quantum technologies. In this article, we present the findings of an extensive material assaying program in preparation for the first underground operation of superconducting qubits at SNOLAB. The radioactivity levels identified by the material assays enter a thorough Monte Carlo study based on the Geant4 particle physics tracking code. From these simulations, we estimate the rates of energy deposits from radiogenic sources expected for a quantum-device assembly operated in the CUTE facility. We further characterize the spectral components of the projected background and identify the dominant particle interaction types. Finally, we outline how crystal dynamics simulations using the G4CMP solid-state physics extension for Geant4 can inform the community-wide efforts to identify effective strategies to mitigate the effects of high-energy particle impacts.",
+      "summary": "Interactions of cosmic rays and other forms of ionizing radiation pose a significant challenge to the reliable operation of state-of-the-art quantum devices and error correction in quantum computing. In this article, we present the findings of an extensive material assaying program in preparation for the first underground operation of superconducting qubits at SNOLAB.",
+      "authors": [
+        "Y. Ahmed",
+        "B. Binoy",
+        "R. Bunker",
+        "D. Chauhan",
+        "P. Delsing",
+        "R. Germond",
+        "J. Hall",
+        "Z. Hong",
+        "A. Iqbal",
+        "V. Iyer",
+        "A. Klepikova",
+        "A. Kubik",
+        "S. P. Mantry",
+        "A. C. Masuskapoe",
+        "C. C. Monk",
+        "G. Peng",
+        "P. Qin",
+        "W. Rau",
+        "T. Reynolds",
+        "M. Stukel",
+        "C. M. Wilson",
+        "B. Zatschler",
+        "S. Zatschler",
+        "A. Zuniga"
+      ],
+      "published": "2026-12-01",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06T11:16:46+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Journal of Instrumentation",
+      "doi": "10.1088/1748-0221/21/12/p12016",
+      "doi_url": "https://doi.org/10.1088/1748-0221/21/12/p12016",
+      "url": "https://doi.org/10.1088/1748-0221/21/12/p12016",
+      "pdf_url": "",
+      "openalex_id": "W7169799035",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 18.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "crystal",
+          "material",
+          "superconducting"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_afb33994777d",
+      "title": "Astroquímica da Nebulosa de Órion: identificação de moléculas na região OMC-1 por meio de rotinas computacionais em Python",
+      "abstract": "This work investigated the chemical signature of “Region 5” (OMC-1_Region5, one of theseven numbered fields of ALMA project 2017.1.01353.S; a project-specific name) of the OMC-1 molecular cloud in the Orion Complex, aiming to understand thermodynamic processes inmassive star nurseries and to strengthen methodologies that integrate astronomical research witheducation and the popularization of science in different academic settings. The methodology wasgrounded in the computational processing of astrophysical data using the Python language in aJupyter Notebook environment. Starting from a high-resolution three-dimensional data cubein FITS format from the ALMA observatory, corresponding to the region’s identification file, datareduction and spatial mapping were executed to isolate the maximum emission pixel and extractthe preliminary one-dimensional spectrum. For spectral analysis and identification, automatedroutines using the astroquery library were employed for simultaneous queries to the internationalmolecular databases JPL and CDMS via Splatalogue. Due to the characteristics of the interstellarenvironment, a thermodynamic filter was applied to limit searches to transitions with upper-stateenergy below 500 K, a value compatible with the excitation temperatures expected in hot cores,complemented by a qualitative contextual screening to discard chemical species incompatible withthe chemical inventory of massive star-forming regions. Five peaks above 6σ were detected inthe spectrum of the maximum-emission pixel (X=110, Y=289), about 21 arcseconds from thenominal center of Orion KL. Adopting an LSR velocity of +7 km/s, typical of Orion KL, thefive peaks were associated with known candidates in the region: methanol (CH3OH, 232.41and 232.94 GHz), ethanol (C2H5OH, 233.57 GHz), methyl formate (CH3OCHO, 233.77 GHz),and a probable blended line at 234.01 GHz, with 13 CH3OH and CH3OCHO as candidates, allconsistent with the Eu /k < 500 K filter and with velocities between 6.9 and 7.3 km/s. Because itrests on a single spectrum, the identification is preliminary. The workflow, however, relies onlyon public data and free software (Python, astropy, astroquery, and Jupyter Notebook) and canbe reproduced and adapted to undergraduate courses, teacher training, and science outreach indifferent contexts.",
+      "summary": "This work investigated the chemical signature of “Region 5” (OMC-1_Region5, one of theseven numbered fields of ALMA project 2017.1.01353.S; a project-specific name) of the OMC-1 molecular cloud in the Orion Complex, aiming to understand thermodynamic processes inmassive star nurseries and to strengthen methodologies that integrate astronomical research witheducation and the popularization of science in different academic settings. Five peaks above 6σ were…",
+      "authors": [
+        "Thayllan Anthony de Oliveira",
+        "Leandro Donizete Moraes",
+        "Lânia Auxiliadora Pereira Cosntâncio",
+        "Maikon Luiz Mirkoski",
+        "Airton Monte Serrat Borin",
+        "Robson Humberto Rosa",
+        "Rafael Ferreira"
+      ],
+      "published": "2026-12-01",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06T11:16:46+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Physicae Organum",
+      "doi": "10.26512/2446-564x2026e64679",
+      "doi_url": "https://doi.org/10.26512/2446-564x2026e64679",
+      "url": "https://doi.org/10.26512/2446-564x2026e64679",
+      "pdf_url": "https://periodicos.unb.br/index.php/physicae/article/download/64679/46078",
+      "openalex_id": "W7242508355",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "submm"
+      ],
+      "scores": {
+        "submm": 13.0
+      },
+      "matched": {
+        "submm": [
+          "alma",
+          "astronomical",
+          "astrophysical",
+          "molecular cloud",
+          "observatory"
+        ]
+      },
+      "primary_topic": "submm"
+    },
+    {
+      "id": "p_e0420eea9e90",
+      "title": "Altermagnetic superconductivity from proximity coupling to noncollinear compensated magnetism in Mn3Pt",
+      "abstract": "Altermagnets have emerged as a distinct class of magnetic systems that exhibit spin splitting of electronic bands while retaining zero magnetization. This combination makes them a promising platform for time-reversal symmetry-breaking superconducting phenomena, although identifying material platforms remains an important challenge. Here, we develop a theory for the superconducting diode effect in a Mn 3 Pt-superconductor heterostructure. Using both a symmetry analysis and model calculations on the breathing kagome lattice, we show how the altermagnetic spin textures in Mn 3 Pt generate a spin splitting of the electronic bands that remains magnetization free even in the presence of spin-orbit coupling and, upon taking into account the proximity coupling across the interface, produces a superconducting diode effect. We also demonstrate that the angular dependence of the critical current provides a probe of the magnetic order. We hope that our work will contribute to the understanding of candidate materials for altermagnet-superconductor hybrid devices.",
+      "summary": "Altermagnets have emerged as a distinct class of magnetic systems that exhibit spin splitting of electronic bands while retaining zero magnetization. Using both a symmetry analysis and model calculations on the breathing kagome lattice, we show how the altermagnetic spin textures in Mn 3 Pt generate a spin splitting of the electronic bands that remains magnetization free even in the presence of spin-orbit coupling and, upon taking into account the…",
+      "authors": [
+        "Constantin Schrade",
+        "Sujit Manna",
+        "Mathias S. Scheurer"
+      ],
+      "published": "2026-12-01",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06T11:16:46+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Newton",
+      "doi": "10.1016/j.newton.2026.100765",
+      "doi_url": "https://doi.org/10.1016/j.newton.2026.100765",
+      "url": "https://doi.org/10.1016/j.newton.2026.100765",
+      "pdf_url": "",
+      "openalex_id": "W7119525673",
+      "oa": true,
+      "type": "article",
+      "citations": 11,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 20.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "material",
+          "materials",
+          "superconducting",
+          "superconductivity",
+          "superconductor"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
       "id": "p_30616f97defe",
       "title": "THE LAW OF OMNIDIRECTIONAL PRESSURE / The Law of The Determinant Weight of the Matter / ‌The Law of Intransposability of Relative Resistance‌ / The End of The Centenary Gravitational Mythology / Electricity - The Non-Negotiable Law of Primary Air Shockwave Propagation / THE END OF THE INVISIBLE PARTICLES CHASING ERA by Sam Coole - 1 December 2026",
       "abstract": "New Physics Laws by Sam Coole. THE LAW OF OMNIDIRECTIONAL PRESSURE by Sam Coole The Law of The Determinant Weight of the Matter by Sam Coole ‌The Law of Intransposability of Relative Resistance‌ by Sam Coole The End of The Centenary Gravitational Mythology by Sam Coole Electricity - The Non-Negotiable Law of Primary Air Shockwave Propagation by Sam Coole The Mandatory Law of the Electro Conductive Porosity by Sam Coole THE END OF THE INVISIBLE PARTICLES CHASING ERA by Sam Coole 10.5281/zenodo.24731058 -----------------------Coole------------------------- All Rights Reserved ®️ Globally Copyrighted ©️ Globally Patented TM️ Dna@samcoole.com Samcoole.com Sam Coole Legacy Foreword Standalone / December 1 / 2026 To be Updated. The Gas Pressure Reality That Was Hidden in Plain Sight for many Years of myths: No Invisible Gravitational Force Required For three centuries, the global physics community has wrapped the observable, tangible behavior of falling, flying, and fluctuating objects in the fictional, mathematically elegant narrative of an invisible, long-range gravitational force stretching out from the core of the planet to drag all mass downward This was never a necessary explanation The full, unmodified truth has been sitting in front of every human being on Earth, completely visible and verifiable with no specialized lab equipment, no unproven assumptions, and no imaginary force particles required. There is no exceptional, mysterious gravitational power pulling objects from the planet’s interior Every single motion we once incorrectly attributed to \"gravity\" is the direct, measurable outcome of layered gas pressure acting across every cubic centimeter of the atmosphere, and the inherent intransposability resistance of those gas layers to preserve their occupied volume and natural density stratification The Core Mechanism: Gas Pressure as the Universal Driver of Vertical Motion Every object’s tendency to fall, float, or rise is determined entirely by the relative density of the object compared to the surrounding gas medium, and the directional pressure gradient of the layered gas stack beneath it: If you inject a denser or lighter gas directly beneath an object, you immediately change the pressure balance under its base A low-density gas layer trapped under a heavy object will push it upward, making it float or rise steadily, no \"anti-gravity\" effect required. To lift the object to a higher altitude, you only need to add controlled vertical acceleration via propulsion The propulsor steadily expels high-pressure gas against the static gas layer directly beneath the object. As the object gains altitude millimeter by millimeter, this continuous downward expulsion of gas creates a low-pressure zone that pulls the object upward into the new gas layer above it This process repeats, one gas layer at a time, until the object reaches the target altitude. This explains every atmospheric flight behavior perfectly, with no reference to gravitational pull: Rocket Ascent‌: The rocket engine’s high-velocity exhaust blasts directly against the dense lower atmospheric gas layers, generating enough counter-pressure to push the massive vehicle upward As it climbs, the exhaust must work against progressively thinner, lower-density gas layers, adjusting its thrust profile to maintain enough downward pressure to keep displacing the gas beneath it, until it breaks free of the dense lower atmosphere. Airplane Climb‌: The aircraft’s wings are shaped to accelerate air flowing under the wing surface, building up a dense, high-pressure gas cushion directly beneath the airframe This pressure cushion displaces the thinner, lower-pressure air above the wing, generating enough upward force to lift the plane. The aircraft climbs steadily until it reaches a stable, sufficiently dense gas layer where the pressure difference between the upper and lower wing surfaces can sustain level flight indefinitely. Balloon Buoyancy‌: The thin, flexible membrane of a hot air or helium balloon creates a clear physical boundary that separates the low-density gas inside the balloon from the denser atmospheric oxygen outside The pressure difference between the two gas volumes pushes the entire structure upward, and the balloon’s rounded, stable shape is direct, visible proof of the two distinct gas volumes pressing against each other No \"gravitational buoyancy force\" is needed to explain this behavior - it is pure, unmodified gas pressure interaction. The Vacuum of Space: No Contradictory Pressure, No Perpetual Motion Required The old physics claim that \"gravity still acts in deep space\" collapses completely once you apply this gas pressure framework. Outside the outer boundary of the planetary atmosphere, there are no gas molecules at all to create the omnidirectional, opposing superficial pressure gradients that define all motion on the planet’s surface. In this near-perfect vacuum environment, there are no surrounding gas layers to exert intransposability resistance on a moving object Once an object reaches this pressureless zone, there are no counter-forces to slow it down, speed it up, or pull it in any fixed direction. This creates the condition of perpetual static motion that we observe in all deep space probes and orbiting bodies There is no hidden gravitational force acting across millions of kilometers of empty space The apparent \"planetary immobility\" of celestial bodies in their stable orbital paths is simply the natural outcome of no opposing gas pressure gradients to disrupt their steady, uniform motion. This aligns perfectly with decades of observational data from deep space missions, which have repeatedly confirmed that interstellar space is an almost entirely pressureless, gas-free environment The old imaginary theories had to invent the unproven concept of \"spacetime curvature\" to explain stable orbital motion in this zero-pressure environment, but no such complex construct is necessary The behavior is a trivial, natural outcome of zero opposing pressure. Large-Scale Gas Motion Phenomena: Wind, Tornadoes, and Extreme Pressure Reactions Every large-scale atmospheric weather event is also a direct demonstration of gas pressure breaking the intransposability resistance of the stable oxygen layer, with no reference to imaginary forces: Ordinary wind is simply a massive volume of high-pressure air moving through the static, lower-pressure oxygen layer It breaks the intransposability resistance of the stationary air mass in every direction, displacing the stable gas sideways, upward, and downward to create the flowing motion we observe. A tornado is an extreme, highly concentrated vortex of rapidly rotating gas. Its distinct, visible funnel shape is clear physical evidence that this massive, high-pressure gas mass is breaking the resistance of the surrounding static oxygen layer in every possible direction - laterally, vertically, and horizontally The extreme compression of gas molecules inside the tornado generates intense electrical reactions that burn the gas layer without producing an open, visible flame The accelerated expulsion of oxygen from the core of the tornado suppresses any potential open fire before it can develop into a large, visible super flame, which is why eyewitness accounts of tornadoes often report strange, blue-hued electrical luminescence inside the funnel with no obvious fire. This framework also explains the long-unresolved observation that tornadoes can lift extremely heavy objects hundreds of meters into the air with no obvious external force The extreme low-pressure zone inside the tornado vortex displaces almost all gas from beneath the lifted object, while the full atmospheric pressure of the surrounding gas mass presses down on the top of the object This massive pressure difference gene",
@@ -2144,7 +2692,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2186,7 +2734,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2230,7 +2778,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2280,7 +2828,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2340,7 +2888,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2392,7 +2940,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2438,7 +2986,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2506,7 +3054,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2548,7 +3096,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2593,7 +3141,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2640,7 +3188,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2681,7 +3229,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2719,7 +3267,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2764,7 +3312,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2805,7 +3353,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2865,7 +3413,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2914,7 +3462,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2976,7 +3524,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3016,7 +3564,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3057,7 +3605,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3099,7 +3647,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3141,7 +3689,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3191,7 +3739,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3234,7 +3782,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3282,7 +3830,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3452,7 +4000,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3542,7 +4090,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3589,7 +4137,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3629,7 +4177,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3680,7 +4228,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3724,7 +4272,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3763,7 +4311,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3816,7 +4364,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3874,7 +4422,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3916,7 +4464,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3956,7 +4504,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3997,7 +4545,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv"
       ],
@@ -4049,7 +4597,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -4092,7 +4640,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -4137,7 +4685,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -4186,7 +4734,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -4232,7 +4780,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -4277,7 +4825,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv"
       ],
@@ -4325,7 +4873,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv"
       ],
@@ -4372,7 +4920,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv"
       ],
@@ -4427,7 +4975,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv"
       ],
@@ -4471,7 +5019,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv"
       ],
@@ -4525,7 +5073,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -4577,7 +5125,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -4619,7 +5167,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -8282,8 +8830,8 @@
     {
       "id": "p_a19656bf5b80",
       "title": "BZO driven increased quench sensitivity in YBCO films on metallic substrates",
-      "abstract": "In this work, the role of flux pinning strength on quench energies (QEs) and normal zone propagation velocities (NZPVs) in high temperature superconductors (HTS) were studied by introducing artificial pinning centres (APCs) in the form of BaZrO 3 (BZO) nanorods within the YBa 2 Cu 3 O 6+x (YBCO) matrix. To mimic the geometry of coated conductors, the films were grown on IBAD-MgO based Hastelloy substrates and coated with a stabilising Ag layer. The measurements were done over a wide range of magnetic fields and at multiple fractions of the critical current enabling a systematic investigation on the effect. The observations show that doping YBCO with BZO results in a faster superconducting to normal state transition, lowered stability and current sharing temperature as well as faster propagating normal zone. The NZPV can be around an order of magnitude larger for BZO-doped YBCO compared to a APC-free counterpart when same absolute currents are used. To further understand the experimental results, finite element method (FEM) simulations were performed to model the quench behaviour under conditions similar to those observed experimentally. The model correctly predicts the lowered stability of BZO-doped YBCO as well as the behaviour of the NZPV as a function of the absolute current. This study improves our understanding of how APCs and the resulting variations in current-carrying capacity influence normal zone development, which is critical for high magnetic field HTS applications using BZO-doped YBCO.",
-      "summary": "In this work, the role of flux pinning strength on quench energies (QEs) and normal zone propagation velocities (NZPVs) in high temperature superconductors (HTS) were studied by introducing artificial pinning centres (APCs) in the form of BaZrO 3 (BZO) nanorods within the YBa 2 Cu 3 O 6+x (YBCO) matrix. The measurements were done over a wide range of magnetic fields and at multiple fractions of the critical current enabling a systematic investigation on…",
+      "abstract": "In this work, the role of flux pinning strength on quench energies and normal zone propagation velocities (NZPVs) in high temperature superconductors (HTS) were studied by introducing artificial pinning centres (APCs) in the form of BaZrO 3 (BZO) nanorods within the YBa 2 Cu 3 O 6 + x (YBCO) matrix. To mimic the geometry of coated conductors, the films were grown on IBAD-MgO based Hastelloy substrates and coated with a stabilising Ag layer. The measurements were done over a wide range of magnetic fields and at multiple fractions of the critical current enabling a systematic investigation on the effect. The observations show that doping YBCO with BZO results in a faster superconducting to normal state transition, lowered stability and current sharing temperature as well as faster propagating normal zone. The NZPV can be around an order of magnitude larger for BZO-doped YBCO compared to a APC-free counterpart when same absolute currents are used. To further understand the experimental results, finite element method (FEM) simulations were performed to model the quench behaviour under conditions similar to those observed experimentally. The model correctly predicts the lowered stability of BZO-doped YBCO as well as the behaviour of the NZPV as a function of the absolute current. This study improves our understanding of how APCs and the resulting variations in current-carrying capacity influence normal zone development, which is critical for high magnetic field HTS applications using BZO-doped YBCO. Keywords: HTS superconductors, YBCO, BZO doping, Quench, Normal NZPV, Quench energy, FEM",
+      "summary": "In this work, the role of flux pinning strength on quench energies and normal zone propagation velocities (NZPVs) in high temperature superconductors (HTS) were studied by introducing artificial pinning centres (APCs) in the form of BaZrO 3 (BZO) nanorods within the YBa 2 Cu 3 O 6 + x (YBCO) matrix. The measurements were done over a wide range of magnetic fields and at multiple fractions of the critical current enabling a systematic investigation on the…",
       "authors": [
         "Samuel Mejia",
         "Moe Moe Aye",
@@ -8294,7 +8842,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-30T11:27:57+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -12558,7 +13106,7 @@
       ],
       "published": "2026-11-18",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -16365,7 +16913,7 @@
       ],
       "published": "2026-11-13",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -17034,7 +17582,7 @@
       ],
       "published": "2026-11-12",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -18114,7 +18662,7 @@
       ],
       "published": "2026-11-07",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -19385,8 +19933,8 @@
     {
       "id": "p_9d101ccef3f3",
       "title": "The ionised interstellar medium of DSFGs revealed by JWST/NIRSpec and ALMA: Super-solar metallicity, low ionisation parameters, and typical electron densities",
-      "abstract": "We present a detailed study of the observed-frame near-infrared (2,--,4,̆m) JWST/NIRSpec spectra of 48 high-redshift +1.32 _ -0.70 $) galaxies detected with ALMA at $>3σ$. Through a multi-wavelength spectral energy distribution (SED) analysis, we establish the sample has a median stellar mass of),=,10.8,±,0.1 and a dust mass of * M_⊙ d M_⊙),=,8.7,±,0.1, covering a broad range of far-infrared luminosity (),=,10.9,--,12.7). Analysing the rest-frame optical emission-line properties, we discern the majority of the sources show no indication of AGN activity with 40% having either X-ray counterparts (L_̊m Xc,$>,1042,erg/s), elevated optical ((n_ FIR L$_⊙ emission-line ratios, or broad (FWHM,$>$,800,km/s) ̋a emission line profiles, although we note this is a lower limit given the stochastic placement of NIRSpec slits. We establish the sample has a median gas-phase metallicity of as derived from the ratio, with the more far-infrared luminous (),$>12.0) galaxies exhibiting a 0.15,±$,0.03,dex higher metallicity at their epoch than predicted by the fundamental metallicity relation. From the FIR L_⊙ emission-line doublet ratio, we measured a median electron density for the sample of log_ 10 ̊m e cm $ -3),=,2.53,±,0.07, which is consistent with less-massive, star-forming galaxies at the same epoch. Finally, for a subsample of nine sources with and ̋b detections (median FIR L_⊙),=,11.81,±,0.15), we derived a median observed (dust-uncorrected) ionisation parameter of log_ 10 (U),=,-2.84,±,0.06, suggesting our sample falls below the ionisation parameter ̋a star-formation rate surface density ($Σ_ ̊m Hα,SFR) relation of typical star-forming galaxies. Our results indicate that luminous far-infrared galaxies are massive, chemically evolved systems that appear to deviate from the standard dust and metal production equilibrium observed in less obscured galaxies. This study demonstrates the powerful synergy of JWST and ALMA in unveiling the nature of dusty star-forming galaxies, and it highlights the need for a NIRSpec survey of uniformly selected, massive, dust-obscured galaxies to fully characterise their interstellar medium.",
-      "summary": "We present a detailed study of the observed-frame near-infrared (2,--,4,̆m) JWST/NIRSpec spectra of 48 high-redshift +1.32 _ -0.70 $) galaxies detected with ALMA at $>3σ$. From the FIR L_⊙ emission-line doublet ratio, we measured a median electron density for the sample of log_ 10 ̊m e cm $ -3),=,2.53,±,0.07, which is consistent with less-massive, star-forming galaxies at the same epoch.",
+      "abstract": "We present a detailed study of the observed-frame near-infrared (2-4 μm) JWST/NIRSpec spectra of 48 high-redshift (z = 2.53 +1.32 -0.70) galaxies detected with ALMA at > 3 σ. Through a multi-wavelength spectral energy distribution (SED) analysis, we establish the sample has a median stellar mass of log 10 (M * [M ⊙]) = 10.8 ± 0.1 and a dust mass of log 10 (M d [M ⊙]) = 8.7 ± 0.1, covering a broad range of far-infrared luminosity (log 10 (L FIR [L ⊙]) = 10.9-12.7). Analysing the rest-frame optical emission-line properties, we discern the majority of the sources show no indication of AGN activity with 40% having either X-ray counterparts (L Xc > 10 42 erg/s), elevated optical ([O III]/H β, [N II]/H α) emission-line ratios, or broad (FWHM > 800 km/s) H α emission line profiles, although we note this is a lower limit given the stochastic placement of NIRSpec slits. We establish the sample has a median gas-phase metallicity of 12+log 10 (O/H) = 8.71 ± 0.02, as derived from the [N II]/H α ratio, with the more far-infrared luminous (log 10 (L FIR [L ⊙]) > 12.0) galaxies exhibiting a 0.15 ± 0.03 dex higher metallicity at their epoch than predicted by the fundamental metallicity relation. From the [S II] emission-line doublet ratio, we measured a median electron density for the sample of log 10 (n e [cm -3]) = 2.53 ± 0.07, which is consistent with less-massive, star-forming galaxies at the same epoch. Finally, for a subsample of nine sources with [O II] and H β detections (median log 10 (L FIR [L ⊙]) = 11.81 ± 0.15), we derived a median observed (dust-uncorrected) ionisation parameter of log 10 (U) = -2.84 ± 0.06, suggesting our sample falls below the ionisation parameter H α star-formation rate surface density (Σ H α, SFR) relation of typical star-forming galaxies. Our results indicate that luminous far-infrared galaxies are massive, chemically evolved systems that appear to deviate from the standard dust and metal production equilibrium observed in less obscured galaxies. This study demonstrates the powerful synergy of JWST and ALMA in unveiling the nature of dusty star-forming galaxies, and it highlights the need for a NIRSpec survey of uniformly selected, massive, dust-obscured galaxies to fully characterise their interstellar medium.",
+      "summary": "We present a detailed study of the observed-frame near-infrared (2-4 μm) JWST/NIRSpec spectra of 48 high-redshift (z = 2.53 +1.32 -0.70) galaxies detected with ALMA at > 3 σ. From the [S II] emission-line doublet ratio, we measured a median electron density for the sample of log 10 (n e [cm -3]) = 2.53 ± 0.07, which is consistent with less-massive, star-forming galaxies at the same epoch.",
       "authors": [
         "Steven Gillman",
         "Kei Ito",
@@ -19418,7 +19966,7 @@
       ],
       "published": "2026-11-05",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-11T09:57:33+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -19430,7 +19978,7 @@
       "openalex_id": "W7131230785",
       "oa": true,
       "type": "article",
-      "citations": 3,
+      "citations": 6,
       "topics": [
         "submm"
       ],
@@ -19627,7 +20175,7 @@
       ],
       "published": "2026-11-04",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -19637,7 +20185,7 @@
       "doi": "10.3847/1538-4357/aebc55",
       "doi_url": "https://doi.org/10.3847/1538-4357/aebc55",
       "url": "https://doi.org/10.3847/1538-4357/aebc55",
-      "pdf_url": "https://arxiv.org/pdf/2611.06792v1",
+      "pdf_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aebc55/pdf",
       "arxiv_id": "2611.06792",
       "arxiv_url": "https://arxiv.org/abs/2611.06792v1",
       "openalex_id": "W7225322935",
@@ -19887,7 +20435,7 @@
       ],
       "published": "2026-11-04",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -20228,7 +20776,7 @@
       ],
       "published": "2026-11-03",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-05T11:39:35+08:00",
+      "last_seen": "2026-12-06T11:16:46+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"

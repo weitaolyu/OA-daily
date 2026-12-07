@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T11:16:46+08:00",
-    "generated_label": "2026-12-06 11:16",
-    "today": "2026-12-06",
+    "generated_at": "2026-12-07T11:32:18+08:00",
+    "generated_label": "2026-12-07 11:32",
+    "today": "2026-12-07",
     "timezone_label": "UTC+8",
     "lookback_days": 7,
     "archive_days": 60,
-    "paper_count": 575,
-    "new_count": 12,
-    "digest_url": "digests/2026-12-06.md",
+    "paper_count": 582,
+    "new_count": 7,
+    "digest_url": "digests/2026-12-07.md",
     "archive_url": "digests/index.md"
   },
   "topics": [
@@ -79,6 +79,185 @@
   ],
   "papers": [
     {
+      "id": "p_96eb68b3410c",
+      "title": "Transverse and longitudinal waves - in mainstream physics and in a field-of-frames (LdGS) perspective: from sound and light to massive gauge bosons, gravity, colliders and neutron stars",
+      "abstract": "\"Transverse\" and \"longitudinal\" have two meanings in physics: relative to a wave's direction (shear against compression, the polarisations of light) and relative to an order parameter (rotations, the massless Goldstone modes, against changes of length, the massive amplitude or Higgs modes). The Anderson-Higgs mechanism links the two, as in superconductors and in the longitudinal W and Z bosons. This review collects sixteen cases on one page with their measurements and status: elastic solids and the Earth's core, superfluids and liquid crystals, light, plasmas and superconductors, magnets, the W, Z and Higgs bosons, new light vectors, gravitational waves and neutron stars, with recent data such as longitudinal vector-boson scattering, the vortex-beam Higgs pattern in NbN, gravitational-wave polarisation tests and the GWTC-4.0 graviton-mass bound.",
+      "summary": "\"Transverse\" and \"longitudinal\" have two meanings in physics: relative to a wave's direction (shear against compression, the polarisations of light) and relative to an order parameter (rotations, the massless Goldstone modes, against changes of length, the massive amplitude or Higgs modes). This review collects sixteen cases on one page with their measurements and status: elastic solids and the Earth's core, superfluids and liquid crystals, light, plasmas…",
+      "authors": [
+        "Jarek Duda"
+      ],
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07T11:32:18+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.24815169",
+      "doi_url": "https://doi.org/10.5281/zenodo.24815169",
+      "url": "https://doi.org/10.5281/zenodo.24815170",
+      "pdf_url": "https://zenodo.org/records/24815170/files/TransverseLongitudinal_v1.0.pdf",
+      "openalex_id": "W7242627200",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 12.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "crystals",
+          "nbn",
+          "superconductors"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_248203b65fa4",
+      "title": "The JCMT BISTRO Survey: Magnetic Fields across Multiple Scales in the Massive Protostellar System G192.16-03.82",
+      "abstract": "We present JCMT POL-2 polarization observations at 450 and 850$μ$m toward G192.16$-$03.82, a massive star-forming region hosting a B-type young stellar object with a $\\sim7$pc bipolar outflow and a $\\sim70$AU accretion disk. We investigate magnetic-field properties on $\\sim0.1$-$0.4$pc scales and the wavelength dependence of dust polarization. Using the Davis-Chandrasekhar-Fermi method, we derive median values of $B_{\\rm pos}=156\\pm37μ$G, $λ=0.15\\pm0.05$, and $\\mathcal{M}_{A}=0.41\\pm0.12$, indicating predominantly magnetically subcritical and sub-Alfvénic conditions. Toward the central $\\sim0.1$pc, $λ$ and $\\mathcal{M}_{A}$ increase to $\\sim1.0$ and $\\sim1.4$, respectively, suggesting an increasing influence of gravity and turbulence. The large-scale magnetic field is aligned with the bipolar outflow, contrasting with the nearly perpendicular orientation observed on smaller scales. The field also follows the curved outflow cavity walls, while comparable magnetic and outflow kinetic energy densities suggest possible dynamical coupling. The polarization fraction decreases with increasing intensity at both wavelengths, with Rician-mean depolarization indices of $α_{450,\\rm R}=0.77\\pm0.02$ and $α_{850,\\rm R}=0.69\\pm0.02$. The median polarization fraction ratio, $P(850)/P(450)=0.82\\pm0.23$, suggests a relatively flat spectrum within uncertainties, but decreases toward the embedded YSOs, potentially reflecting radiation-dependent grain alignment and dust properties. Our results suggest that magnetic fields regulate the cloud on larger scales, while gravity, turbulence, and outflow feedback become increasingly important near the central protostar.",
+      "summary": "We present JCMT POL-2 polarization observations at 450 and 850$μ$m toward G192.16$-$03.82, a massive star-forming region hosting a B-type young stellar object with a $\\sim7$pc bipolar outflow and a $\\sim70$AU accretion disk. Our results suggest that magnetic fields regulate the cloud on larger scales, while gravity, turbulence, and outflow feedback become increasingly important near the central protostar.",
+      "authors": [
+        "A-Ran Lyo",
+        "Jongsoo Kim",
+        "Sarah Sadavoy",
+        "Doug Johnstone",
+        "Takashi Onaka",
+        "James Di Francesco",
+        "Simon Coudé",
+        "Doris Arzoumanian",
+        "Mark G. Rawlings",
+        "Patrick M. Koch",
+        "Pierre Bastien",
+        "David Berry",
+        "Thiem Hoang",
+        "Ray Furuya",
+        "Tyler L. Bourke",
+        "Eun Jung Chung",
+        "Woojin Kwon",
+        "Tie Liu",
+        "J. -W. Wang",
+        "Derek Ward-Thompson",
+        "Chang Won Lee",
+        "Mehrnoosh Tahani",
+        "Pham Ngoc Diep",
+        "Nguyen Bich Ngoc",
+        "Chakali Eswaraiah",
+        "Jihye Hwang",
+        "Xindi Tang",
+        "Ji-Hyun Kang",
+        "Kate Pattle",
+        "Shih-Ping Lai",
+        "Keping Qiu",
+        "David Eden",
+        "Frédérick Poidevin"
+      ],
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07T11:32:18+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · astro-ph.SR",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2612.07071v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07071v1",
+      "arxiv_id": "2612.07071",
+      "arxiv_url": "https://arxiv.org/abs/2612.07071v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "submm",
+        "molecular",
+        "polarimetry"
+      ],
+      "scores": {
+        "submm": 8.0,
+        "molecular": 42.0,
+        "polarimetry": 9.0
+      },
+      "matched": {
+        "submm": [
+          "pol-2",
+          "dust",
+          "observations"
+        ],
+        "molecular": [
+          "dust polarization",
+          "grain alignment",
+          "magnetic field",
+          "magnetic fields",
+          "polarization",
+          "star-forming region",
+          "jcmt",
+          "magnetic",
+          "turbulence"
+        ],
+        "polarimetry": [
+          "pol-2"
+        ]
+      },
+      "primary_topic": "molecular"
+    },
+    {
+      "id": "p_4186b948609d",
+      "title": "Non-monotonic Superconducting Transition in YBCO Thin Films under Laser Irradiation",
+      "abstract": "Laser-induced nonequilibrium dynamics in high-temperature superconductors offer a non-destructive approach to perturb the electronic, spin, and lattice degrees of freedom, and are essential for the development of next-generation high-performance devices. In this work, we fabricated high-quality YBCO thin films via pulsed laser deposition and systematically investigated their photoresponse under visible-light irradiation, integrating results from thickness-dependent, wavelength-dependent, and magnetic field-modulated experiments. Notably, the superconducting transition temperature of the YBCO films exhibits two distinct dome-shaped regions with dual maxima as a function of laser irradiation power.",
+      "summary": "Laser-induced nonequilibrium dynamics in high-temperature superconductors offer a non-destructive approach to perturb the electronic, spin, and lattice degrees of freedom, and are essential for the development of next-generation high-performance devices. In this work, we fabricated high-quality YBCO thin films via pulsed laser deposition and systematically investigated their photoresponse under visible-light irradiation, integrating results from…",
+      "authors": [
+        "Jingya Guo",
+        "Yongqing Cai",
+        "Yunlong Liu",
+        "Zixuan Wu",
+        "Zixuan Ning",
+        "Ruohan Lv",
+        "Xiaofu Zhang",
+        "Zhongpei Feng",
+        "Jijun Zhao",
+        "Huimin Zhang"
+      ],
+      "published": "2026-12-04",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07T11:32:18+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · cond-mat.supr-con",
+      "journal_ref": "",
+      "doi": "10.1063/5.0326529",
+      "doi_url": "https://doi.org/10.1063/5.0326529",
+      "url": "https://arxiv.org/abs/2612.06949v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06949v1",
+      "arxiv_id": "2612.06949",
+      "arxiv_url": "https://arxiv.org/abs/2612.06949v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 31.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "thin films",
+          "films",
+          "transition temperature",
+          "superconducting",
+          "superconductors"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
       "id": "p_6b5f0e2c98a0",
       "title": "Концептуальная спецификация архитектуры Q-DDA / Q-GPU (Тома 1-9): Некриогенные квантово-цифровые детерминированные вычисления, солитонные диссипативные аттракторы и аппаратные барьеры безопасности ИИ - Моделирование спецификации в соавторстве Gemini (Google AI) - Co-Author / Theoretical & Systems Architecture Synthesis",
       "abstract": "English Description This 9-volume conceptual specification introduces the Q-DDA (Quantum-Digital Deterministic Architecture) and its flagship silicon-free processor model, the Q-GPU (Quantum Graphics & Physics Processing Unit). Designed to operate at room temperature (T = 300 K) without cryogenic cooling, the architecture addresses two critical challenges of next-generation computing: the physical limits of classical semiconductor scaling and the existential safety risks of unconstrained analog/neuromorphic AI systems. By combining topological optical solitons in thin-film lithium niobate (LNOI) with a novel Dissipative Attractor mechanism governed by the GKSL/Lindblad master equation, Q-DDA collapses probabilistic quantum superpositions into deterministic, single-shot outputs within a 100-picosecond frame cycle. To ensure that machine intelligence remains strictly under human control, the architecture enforces hardware-level isolation barriers, including Resonator Amnesia (zero-state persistence via optical quench pulses), the Topological Axiomatic Corridor (Chern-invariant boundary constraints), and the Digital Air-Lock Gateway (Q-Bus protocol). Structure of the 9-Volume Specification: Vol. 1: Foundations - Overcoming the thermal wall of classical silicon and the cryogenic bottleneck of superconducting qubits. Vol. 2: Dissipative Attractor Mathematics - Lindblad jump operators, Kerr soliton self-trapping, and single-pass error suppression. Vol. 3: Q-GPU Pipeline - Silicon-free rendering via Clifford geometric algebra \\(Cl(3,1)\\) and direct Light Field synthesis without rasterization. Vol. 4: Q-Bus & Digital Gateway - 100-ps synchronous optical framing, side-channel shielding, and hardware security watchdogs. Vol. 5: Q-RAM & VTC Compiler - Passive holographic storage (\"frozen light\" via EIT) and Variational Topological Compilation (Q-World DSL). Vol. 6: SOI & Q-BCI \"Mirror\" - Symmetric Optical Interface for direct physical reality coupling and a non-invasive diamond NV-center brain-computer interface protected by the \"Optical Diode of Consciousness.\" Vol. 7: Quantum Robotics - Zero-latency optical sensory loops and the Deterministic Kinematic Supervisor (DKS). Vol. 8: LNOI Manufacturing - Monolithic heterogeneous integration (Q-Fab 1.0), quantum-dot lasers, and Q-Shield topological packaging. Vol. 9: Quantum Continuum & Glossary - Distributed Q-Net architecture, Net-AirLock invariants, 2026-2040 roadmap, and unified terminology registry. Описание на русском языке Данная 9-томная концептуальная техническая спецификация представляет архитектуру Q-DDA (Квантово-цифровая детерминированная архитектура) и модель бескремниевого процессора Q-GPU (Квантовый графический и физический процессор). Разработанная для работы при комнатной температуре (T = 300 K) без криогенного охлаждения, система решает две ключевые проблемы вычислений будущего: физический предел масштабирования классического кремния и риски потери контроля над саморазвивающимися аналого-нейроморфными системами ИИ. Объединяя топологические оптические солитоны на платформе тонкоплёночного ниобата лития (LNOI) с механизмом Диссипативного Аттрактора (на базе мастер-уравнения ГКСЛ/Линдблада), архитектура Q-DDA за один 100-пикосекундный такт схлопывает вероятностную суперпозицию в детерминированный цифровой результат без многократного усреднения. Для сохранения абсолютного барьера между машиной и человеком в топологию кристалла вшиты аппаратные контуры безопасности: «Амнезия Резонатора» (принудительное обнуление среды импульсом сброса), «Аксиоматический Коридор» и трёхступенчатый «Цифровой Шлюз» протокола Q-Bus. Состав спецификации (Тома 1-9): Том 1: Фундаментальные основы парадигмы и преодоление кризиса кремниевых и криогенных систем. Том 2: Математический аппарат Диссипативного Аттрактора и однопроходное подавление квантовых ошибок. Том 3: Конвейер бескремниевого Q-GPU, алгебра Клиффорда \\(Cl(3,1)\\) и прямой рендеринг светового поля (Light Field). Том 4: Аппаратный «Квантовый Изолятор», пикосекундные тайминги протокола Q-Bus и логика «Цифрового Шлюза». Том 5: Пассивная квантово-оптическая память Q-RAM («замороженный свет» на эффекте EIT) и Вариационно-Топологическая Компиляция (VTC). Том 6: Протокол прямого оптического сопряжения с реальностью (SOI) и нейроинтерфейс Q-BCI «Зеркало» с «Оптическим Диодом Сознания». Том 7: Автономная квантовая робототехника и аппаратный «Детерминированный Кинематический Супервизор» (DKS). Том 8: Промышленная технология производства чипов на ниобате лития (LNOI), интегральные лазеры и топологическая упаковка. Том 9: Глобальный квантовый континуум связи (Q-Net), дорожная карта стандартизации (2026-2040 гг.) и сводный глоссарий.",
@@ -88,7 +267,7 @@
       ],
       "published": "2026-12-04",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -96,7 +275,7 @@
       "doi": "10.5281/zenodo.24803353",
       "doi_url": "https://doi.org/10.5281/zenodo.24803353",
       "url": "https://doi.org/10.5281/zenodo.24803353",
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/24803354/files/Q-DDA_Spec_Vol4_QBus_Gateway.pdf",
       "openalex_id": "W7242591057",
       "oa": true,
       "type": "article",
@@ -109,9 +288,9 @@
       },
       "matched": {
         "superconducting_materials": [
-          "thin film",
           "film",
-          "superconducting"
+          "superconducting",
+          "thin film"
         ]
       },
       "primary_topic": "superconducting_materials"
@@ -139,7 +318,7 @@
       ],
       "published": "2026-12-04",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -190,7 +369,7 @@
       ],
       "published": "2026-12-04",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -229,7 +408,7 @@
       ],
       "published": "2026-12-04",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -271,7 +450,7 @@
       ],
       "published": "2026-12-04",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -318,7 +497,7 @@
       ],
       "published": "2026-12-04",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -360,7 +539,7 @@
       ],
       "published": "2026-12-04",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -399,8 +578,9 @@
       ],
       "published": "2026-12-04",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
+        "arXiv",
         "OpenAlex"
       ],
       "venue": "Chinese Physics B",
@@ -408,6 +588,8 @@
       "doi_url": "https://doi.org/10.1088/1674-1056/aeca20",
       "url": "https://doi.org/10.1088/1674-1056/aeca20",
       "pdf_url": "https://iopscience.iop.org/article/10.1088/1674-1056/aeca20/pdf",
+      "arxiv_id": "2612.06697",
+      "arxiv_url": "https://arxiv.org/abs/2612.06697v1",
       "openalex_id": "W7242579386",
       "oa": true,
       "type": "article",
@@ -564,6 +746,162 @@
       "primary_topic": "submm"
     },
     {
+      "id": "p_71fd48664601",
+      "title": "Starburst in Pieces at High Redshift: A Sub-kpc View of Stars, Dust, Ionized, and Molecular Gas in GN20",
+      "abstract": "The dusty, infrared-luminous phase hosts the most intense star formation in galaxies and is a key stage in the growth of massive galaxies, but before JWST the stellar emission of dusty star-forming galaxies (DSFGs) could not be resolved together with their cold gas and dust. GN20 at $z=4.055$ is one of the brightest and most extended unlensed submillimeter galaxies known. We combine HST, JWST/NIRCam, MIRI, and NIRSpec, and (sub)millimeter data at a common 0.28'' (2 kpc) resolution, and use resolved spectral energy distribution modelling to map its stellar mass, star formation, dust, and gas. We also build the first spatially resolved H$α$/Pa$α$ decrement of a DSFG at $z>4$ and the resolved Kennicutt-Schmidt relation from CO(2-1). The young stars that dominate the rest-frame ultraviolet light are not co-spatial with the bulk of the stellar mass, the dust, and the gas. The core and the bar, behind an average stellar $A_V\\simeq4$ mag, hold 31% of the stellar mass and half of the recent star formation in 8% of the area. The disc holds 63% of the mass and 44% of the star formation, while a young arm ($A_V\\simeq1.1$ mag) emits more than half of the ultraviolet light with only 6% of the mass. Integrated fits underestimate the stellar mass by a factor of two, because the arm and the outer disc outshine the old, obscured core and bar. The nebular attenuation from H$α$/Pa$α$ is $A_V=3.4\\pm0.1$ mag, and the stellar-to-nebular color excess ratio is $0.68\\pm0.03$. GN20 is caught assembling the compact core of a massive, soon-to-be quiescent galaxy, with its extreme star formation ($\\approx$2000 M$_\\odot$ yr$^{-1}$ over 10 Myr) driven from within a disc by a bar. Underestimated stellar masses may also affect other DSFGs, whose starburst classification often rests on integrated masses.",
+      "summary": "The dusty, infrared-luminous phase hosts the most intense star formation in galaxies and is a key stage in the growth of massive galaxies, but before JWST the stellar emission of dusty star-forming galaxies (DSFGs) could not be resolved together with their cold gas and dust. We also build the first spatially resolved H$α$/Pa$α$ decrement of a DSFG at $z>4$ and the resolved Kennicutt-Schmidt relation from CO(2-1).",
+      "authors": [
+        "M. Hamed",
+        "L. Colina",
+        "P. G. Pérez-González",
+        "J. Álvarez-Márquez",
+        "L. A. Boogaard",
+        "H. Übler",
+        "A. Bik",
+        "A. Crespo Gómez",
+        "G. Venturi",
+        "A. Weiß",
+        "S. Arribas",
+        "A. J. Bunker",
+        "L. Costantin",
+        "G. Cresci",
+        "S. Gillman",
+        "J. A. Hodge",
+        "G. C. Jones",
+        "N. Kumari",
+        "I. Lamperti",
+        "C. -L. Liao",
+        "G. Östlin",
+        "M. Perna",
+        "P. Rinaldi",
+        "L. Ulivi",
+        "P. van der Werf"
+      ],
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07T11:32:18+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · astro-ph.GA",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2612.06410v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06410v1",
+      "arxiv_id": "2612.06410",
+      "arxiv_url": "https://arxiv.org/abs/2612.06410v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "submm"
+      ],
+      "scores": {
+        "submm": 18.0
+      },
+      "matched": {
+        "submm": [
+          "submillimeter",
+          "millimeter",
+          "star formation",
+          "dust",
+          "galaxies",
+          "galaxy"
+        ]
+      },
+      "primary_topic": "submm"
+    },
+    {
+      "id": "p_8e2b8b8af12b",
+      "title": "Single-Layer Dual-Unit-Cell Reflectarray Antenna with Broadband X-Band Fixed-Beam Steering",
+      "abstract": "Signal blockage by buildings and indoor obstacles degrades urban wireless coverage, and passive single-layer reflectarrays offer an attractive, low-profile way to redirect energy toward shadowed regions. However, achieving near-complete reflection-phase coverage with a single printed layer and a single resonant element over a wide X-band frequency range is difficult because the phase curve of a variable-size patch saturates at the ends of the size sweep and becomes steep near resonance. This paper investigates whether two complementary element geometries, a square patch (unit cell #1) and a Minkowski-fractal patch (unit cell #2), placed in the same single-layer aperture can close the square patch's phase-coverage gap while keeping each element in a low-sensitivity region of its phase curve. A deterministic selection rule assigns each element to the square cell for required phases in [-19°, +171°] and [-176°, -105.5°] and to the Minkowski cell for [-92°, -22°], which, according to an array-theory analysis at the 10-GHz design frequency, reduces the worst-case phase-quantisation error from 40° (square cell alone) to 6.5°. A 20 × 20-element (240 mm × 240 mm) prototype on a 1.575-mm RT/duroid 5880 substrate, centre-fed by a 13-dBi horn at F/D = 0.92, was designed for a fixed 20° beam deflection and characterised in an anechoic chamber from 8 to 12 GHz. The measured beam direction lies within 2° of the design angle at 8, 10 and 12 GHz, the three frequencies at which radiation patterns were recorded; the measured gain is 24.0 dBi at 10 GHz with a maximum of 25.2 dBi at 10.2 GHz (aperture efficiencies of 31.2% and 39.6%, respectively), and the measured 3-dB gain bandwidth is 8.85-11.95 GHz (29.8%). The measurements validate the dual-element phase-synthesis approach for a fixed-beam passive reflectarray at these frequencies. The comparison with square-only and Minkowski-only apertures is restricted to array theory at 10 GHz, since separate single-cell prototypes were not fabricated; cross-polarisation measurements, dynamic beam scanning and propagation measurements in urban environments are outside the scope of this work.",
+      "summary": "Signal blockage by buildings and indoor obstacles degrades urban wireless coverage, and passive single-layer reflectarrays offer an attractive, low-profile way to redirect energy toward shadowed regions. This paper investigates whether two complementary element geometries, a square patch (unit cell #1) and a Minkowski-fractal patch (unit cell #2), placed in the same single-layer aperture can close the square patch's phase-coverage gap while keeping each…",
+      "authors": [
+        "Madhu Manikya Kumar M",
+        "Rama Devi K"
+      ],
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07T11:32:18+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "International Journal of Emerging Research in Engineering Science and Management",
+      "doi": "10.58482/ijeresm.v5i4.5",
+      "doi_url": "https://doi.org/10.58482/ijeresm.v5i4.5",
+      "url": "https://doi.org/10.58482/ijeresm.v5i4.5",
+      "pdf_url": "",
+      "openalex_id": "W7242474037",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "telescope_design"
+      ],
+      "scores": {
+        "telescope_design": 26.0
+      },
+      "matched": {
+        "telescope_design": [
+          "95 ghz",
+          "antenna",
+          "aperture",
+          "design",
+          "designed",
+          "prototype"
+        ]
+      },
+      "primary_topic": "telescope_design"
+    },
+    {
+      "id": "p_88f2e8f59677",
+      "title": "Analysis of windowing functions for the High Altitude THz Solar photometer (HATS) signal acquisition system",
+      "abstract": "This work presents computational and experimental methods for restoring solar infrared signals (terahertz range) obtained by the ground-based High Altitude Terahertz Solar (HATS) photometer, developed at the Center for Radio Astronomy and Astrophysics Mackenzie (CRAAM) for solar observations at 15 THz. To evaluate and optimize the processing of solar flare signals, simulations were performed with synthetic Gaussian-shaped and flare-like signals under different noise levels, applying windowing functions and the Fast Fourier Transform (FFT). Experimental tests were conducted using HATS' sensor (a Golay cell) and a blackbody reference source, with temperature calibrated at 200$^\\circ$C, to validate the methodology. Six window functions were analyzed (rectangular, Hamming, Hann, Blackman, Bartlett, and Flat-top) and assessed for spectral leakage and amplitude loss. The results show that, although the rectangular window exhibited the lowest Root Mean Squared Error (RMSE) in synthetic simulations (approximately 4\\% under high noise), it was shown to be inaccurate for real observational data due to significant spectral leakage. In contrast, the Flat-top window provided greater accuracy for HATS observational data, reducing the mean error from 70.69 mV (rectangular) to 13.25 mV, despite a higher standard deviation of 36.60 mV. These findings allow for efficient signal restoration with minimized magnitude loss.",
+      "summary": "This work presents computational and experimental methods for restoring solar infrared signals (terahertz range) obtained by the ground-based High Altitude Terahertz Solar (HATS) photometer, developed at the Center for Radio Astronomy and Astrophysics Mackenzie (CRAAM) for solar observations at 15 THz. The results show that, although the rectangular window exhibited the lowest Root Mean Squared Error (RMSE) in synthetic simulations (approximately 4\\%…",
+      "authors": [
+        "Gedeane Gomes da Silva Kenshima",
+        "Daniel Rodrigues de Sousa",
+        "Tiago Giorgetti",
+        "Lúcia Akemi Miyazato Saito",
+        "Paulo J. A. Simões",
+        "Carlos Guillermo Giménez de Castro"
+      ],
+      "published": "2026-12-03",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07T11:32:18+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · astro-ph.IM",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2612.06636v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06636v1",
+      "arxiv_id": "2612.06636",
+      "arxiv_url": "https://arxiv.org/abs/2612.06636v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "submm"
+      ],
+      "scores": {
+        "submm": 19.0
+      },
+      "matched": {
+        "submm": [
+          "terahertz",
+          "thz",
+          "astronomy",
+          "astrophysics",
+          "observations"
+        ]
+      },
+      "primary_topic": "submm"
+    },
+    {
       "id": "p_6f6813e79d41",
       "title": "Topological insulator nano-SQUID: Flux-tunable platform for topological superconductivity",
       "abstract": "Many efforts have been made in the past decade to realize topological superconductivity using superconducting proximity effect, but an ideal platform is still lacking. A 3D topological insulator (TI) is promising for this purpose due to the spin-momentum-locked surface state. Here we propose a novel yet simple TI platform which gives rise to a topological phase that is robust against disorder. It consists of a bulk-insulating rectangular TI nanowire laterally sandwiched by two superconductors. In this structure, the top and bottom surfaces individually work as SNS line junctions, forming a nanometer-scale columnar SQUID in which the nanowire cross-section defines the threading magnetic flux Φ in axial magnetic fields. We theoretically show that, when the two junctions are asymmetric, a robust topological phase occurs periodically for a wide range of Φ, independently of the chemical potential. Our experiment found that a TI device of this structure indeed behaves as a columnar nano-SQUID where the supercurrent flows only through the top and bottom surfaces with vanishing bulk contribution. Furthermore, the top/bottom asymmetry can be tuned by a back gate, a key ingredient for the topological phase.",
@@ -580,7 +918,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -620,7 +958,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -662,7 +1000,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -727,7 +1065,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -775,7 +1113,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "arXiv"
       ],
@@ -842,7 +1180,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -894,7 +1232,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "arXiv"
       ],
@@ -942,7 +1280,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1030,7 +1368,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1069,7 +1407,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1119,7 +1457,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1167,7 +1505,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1383,7 +1721,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1430,7 +1768,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1473,7 +1811,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1519,7 +1857,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1576,7 +1914,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1620,7 +1958,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1661,7 +1999,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1708,7 +2046,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1758,7 +2096,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1803,7 +2141,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1845,7 +2183,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1913,7 +2251,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1969,7 +2307,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2016,7 +2354,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2060,7 +2398,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2104,7 +2442,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2159,7 +2497,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2200,7 +2538,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2484,6 +2822,48 @@
       "primary_topic": "superconducting_materials"
     },
     {
+      "id": "p_f6438d6232c1",
+      "title": "Numerical Investigation of a Graphene-VO2 Hybrid Metasurface for Four-State Terahertz Absorption Control with Statistical Analysis of Dimensional Robustness",
+      "abstract": "A four-state reconfigurable graphene-VO 2 hybrid metasurface is proposed and numerically investigated for terahertz absorption control. The structure combines two prescribed graphene conductivity states with the insulating and metallic endpoint conductivity states of VO 2 to produce four discrete absorption configurations without modifying the physical geometry. The four material-state combinations produce a single-resonance narrowband response, a dual-resonance response, and two broadband responses with fractional bandwidths of 44.37% and 66.22%, respectively, using an absorption threshold of 90%. The wider broadband response extends from 2.20 to 4.38 THz. The absorption behavior is analyzed using impedance matching, surface current distribution, and electromagnetic field distributions. The proposed absorber maintains polarization-independent behavior and stable absorption under oblique incidence for both TE and TM polarization modes up to 60°. A four-state Monte Carlo analysis involving 1,000 realizations per operating state was conducted to evaluate the influence of combined geometrical and material variations. All sampled realizations satisfied the 90% peak absorption criterion, resulting in a peak-only absorption yield of 100% across the four configurations.",
+      "summary": "A four-state reconfigurable graphene-VO 2 hybrid metasurface is proposed and numerically investigated for terahertz absorption control. The structure combines two prescribed graphene conductivity states with the insulating and metallic endpoint conductivity states of VO 2 to produce four discrete absorption configurations without modifying the physical geometry.",
+      "authors": [
+        "Md. Murad Kabir Nipun",
+        "Md. Jahedul Islam",
+        "Tangina Sultana",
+        "Shamanza Chowdhury",
+        "Raton Kumer Nondi"
+      ],
+      "published": "2026-12-01",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07T11:32:18+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Materials Today Communications",
+      "doi": "10.1016/j.mtcomm.2026.116851",
+      "doi_url": "https://doi.org/10.1016/j.mtcomm.2026.116851",
+      "url": "https://doi.org/10.1016/j.mtcomm.2026.116851",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2352492826022403/pdf",
+      "openalex_id": "W7242605543",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "submm_optics"
+      ],
+      "scores": {
+        "submm_optics": 20.0
+      },
+      "matched": {
+        "submm_optics": [
+          "metasurface",
+          "terahertz",
+          "thz"
+        ]
+      },
+      "primary_topic": "submm_optics"
+    },
+    {
       "id": "p_7320ecc87b6c",
       "title": "The ultrafast superconducting diode effect",
       "abstract": "Nonreciprocal transport is generally observed in superconductors in which time-reversal and inversion symmetries are simultaneously broken. This effect, which may become one of the backbones for future superconducting electronics, arises from asymmetric vortex transport. However, vortex transport is also intrinsically dissipative and limited in speed. Here, we report on the discovery of ultrafast nonreciprocal transport in current-biased centrosymmetric superconductors. For NbN films biased with a quasi-DC supercurrent, picosecond current pulses with the same sign as the bias experience a resistive impedance, whereas pulses of opposite polarity encounter an inductive response. Strikingly, the effect is at least three orders of magnitude faster than in conventional superconducting vortex diodes. We demonstrate rectification of a 100-GHz signal, with dissipation levels of a few fJ per cycle. We foresee potential for superconducting logic elements operating at THz bit rates with aJ energy dissipation per operation.",
@@ -2503,7 +2883,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2565,7 +2945,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2573,7 +2953,7 @@
       "doi": "10.1088/1748-0221/21/12/p12016",
       "doi_url": "https://doi.org/10.1088/1748-0221/21/12/p12016",
       "url": "https://doi.org/10.1088/1748-0221/21/12/p12016",
-      "pdf_url": "",
+      "pdf_url": "https://iopscience.iop.org/article/10.1088/1748-0221/21/12/P12016/pdf",
       "openalex_id": "W7169799035",
       "oa": true,
       "type": "article",
@@ -2609,7 +2989,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2651,7 +3031,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2692,7 +3072,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2734,7 +3114,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2778,7 +3158,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2828,7 +3208,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2888,7 +3268,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2940,7 +3320,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2986,7 +3366,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3054,7 +3434,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3096,7 +3476,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3141,7 +3521,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3188,7 +3568,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3229,7 +3609,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3267,7 +3647,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3312,7 +3692,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3353,7 +3733,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3413,7 +3793,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3462,7 +3842,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3524,7 +3904,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3564,7 +3944,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3605,7 +3985,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3647,7 +4027,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3689,7 +4069,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3739,7 +4119,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3782,7 +4162,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3830,7 +4210,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "arXiv"
       ],
@@ -4000,7 +4380,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -8842,7 +9222,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -13106,7 +13486,7 @@
       ],
       "published": "2026-11-18",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -16913,7 +17293,7 @@
       ],
       "published": "2026-11-13",
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -17582,7 +17962,7 @@
       ],
       "published": "2026-11-12",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -19966,7 +20346,7 @@
       ],
       "published": "2026-11-05",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -20175,7 +20555,7 @@
       ],
       "published": "2026-11-04",
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -20435,7 +20815,7 @@
       ],
       "published": "2026-11-04",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -20776,7 +21156,7 @@
       ],
       "published": "2026-11-03",
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-06T11:16:46+08:00",
+      "last_seen": "2026-12-07T11:32:18+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"

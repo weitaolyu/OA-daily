@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-11T19:35:29+08:00",
-    "generated_label": "2026-12-11 19:35",
-    "today": "2026-12-11",
+    "generated_at": "2026-12-12T19:51:48+08:00",
+    "generated_label": "2026-12-12 19:51",
+    "today": "2026-12-12",
     "timezone_label": "UTC+8",
     "lookback_days": 7,
     "archive_days": 60,
-    "paper_count": 683,
-    "new_count": 30,
-    "digest_url": "digests/2026-12-11.md",
+    "paper_count": 694,
+    "new_count": 11,
+    "digest_url": "digests/2026-12-12.md",
     "archive_url": "digests/index.md"
   },
   "topics": [
@@ -78,6 +78,472 @@
     }
   ],
   "papers": [
+    {
+      "id": "p_3ecd0bf5d8f2",
+      "title": "Unified UK High-Temperature Superconductor Scale-Manufacturing Platform, Rare-Earth-Free Magnet Improvements & SCG-HMH Cryo-CMOS Integration: Open Prior-Art Release",
+      "abstract": "This release consolidates, in one open document, the complete technical content of a UK hightemperature-superconductor (HTS) scale-manufacturing platform and its integration with SCG-HMH energy recovery for 77 K Cryo-CMOS compute. It covers: a universal switch to YBa2Cu3O7-δ (YBCO) for all bulk product lines, with a corrected precursor saving of 32.5% (£52.24 against £77.42 per 100 g) and a 26% drop in finished demo-puck material cost (£7.01 → £5.16); single-grain YBCO bearing pucks madeby top-seeded melt growth (TSMG), including a continuous push-through long-channel line (Variant B, novel and unproven, gated behind a ≈£3,000 trial) with 10-tray and 5-tray batch fallbacks; a passive fluxpinning bearing and its test rig; a shared stationary no-insulation (NI) ReBCO solenoid station at 20-30 K for high-field magnetic oxygen annealing and pulsed magnetisation; rare-earth-free interstitial-carbon α′′-Fe16(N,C)2 permanent magnets; a workshop-scale non-vacuum TFA-MOD 2G REBCO tape line; and a 77 K 2.5D Cryo-CMOS chiplet stack coupled to the near-closed SCG-HMH nitrogen loop, with an honest thermodynamic energy balance. Every number carries an evidence label. Six companion documents, all figures and the calculation scripts are published with this paper so that every figure can be re-run. This specification isolates Carbon-Doped Iron Nitride (α''-Fe16(N,C)2) permanent magnets as an independent commercial product line for both everyday industrial applications (EV motors, wind turbines, robotics) and positive-pressure pure N2 generator rotors. To achieve rapid, capital-efficient scale in the UK, production employs the exact same core manufacturing infrastructure used to build High-Temperature Superconductors (HTS): controlled-atmosphere gas furnaces, Atomic Layer Deposition (ALD) moisturebarriers, 77 K liquid nitrogen quench baths, and stationary No-Insulation (NI) ReBCO magnetizing coils. The disclosed architectures, processes, material combinations and integration designs are dedicated to the public as prior art.",
+      "summary": "This release consolidates, in one open document, the complete technical content of a UK hightemperature-superconductor (HTS) scale-manufacturing platform and its integration with SCG-HMH energy recovery for 77 K Cryo-CMOS compute. This specification isolates Carbon-Doped Iron Nitride (α''-Fe16(N,C)2) permanent magnets as an independent commercial product line for both everyday industrial applications (EV motors, wind turbines, robotics) and…",
+      "authors": [
+        "Morgan Smart",
+        "Jasper Keiron Smart",
+        "Ara"
+      ],
+      "published": "2026-12-11",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12T19:51:48+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.25107433",
+      "doi_url": "https://doi.org/10.5281/zenodo.25107433",
+      "url": "https://doi.org/10.5281/zenodo.25107433",
+      "pdf_url": "",
+      "openalex_id": "W7250356150",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 13.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "material",
+          "superconductor",
+          "superconductors"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_b3b951b117ce",
+      "title": "Towards genuine coexistence: Per-satellite emission and radiation limits to protect radio astronomy and geodetic VLBI at 1-14 GHz from satellite constellations",
+      "abstract": "To meet its science goals, the radio astronomy service (RAS) relies on opportunistic access to spectrum allocated mostly to other services, with few bands protected on a primary basis. The unprecedented proliferation of non-geostationary satellite orbit (NGSO) constellations threatens this mode of operation. Geodetic very long baseline interferometry (VLBI) is a vulnerable application of RAS: it provides the fundamental link between the celestial and terrestrial reference frames and is the only technique that uniquely determines UT1 minus - $-$ UTC. The next-generation geodetic VLBI Global Observing System (VGOS) achieves millimetre accuracy by synthesising group delay across 3-14 GHz using 32 times 32 normal upper M normal upper H normal z 32 × 32 M H z $32\\times {32}\\,\\mathrm{MHz}$ channels, most of which lie outside RAS primary allocations. The SNIFFLES-I survey (Indermuehle & Lourenço 2026, MNRAS, 550, stag1133) measured intended emissions, unwanted emissions (spurious emissions, notably harmonics), and unintended electromagnetic radiation (UEMR) of NGSO systems from 1 to 26 GHz. On this basis, we model the equivalent power flux density (EPFD) of current and future constellations and compare against protection criteria of ITU-R RA.769. The analysis extends to frequencies without radio astronomy allocations where SNIFFLES-I made detections. For geodetic VLBI, we run a Monte-Carlo EPFD model at the AuScope VGOS stations and scale the aggregate from the present catalogued fleet (tilde ∼ $\\sim$ 12 000 satellites) to the hundreds of thousands on file with a validated method. Inverting the EPFD analysis against the interpolated RA.769 thresholds yields maximum tolerable per-satellite levels for spurious emissions and for UEMR, expressed as a field-strength limit in dB(μV/m) at 10 m for standard-setting bodies. We treat proposed orbital data centres in Sun-synchronous orbit as a distinctively UEMR-dominated case. We find that already today the single-dish protection criteria are exceeded in two primary RAS bands at 2.7 and 5 GHz. Outside RAS allocations, the measured levels likewise exceed the interpolated thresholds, information relevant to administrations protecting their facilities. For geodetic VLBI, the dominant threat is spurious emission from the 2 620 MHz direct-to-device (DTD) downlink, whose second harmonic at 5 240 MHz already exceeds the RA.769 VLBI threshold in 68% of the observed sky and time, the data-loss metric of ITU-R RA.1513. For a projected fleet of 300 000 satellites, that data loss reaches 100%. Narrow-band UEMR, spread across a VGOS 32 MHz channel, remains below the calculated threshold. At that population, the tolerable per-satellite level is 65-70 dB(μV/m) at 10 m in 1 MHz under the VLBI criterion and 18-46 dB(μV/m) under the single-dish criterion; current spacecraft exceed the former by tilde ∼ $\\sim$ 20 dB at the 7 860 MHz harmonic and the latter by 20-75 dB at every calibrated detection.",
+      "summary": "To meet its science goals, the radio astronomy service (RAS) relies on opportunistic access to spectrum allocated mostly to other services, with few bands protected on a primary basis. The SNIFFLES-I survey (Indermuehle & Lourenço 2026, MNRAS, 550, stag1133) measured intended emissions, unwanted emissions (spurious emissions, notably harmonics), and unintended electromagnetic radiation (UEMR) of NGSO systems from 1 to 26 GHz.",
+      "authors": [
+        "B. Indermuehle",
+        "Lucia McCallum",
+        "E. van der Wateren",
+        "Hayo Hase",
+        "B. Winkel",
+        "Liroy Lourenço",
+        "Federico Di Vruno",
+        "M. Lindqvist",
+        "Grégory Hellbourg",
+        "Gyula I G Józsa"
+      ],
+      "published": "2026-12-11",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12T19:51:48+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Publications of the Astronomical Society of Australia",
+      "doi": "10.1017/pasa.2026.10283",
+      "doi_url": "https://doi.org/10.1017/pasa.2026.10283",
+      "url": "https://doi.org/10.1017/pasa.2026.10283",
+      "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C628617215066C04C50344307A130AD3/S1323358026102835a.pdf/div-class-title-towards-genuine-coexistence-per-satellite-emission-and-radiation-limits-to-protect-radio-astronomy-and-geodetic-vlbi-at-1-14-ghz-from-satellite-constellations-div.pdf",
+      "openalex_id": "W7202367837",
+      "oa": true,
+      "type": "article",
+      "citations": 1,
+      "topics": [
+        "submm"
+      ],
+      "scores": {
+        "submm": 11.0
+      },
+      "matched": {
+        "submm": [
+          "astronomy",
+          "millimetre"
+        ]
+      },
+      "primary_topic": "submm"
+    },
+    {
+      "id": "p_c20129aa8e5c",
+      "title": "One-Parameter Unification of Pairing and Phase Coherence in 2D and 3D Superconductors",
+      "abstract": "Quantitative prediction of the superconducting critical temperature Tc routinely founderson two opposite pitfalls: applying the Allen-Dynes formula outside its phonon-mediated domain, andproliferating material-specific fitting constants. We present a theoretical reformulation that retains only a single global parameter (αanh = 0.084 ± 0.036) while strictly separating the three micro-scopic pairing regimes (phonon-mediated s-wave, correlated d/s±-wave via ∆0-λL thermodynamic consistency, and Peotta-Törmä flat bands). Ad hoc empirical exponents and linear disorder terms arereplaced by exact laws: the symmetry-resolved Nelson-Kosterlitz-Ginzburg-Landau phase-coherencelock (n = 4 for full-gap states, n = 2 for nodal states), continuous 2D↔3D Lawrence-Doniach interpolation, and Finkel’stein’s exact renormalization-group suppression law. Across 42 super-conductors built exclusively from traceable primary literature inputs, strict Leave-One-Family-Out (LOFO) cross-validation achieves MAE = 4.35 K and RMSLE = 0.147 (a fourfold reduction over theAllen-Dynes null model; permutation test p < 0.0005), with 0/20 false positives (including 16 hardnegative controls) and MAE = 2.91 K in a blind prospective test on seven 2023-2026 discoveries. Keywords: superconductivity, Nelson-Kosterlitz phase lock, Finkel’stein renormalization group,quantum metric, LOFO cross-validation, cuprates, nickelates, clathrates.",
+      "summary": "Quantitative prediction of the superconducting critical temperature Tc routinely founderson two opposite pitfalls: applying the Allen-Dynes formula outside its phonon-mediated domain, andproliferating material-specific fitting constants. We present a theoretical reformulation that retains only a single global parameter (αanh = 0.084 ± 0.036) while strictly separating the three micro-scopic pairing regimes (phonon-mediated s-wave, correlated d/s±-wave via…",
+      "authors": [
+        "Mohamed Jlaiel"
+      ],
+      "published": "2026-12-11",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12T19:51:48+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.25105466",
+      "doi_url": "https://doi.org/10.5281/zenodo.25105466",
+      "url": "https://doi.org/10.5281/zenodo.25105466",
+      "pdf_url": "",
+      "openalex_id": "W7250329519",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 20.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "critical temperature",
+          "material",
+          "superconducting",
+          "superconductivity",
+          "superconductors"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_007c84ee4918",
+      "title": "Nonlinear dynamics induced by strong radio-frequency fields in ReBCO high-temperature superconductors",
+      "abstract": "Probing the dynamics of superconducting transitions induced by strong electromagnetic fields is vital to designing high-power devices leveraging these materials. The development of high-temperature superconductors (HTS) is particularly interesting due to their critical temperatures approaching 90 K, the ability to support high current densities, and their ability to operate in strong static magnetic fields. This work aims to determine the transition dynamics of these materials at radio frequencies (rf) in the microwave range, where they have enormous potential for new applications ranging from particle accelerators to dark matter searches. We have tested two types of coatings formed from rare earth barium copper oxide (ReBCO): a film deposited by electron-beam physical vapor deposition and HTS conductor tapes soldered to a copper substrate with exposed ReBCO surfaces. Testing was performed via a hemispherical transverse-electric mode cavity that maximizes the surface rf magnetic field and minimizes the surface electric field on a 2-inch-diameter sample. We report on steady-state measurements at low rf power, as well as fully time-resolved transition dynamics on the microsecond timescale seen for the first time with strong surface rf fields.",
+      "summary": "Probing the dynamics of superconducting transitions induced by strong electromagnetic fields is vital to designing high-power devices leveraging these materials. We report on steady-state measurements at low rf power, as well as fully time-resolved transition dynamics on the microsecond timescale seen for the first time with strong surface rf fields.",
+      "authors": [
+        "Ankur Dhar",
+        "Mitchell Schneider",
+        "Emilio Alessandro Nanni",
+        "J. Golm",
+        "Patrick Krkotić",
+        "Walter Wuensch",
+        "S. Calatroni",
+        "N. Lamas",
+        "Teresa Puig",
+        "J. Gutierrez"
+      ],
+      "published": "2026-12-11",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12T19:51:48+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Physical Review Accelerators and Beams",
+      "doi": "10.1103/tjhg-4g8x",
+      "doi_url": "https://doi.org/10.1103/tjhg-4g8x",
+      "url": "https://doi.org/10.1103/tjhg-4g8x",
+      "pdf_url": "",
+      "openalex_id": "W4416254733",
+      "oa": true,
+      "type": "article",
+      "citations": 1,
+      "topics": [
+        "resonators",
+        "superconducting_materials"
+      ],
+      "scores": {
+        "resonators": 24.0,
+        "superconducting_materials": 17.0
+      },
+      "matched": {
+        "resonators": [
+          "cavity",
+          "microwave",
+          "radio frequency",
+          "rf",
+          "superconducting",
+          "superconductors"
+        ],
+        "superconducting_materials": [
+          "film",
+          "materials",
+          "superconducting",
+          "superconductors"
+        ]
+      },
+      "primary_topic": "resonators"
+    },
+    {
+      "id": "p_6b7096185358",
+      "title": "Magnetic Field-Resilient Superconducting Platinum Iridium Germanosilicide for Proximitizing a Buried Germanium Quantum Well",
+      "abstract": "Hybrid superconductor-semiconductor systems provide a versatile platform for quantum technologies, ranging from superconducting-spin interfaces to topological quantum devices. Progress toward scalable implementations requires superconductors that exhibit high critical fields (>1 T) at accessible temperatures integrated with low-disorder semiconductor heterostructures. Here we demonstrate thin films of superconducting platinum iridium germanosilicide (PtIrSiGe), with a critical out-of-plane magnetic field up to B⊥ = 1.9 T and critical temperature Tc ∼ 1.85 K, and integrate PtIrSiGe with planar germanium with mobility μ = 1.3 × 106 cm2 V-1 s-1 via top-down lithography fabrication. The integrity of the germanium quantum well and mobility and density of the 2D hole gas are preserved despite annealing at a nominal 500 °C, a temperature comparable to that used for strained germanium epitaxy. We further demonstrate proximitization of a buried germanium quantum well in gate-defined Josephson junctions and a SQUID, measured close to zero magnetic field.",
+      "summary": "Hybrid superconductor-semiconductor systems provide a versatile platform for quantum technologies, ranging from superconducting-spin interfaces to topological quantum devices. We further demonstrate proximitization of a buried germanium quantum well in gate-defined Josephson junctions and a SQUID, measured close to zero magnetic field.",
+      "authors": [
+        "Praveen Viswanathan",
+        "Erik Lemmens Sjöstrand",
+        "Davide Costa",
+        "Marinus Fischer",
+        "Athique Ahmed",
+        "Sara Martí-Sánchez",
+        "Lucas E. A. Stehouwer",
+        "Jordi Arbiol",
+        "Anasua Chatterjee",
+        "Giordano Scappucci",
+        "Karina Hudson"
+      ],
+      "published": "2026-12-11",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12T19:51:48+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Nano Letters",
+      "doi": "10.1021/acs.nanolett.6c04077",
+      "doi_url": "https://doi.org/10.1021/acs.nanolett.6c04077",
+      "url": "https://doi.org/10.1021/acs.nanolett.6c04077",
+      "pdf_url": "https://pubs.acs.org/nalefd/article-pdf/doi/10.1021/acs.nanolett.6c04077/69480945/acs.nanolett.6c04077.pdf",
+      "openalex_id": "W7202200276",
+      "oa": true,
+      "type": "article",
+      "citations": 3,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 25.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "critical temperature",
+          "films",
+          "superconducting",
+          "superconductor",
+          "superconductors",
+          "thin films"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_fdfb62f71b21",
+      "title": "Layer-resolved electronic structure and correlation of low- n square-planar nickelates: A DFT+DMFT prediction of superconducting candidates",
+      "abstract": "Multi-layer square-planar nickelates provide a rare platform in which the nominal Ni valence, dimensionality, and layer-resolved electronic structure can be tuned within the same structural family. Recent experiments have found superconductivity in n = 4 -8 R n + 1 N i n O 2 n + 2 compounds, with the highest T c near n = 6, whereas the more heavily hole-doped n = 3 member remains nonsuperconducting. Here we propose spacer-layer Cl doping as a route to convert low- n nickelates into superconducting candidates. Compared with changing the layer number n, Cl substitution on the spacer-layer oxygen sites offers a chemically natural way to continuously tune the Ni valence while leaving the NiO 2 planes largely intact; the lower- n compounds may also be more accessible for synthesis. Using density functional theory combined with dynamical mean-field theory, we show that electron-compensated n = 2 and n = 3 La-based nickelates, targeted to the nominal Ni valence of superconducting n = 6, develop Ni- d correlations comparable to those of superconducting higher- n compounds while preserving the characteristic low-energy Ni- d electronic structure. These results suggest spacer-layer Cl doping as a promising strategy for designing low- n square-planar nickelate superconductors.",
+      "summary": "Multi-layer square-planar nickelates provide a rare platform in which the nominal Ni valence, dimensionality, and layer-resolved electronic structure can be tuned within the same structural family. Using density functional theory combined with dynamical mean-field theory, we show that electron-compensated n = 2 and n = 3 La-based nickelates, targeted to the nominal Ni valence of superconducting n = 6, develop Ni- d correlations comparable to those of…",
+      "authors": [
+        "Jian-Hong She",
+        "Rong-Qiang He",
+        "Zhong-Yi Lu"
+      ],
+      "published": "2026-12-11",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12T19:51:48+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Physical review. B./Physical review. B",
+      "doi": "10.1103/pflh-c4ts",
+      "doi_url": "https://doi.org/10.1103/pflh-c4ts",
+      "url": "https://arxiv.org/abs/2607.08474",
+      "pdf_url": "https://arxiv.org/pdf/2607.08474",
+      "openalex_id": "W7167940361",
+      "oa": true,
+      "type": "article",
+      "citations": 2,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 16.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "compounds",
+          "superconducting",
+          "superconductivity",
+          "superconductors"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_5ba0fbbe7107",
+      "title": "GRAPHENE-ENHANCED THERMAL INTERFACE MATERIALS FOR ACCELERATED QUENCH RECOVERY OF SUPERCONDUCTING TAPES IN FLEXIBLE DIRECT CURRENT FAULT CURRENT LIMITERS",
+      "abstract": "The quench recovery of flexible direct current superconducting fault current limiters (SFCLs) is often hindered by the prolonged thermal management delay associated with liquid-nitrogen film boiling. To address this challenge, a graphene-enhanced thermal interface material (TIM) integrating cryogenic insulation and efficient heat dissipation was developed. A series of graphene/silicone rubber (SR) composites with different filler concentrations were fabricated via solution mixing and low-pressure defoaming molding, and the performance of functionalized graphene oxide (f-GO) was systematically compared with that of conventional graphene fillers. Results show that 8 w/% graphene increased the thermal conductivity at 77 K to 0.98 W m-1 K-1 and reduced the superconducting tape recovery time to 95 ms. However, filler agglomeration induced dielectric percolation, leading to severe insulation degradation and a dielectric strength as low as 3.8 kV mm-1. In contrast, the SR-fGO composite containing 5 w/% f-GO achieved a favorable balance between thermal and electrical properties. Owing to the disruption of conductive networks by oxygen-containing functional groups and improved interfacial compatibility, it attained a thermal conductivity of 0.85 W m-1 K-1 while reducing the recovery time from 325 ms to 105 ms (67.7% reduction) and maintaining a high dielectric strength of 41.5 kV mm-1. Moreover, SR-fGO exhibited a low interfacial thermal resistance of 1.4 K mm2 W-1 at 0.5 MPa and remained stable after more than 200 thermal-shock cycles. These findings demonstrate an effective strategy for overcoming the thermal-electrical trade-off in cryogenic TIMs and provide a promising material solution for accelerating quench recovery in flexible DC SFCLs.",
+      "summary": "The quench recovery of flexible direct current superconducting fault current limiters (SFCLs) is often hindered by the prolonged thermal management delay associated with liquid-nitrogen film boiling. Results show that 8 w/% graphene increased the thermal conductivity at 77 K to 0.98 W m-1 K-1 and reduced the superconducting tape recovery time to 95 ms.",
+      "authors": [
+        "Xiaohong Hong"
+      ],
+      "published": "2026-12-11",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12T19:51:48+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Materiali in tehnologije",
+      "doi": "10.17222/mit.2026.1770",
+      "doi_url": "https://doi.org/10.17222/mit.2026.1770",
+      "url": "https://doi.org/10.17222/mit.2026.1770",
+      "pdf_url": "https://mater-tehnol.si/index.php/MatTech/article/download/1770/598",
+      "openalex_id": "W7250365262",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 22.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "film",
+          "material",
+          "materials",
+          "superconducting"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_2b702a7b04a8",
+      "title": "Electronic structure and magnetic correlations in the epitaxially strained bilayer nickelate La 3 Ni 2 O 7",
+      "abstract": "Using the DFT+dynamical mean-field theory method we study the effects of electron-electron correlations and epitaxial strain of the crystal structure on the normal-state electronic structure, quasiparticle band renormalizations, Fermi surface, and magnetic correlations of the bilayer Ruddlesden-Popper nickelate La 3 Ni 2 O 7 (LNO). Our results exhibit a remarkable orbital-selective renormalization and strong incoherence of the Ni 3 d bands, pointing to the proximity of the Ni x 2 - y 2 and 3 z 2 - r 2 states to orbital-selective localization. The electronic properties of LNO show a high sensitivity to the in-plane strain. We note that both a tensile and a moderate compressive strain (for the compressive strain up to about - 2%) yield a significant enhancement of magnetic correlations compared to the unstrained LNO. Under large compressive strain, at about - 4%, we observe a Lifshitz transition characterized by the disappearance of the γ Fermi surface sheet, which is associated with a nearly fully occupied, shallow flat-band of the bonding Ni 3 z 2 - r 2 orbital character. As a result, we observe a sharp decrease of magnetic correlations (under a strain of - 4%), implying suppression of superconductivity. Overall, our results support the picture of spin- and change-density-wave stripe instability driven by the Fermi surface nesting in LNO. Our results suggest that both pressure and strain can effectively tune (suppress or enhance) spin-change-density-wave ordering, giving rise to enhanced spin fluctuations. We propose that the Lifshitz transition, associated with the suppression of the γ Fermi surface sheet, plays a crucial role in boosting superconductivity in both thin-film and pressurized bulk LNO.",
+      "summary": "Using the DFT+dynamical mean-field theory method we study the effects of electron-electron correlations and epitaxial strain of the crystal structure on the normal-state electronic structure, quasiparticle band renormalizations, Fermi surface, and magnetic correlations of the bilayer Ruddlesden-Popper nickelate La 3 Ni 2 O 7 (LNO). Our results exhibit a remarkable orbital-selective renormalization and strong incoherence of the Ni 3 d bands, pointing to…",
+      "authors": [
+        "I. Leonov"
+      ],
+      "published": "2026-12-11",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12T19:51:48+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Physical review. B./Physical review. B",
+      "doi": "10.1103/5qxv-nlwc",
+      "doi_url": "https://doi.org/10.1103/5qxv-nlwc",
+      "url": "https://arxiv.org/abs/2608.14810",
+      "pdf_url": "https://arxiv.org/pdf/2608.14810",
+      "openalex_id": "W7203675111",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 20.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "crystal",
+          "film",
+          "quasiparticle",
+          "superconductivity",
+          "thin film"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_0e2956f2664d",
+      "title": "Doping-controlled topological phase transition in superconducting Sn/Si(111)",
+      "abstract": "A one-third monolayer of tin atoms on the semiconductor substrate Si(111) has been shown to become superconducting upon six to ten percent hole doping. Experiments have reported promising results hinting at a superconducting chiral d-wave order parameter. Here we examine Sn/Si(111) by combining most recent ab initio results, quasi-particle interference calculations, state-of-the-art truncated-unity functional renormalization group simulations and Bogoliubov-de Gennes analysis. We show remarkable agreement between experimental and theoretical quasi-particle interference data both in the metallic and superconducting regimes. The interacting phase diagram reveals not only that the superconductivity found in the 10% hole-doped regime is indeed chiral d-wave with Chern number C = 4, but another chiral d-wave superconducting phase with a Chern number of C=-8 can be accessed by further hole doping. Magnetically ordered phases are absent, instead we find charge density wave order, as observed in related compounds, as a competing phase. Our results demonstrate that Sn/Si(111) is an outstanding candidate material for chiral topological superconductivity, and could provide a novel platform for experimental investigations of phase transitions between two distinct topological superconducting phases.",
+      "summary": "A one-third monolayer of tin atoms on the semiconductor substrate Si(111) has been shown to become superconducting upon six to ten percent hole doping. Our results demonstrate that Sn/Si(111) is an outstanding candidate material for chiral topological superconductivity, and could provide a novel platform for experimental investigations of phase transitions between two distinct topological superconducting phases.",
+      "authors": [
+        "Matthew Bunney",
+        "Lucca Marchetti",
+        "Domenico Di Sante",
+        "Carsten Honerkamp",
+        "Stephan Rachel"
+      ],
+      "published": "2026-12-11",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12T19:51:48+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Physical Review Letters",
+      "doi": "10.1103/rtml-y4z2",
+      "doi_url": "https://doi.org/10.1103/rtml-y4z2",
+      "url": "http://arxiv.org/abs/2512.13808",
+      "pdf_url": "https://arxiv.org/pdf/2512.13808",
+      "openalex_id": "W4417464041",
+      "oa": true,
+      "type": "article",
+      "citations": 3,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 22.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "tin",
+          "compounds",
+          "material",
+          "superconducting",
+          "superconductivity"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_c51770d55145",
+      "title": "Characterization of Radiation-Induced Errors in Superconducting Qubits Protected with Various Gap-Engineering Strategies",
+      "abstract": "Impacts from high-energy particles cause correlated errors in superconducting qubits by increasing the quasiparticle density in the vicinity of the Josephson junctions (JJs). Such errors are particularly harmful as they cannot be easily remedied via conventional error-correcting codes. Recent experiments reduced correlated errors by making the difference in superconducting gap energy across the JJ larger than the qubit transition energy. In this work, we assess gap engineering near the JJ (δ Δ JJ) and the capacitor/ground-plane (δ Δ M 1) by exposing arrays of transmon qubits to two sources of radiation. For α -particles from an Am 241 source, we observe T 1 errors correlated in space and time, supporting a hypothesis that hadronic cosmic rays are a major contributor to the 10 - 10 error floor observed in [R. Acharya]. For electrons from a pulsed linear accelerator, we observe temporally correlated T 1 and T 2 errors, this measurement is insensitive to spatial correlations. We observe that the severity of correlated T 1 errors is reduced for qubit arrays with a greater degree of gap engineering at the JJ. For both T 1 and T 2 errors, the recovery time is hastened by an increased δ Δ M 1, which we attribute to the trapping of quasiparticles into the capacitor/ground-plane. We construct a model of quasiparticle dynamics that qualitatively agrees with our observations. This work reinforces the multifaceted influence of radiation on superconducting qubits and provides strategies for improving radiation resilience.",
+      "summary": "Impacts from high-energy particles cause correlated errors in superconducting qubits by increasing the quasiparticle density in the vicinity of the Josephson junctions (JJs). For electrons from a pulsed linear accelerator, we observe temporally correlated T 1 and T 2 errors, this measurement is insensitive to spatial correlations.",
+      "authors": [
+        "H. D. Pinckney",
+        "Thomas McJunkin",
+        "Alan W. Hunt",
+        "P. M. Harrington",
+        "H. P. Binney",
+        "Max Hays",
+        "Y. Jones-Alberty",
+        "Kate Azar",
+        "Felipe Contipelli",
+        "Renee DePencier Pinero",
+        "Jeffrey Gertler",
+        "Michael Gingras",
+        "Aranya Goswami",
+        "Cyrus F. Hirjibehedin",
+        "Mingyu Li",
+        "Mathis Moes",
+        "Bethany M. Niedzielski",
+        "Mallika T. Randeria",
+        "Ryan Sitler",
+        "M. K. Spear",
+        "Hannah Stickler",
+        "Jinbiao Yang",
+        "W. Van De Pontseele",
+        "Mollie E. Schwartz",
+        "Jeffrey A. Grover",
+        "Kevin Schultz",
+        "Kyle Serniak",
+        "Joseph A. Formaggio",
+        "William D. Oliver"
+      ],
+      "published": "2026-12-11",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12T19:51:48+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "PRX Quantum",
+      "doi": "10.1103/plgq-byn7",
+      "doi_url": "https://doi.org/10.1103/plgq-byn7",
+      "url": "https://doi.org/10.1103/plgq-byn7",
+      "pdf_url": "",
+      "openalex_id": "W7137931846",
+      "oa": true,
+      "type": "article",
+      "citations": 10,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 18.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "quasiparticle",
+          "quasiparticles",
+          "superconducting",
+          "superconducting gap"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
     {
       "id": "p_3617858442cd",
       "title": "The Circumbinary Disk of HD 34700A: III. Methanol and formaldehyde line detections",
@@ -190,7 +656,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -346,7 +812,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -390,7 +856,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv"
       ],
@@ -439,7 +905,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv"
       ],
@@ -482,7 +948,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -524,7 +990,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -573,7 +1039,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -581,7 +1047,7 @@
       "doi": "10.1002/nap2.70363",
       "doi_url": "https://doi.org/10.1002/nap2.70363",
       "url": "https://doi.org/10.1002/nap2.70363",
-      "pdf_url": "",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/nap2.70363",
       "openalex_id": "W7118275728",
       "oa": true,
       "type": "article",
@@ -617,7 +1083,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -658,7 +1124,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -666,7 +1132,7 @@
       "doi": "10.5281/zenodo.25065712",
       "doi_url": "https://doi.org/10.5281/zenodo.25065712",
       "url": "https://doi.org/10.5281/zenodo.25065712",
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/25065713/files/Tondi_NextGen_Mobility_Bioprinting_10%20(2).pdf",
       "openalex_id": "W7250198396",
       "oa": true,
       "type": "article",
@@ -700,7 +1166,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -759,7 +1225,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv"
       ],
@@ -809,7 +1275,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -851,7 +1317,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -903,7 +1369,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv"
       ],
@@ -951,7 +1417,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1002,7 +1468,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1050,7 +1516,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1091,7 +1557,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1161,7 +1627,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1314,7 +1780,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1322,7 +1788,7 @@
       "doi": "10.1051/0004-6361/202661551",
       "doi_url": "https://doi.org/10.1051/0004-6361/202661551",
       "url": "https://doi.org/10.1051/0004-6361/202661551",
-      "pdf_url": "",
+      "pdf_url": "https://www.aanda.org/10.1051/0004-6361/202661551/pdf",
       "openalex_id": "W7165690967",
       "oa": true,
       "type": "article",
@@ -1435,7 +1901,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1530,7 +1996,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1571,7 +2037,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -1618,7 +2084,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1664,7 +2130,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1714,7 +2180,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1737,11 +2203,11 @@
         "superconducting_materials": [
           "alloys",
           "pair breaking",
-          "superconducting gap",
-          "transition temperature",
           "superconducting",
+          "superconducting gap",
           "superconductivity",
-          "superconductors"
+          "superconductors",
+          "transition temperature"
         ]
       },
       "primary_topic": "superconducting_materials"
@@ -1756,7 +2222,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1778,8 +2244,8 @@
       "matched": {
         "superconducting_materials": [
           "film",
-          "superconducting gap",
           "superconducting",
+          "superconducting gap",
           "superconductor"
         ]
       },
@@ -1806,7 +2272,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1847,7 +2313,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1886,7 +2352,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1950,7 +2416,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1991,7 +2457,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2036,7 +2502,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2089,7 +2555,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2131,7 +2597,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2170,7 +2636,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2211,7 +2677,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2486,6 +2952,50 @@
       "primary_topic": "superconducting_materials"
     },
     {
+      "id": "p_93859f57238d",
+      "title": "Displacement and Lattice Control of Dual Terahertz Resonances in a Hybrid Metasurface for Thin-Film Biosensing",
+      "abstract": "Narrow terahertz resonances with sufficient transmission contrast are highly desired for spectral sensing. This study numerically investigates their control via local displacement and lattice periodicity in a hybrid silicon-aluminum metasurface. Displacing the aluminum block activates a symmetry-suppressed higher-frequency resonance while retaining the lower-frequency resonance. As the displacement increases from 2 to 7 μm, the spectral quality factor (Q-factor) of the low-frequency resonance rises from 496 to 556, whereas that of the high-frequency resonance drops from 4166.94 to 1545.86. The activation of the higher-frequency resonance, together with the approximately linear dependence of its inverse spectral Q-factor on squared displacement, is consistent with a quasi-bound state in the continuum interpretation. Multipole decomposition and near-field analyses reveal distinct secondary multipole contributions and spatial localization, with electric dipole contributions at both resonances. Diffraction-resolved transmission reveals that newly opened first-order channels can partly compensate the zeroth-order minimum as the lattice period increases, so resonance narrowing does not necessarily improve total-transmission contrast. Glucose and uric acid films induce thickness-dependent redshifts, while varying the silicon height reveals distinct transmission envelopes near their absorption bands. These findings clarify displacement responses and lattice diffraction, providing guidance for designing narrow, high-contrast dual-resonance metasurfaces for spectral sensing.",
+      "summary": "Narrow terahertz resonances with sufficient transmission contrast are highly desired for spectral sensing. Diffraction-resolved transmission reveals that newly opened first-order channels can partly compensate the zeroth-order minimum as the lattice period increases, so resonance narrowing does not necessarily improve total-transmission contrast.",
+      "authors": [
+        "Yixuan Cao",
+        "Qiankai Hong",
+        "Mengya Pan",
+        "Yanpeng Shi",
+        "Jing Ma",
+        "Tianlu Wang",
+        "Yifei Zhang"
+      ],
+      "published": "2026-12-08",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12T19:51:48+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Biosensors",
+      "doi": "10.3390/bios16120713",
+      "doi_url": "https://doi.org/10.3390/bios16120713",
+      "url": "https://doi.org/10.3390/bios16120713",
+      "pdf_url": "https://www.mdpi.com/2079-6374/16/12/713/pdf",
+      "openalex_id": "W7250210942",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "submm_optics"
+      ],
+      "scores": {
+        "submm_optics": 20.0
+      },
+      "matched": {
+        "submm_optics": [
+          "metasurface",
+          "metasurfaces",
+          "terahertz"
+        ]
+      },
+      "primary_topic": "submm_optics"
+    },
+    {
       "id": "p_42b86d291459",
       "title": "Wideband low-temperature superconducting filters with transmission zeros generated by terminal resonator branch",
       "abstract": "This paper presents a synthesis and design approach for on-chip wideband low-temperature superconducting (LTS) filters implemented using a thin-film niobium process. By adopting terminal resonator branches, the proposed LTS filters can generate prescribed transmission zeros (TZs) for enhanced selectivity while retaining a simple in-line path without cross-coupled configuration. The approach relies on constructing the characteristic reflection polynomial directly in the physical-frequency domain, of which the roots at imaginary-axis, i.e., imaginary reflection zeros, establish an equiripple passband, while the complex roots, i.e., complex reflection zeros (CRZs), enforce the terminal branch to realize assigned TZs. A pole-residue expansion of the network impedance matrix then identifies resonators coupled exclusively to the source, from which a lumped model is obtained for on-chip implementation. Notably, the terminal branch associated with the out-of-band TZs and the main block supporting the in-band response can be implemented as separate sub-networks, thus simplifying the physical design of the LTS filter. For validation, a 5th-order LTS bandpass filter with a return loss of 22 dB, a passband of 4-5.4 GHz, and finite TZs at 1.8 and 6.4 GHz is designed, fabricated, and tested at 4.2 K. The measurement results show desired responses and good agreement with simulations, demonstrating the feasibility of the proposed terminal branch to realize wide passband and enhanced selectivity using quasi-lumped structures on chip.",
@@ -2499,7 +3009,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2552,7 +3062,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2596,7 +3106,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2637,7 +3147,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2677,7 +3187,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2717,7 +3227,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2769,7 +3279,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2820,7 +3330,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2871,7 +3381,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2920,7 +3430,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2975,7 +3485,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3047,7 +3557,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3091,7 +3601,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3152,7 +3662,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3190,7 +3700,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3243,7 +3753,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3310,7 +3820,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3366,7 +3876,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3410,7 +3920,7 @@
       ],
       "published": "2026-12-07",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3450,7 +3960,7 @@
       ],
       "published": "2026-12-07",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3496,7 +4006,7 @@
       ],
       "published": "2026-12-07",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3539,7 +4049,7 @@
       ],
       "published": "2026-12-07",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3583,7 +4093,7 @@
       ],
       "published": "2026-12-07",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3628,7 +4138,7 @@
       ],
       "published": "2026-12-07",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3670,7 +4180,7 @@
       ],
       "published": "2026-12-07",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3724,7 +4234,7 @@
       ],
       "published": "2026-12-07",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3781,7 +4291,7 @@
       ],
       "published": "2026-12-07",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3822,7 +4332,7 @@
       ],
       "published": "2026-12-07",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3863,7 +4373,7 @@
       ],
       "published": "2026-12-07",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3904,7 +4414,7 @@
       ],
       "published": "2026-12-07",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3948,7 +4458,7 @@
       ],
       "published": "2026-12-07",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3988,7 +4498,7 @@
       ],
       "published": "2026-12-07",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -4054,7 +4564,7 @@
       ],
       "published": "2026-12-07",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -4115,7 +4625,7 @@
       ],
       "published": "2026-12-07",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv"
       ],
@@ -4169,7 +4679,7 @@
       ],
       "published": "2026-12-07",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -4225,7 +4735,7 @@
       ],
       "published": "2026-12-07",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv"
       ],
@@ -4279,7 +4789,7 @@
       ],
       "published": "2026-12-06",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv"
       ],
@@ -4322,7 +4832,7 @@
       ],
       "published": "2026-12-06",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv"
       ],
@@ -4367,7 +4877,7 @@
       ],
       "published": "2026-12-06",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv"
       ],
@@ -5979,7 +6489,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -6149,7 +6659,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -6968,7 +7478,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-08T15:44:23+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -8036,7 +8546,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -8130,7 +8640,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -11416,7 +11926,7 @@
       ],
       "published": "2026-11-27",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -14101,7 +14611,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -18202,7 +18712,7 @@
       ],
       "published": "2026-11-19",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -19449,7 +19959,7 @@
       ],
       "published": "2026-11-18",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -19494,32 +20004,34 @@
       "authors": [
         "Kai Zhu",
         "Shude Mao",
-        "Michele Cappellari",
+        "M. Cappellari",
         "Sara L. Ellison",
         "Tao Jing",
         "Lihwai Lin",
         "Shengdong Lu",
-        "Mallory D. Thorp",
+        "Mallory Thorp",
         "Yong Shi",
         "Ran Li",
         "Hsi-An Pan"
       ],
       "published": "2026-11-18",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-18T18:49:09+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
-        "arXiv"
+        "arXiv",
+        "OpenAlex"
       ],
-      "venue": "arXiv · astro-ph.GA",
+      "venue": "The Astrophysical Journal",
       "journal_ref": "",
-      "doi": "",
-      "doi_url": "",
-      "url": "https://arxiv.org/abs/2611.22300",
-      "pdf_url": "https://arxiv.org/pdf/2611.22300",
+      "doi": "10.3847/1538-4357/aec3a3",
+      "doi_url": "https://doi.org/10.3847/1538-4357/aec3a3",
+      "url": "https://doi.org/10.3847/1538-4357/aec3a3",
+      "pdf_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aec3a3/pdf",
       "arxiv_id": "2611.22300",
       "arxiv_url": "https://arxiv.org/abs/2611.22300",
+      "openalex_id": "W7236379803",
       "oa": true,
-      "type": "preprint",
+      "type": "article",
       "citations": 0,
       "topics": [
         "submm"
@@ -19530,11 +20042,11 @@
       "matched": {
         "submm": [
           "alma",
-          "interstellar",
-          "star formation",
           "dust",
           "galaxies",
-          "observatory"
+          "interstellar",
+          "observatory",
+          "star formation"
         ]
       },
       "primary_topic": "submm"
@@ -19776,7 +20288,7 @@
       ],
       "published": "2026-11-17",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -19874,7 +20386,7 @@
       ],
       "published": "2026-11-17",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -20701,7 +21213,7 @@
       ],
       "published": "2026-11-16",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -21095,7 +21607,7 @@
       ],
       "published": "2026-11-16",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -22048,7 +22560,7 @@
       ],
       "published": "2026-11-13",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -22405,7 +22917,7 @@
       ],
       "published": "2026-11-12",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -23655,7 +24167,7 @@
       ],
       "published": "2026-11-10",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -26430,7 +26942,7 @@
       ],
       "published": "2026-10-30",
       "first_seen": "2026-11-03",
-      "last_seen": "2026-12-11T19:35:29+08:00",
+      "last_seen": "2026-12-12T19:51:48+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"

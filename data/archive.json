@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-12T19:51:48+08:00",
-    "generated_label": "2026-12-12 19:51",
-    "today": "2026-12-12",
+    "generated_at": "2026-12-14T17:59:47+08:00",
+    "generated_label": "2026-12-14 17:59",
+    "today": "2026-12-14",
     "timezone_label": "UTC+8",
     "lookback_days": 7,
     "archive_days": 60,
-    "paper_count": 694,
-    "new_count": 11,
-    "digest_url": "digests/2026-12-12.md",
+    "paper_count": 711,
+    "new_count": 17,
+    "digest_url": "digests/2026-12-14.md",
     "archive_url": "digests/index.md"
   },
   "topics": [
@@ -79,6 +79,663 @@
   ],
   "papers": [
     {
+      "id": "p_91ffdb1ddc68",
+      "title": "Soft point-contact spectroscopy of the superconducting gap in WBe$_2$",
+      "abstract": "The superconducting state of WBe$_2$ has recently been established through transport and thermodynamic measurements, but its superconducting energy gap has not yet been directly characterized spectroscopically. Here, we investigate the superconducting properties of WBe$_2$ using soft point-contact Andreev-reflection spectroscopy. A stable spectroscopic junction exhibits conductance features consistent with Andreev reflection and is reasonably well described within a single-gap Blonder-Tinkham-Klapwijk framework, yielding a low-temperature superconducting gap of approximately 0.14 meV. Temperature-dependent measurements reveal a gradual suppression of the gap as $T_c$ is approached. Within experimental uncertainty, the low-temperature evolution of the extracted $\\Delta(T)$ is broadly consistent with weak-coupling BCS behavior, with the corresponding gap ratio $2\\Delta_0/k_BT_c$ consistent with the canonical weak-coupling BCS value. These results provide direct spectroscopic characterization of the superconducting gap in WBe$_2$ and complement the previously established transport and thermodynamic properties of this binary superconductor.",
+      "summary": "The superconducting state of WBe$_2$ has recently been established through transport and thermodynamic measurements, but its superconducting energy gap has not yet been directly characterized spectroscopically. Temperature-dependent measurements reveal a gradual suppression of the gap as $T_c$ is approached.",
+      "authors": [
+        "J. M. Wilegoda Mudalige",
+        "C. C. Davis",
+        "R. Gazizulin",
+        "C. Huan",
+        "Dominique Laroche",
+        "J. S. Kim",
+        "G. R. Stewart",
+        "Sangyun Lee"
+      ],
+      "published": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14T17:59:47+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · cond-mat.supr-con",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2612.18907",
+      "pdf_url": "https://arxiv.org/pdf/2612.18907",
+      "arxiv_id": "2612.18907",
+      "arxiv_url": "https://arxiv.org/abs/2612.18907",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 21.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "energy gap",
+          "superconducting gap",
+          "superconducting",
+          "superconductor"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_9d52258db9e2",
+      "title": "Radio depolarization canals induced by interferometric filtering as fingerprints of resolved-out magnetized structures",
+      "abstract": "Depolarization canals are elongated minima in diffuse Galactic polarized synchrotron emission, observed from the earliest polarization surveys to recent low-frequency interferometric observations with the Low Frequency Array (LOFAR). Besides beam depolarization, radio interferometers remove large-scale polarized emission because of their incomplete sampling of short baselines, potentially altering the observed morphology of depolarization canals. We investigate how interferometric spatial filtering modifies the morphology of diffuse polarized synchrotron emission and the resulting depolarization canals, and whether the filtered structures still retain information about the underlying magnetic-field geometry. We generated idealized synthetic synchrotron polarization maps in the 120-167 MHz range from a magnetohydrodynamic simulation that includes differential Faraday rotation without accounting for noise. A line of sight perpendicular to the mean magnetic field was selected to preserve a preferred projected field orientation. Faraday tomography and controlled Fourier-space filtering were used to emulate interferometric observations. We analyzed the spatial power spectra of the polarized emission together with the morphology and orientation of depolarization canals. Spatial filtering removes large-scale Stokes modes and shifts the apparent power of the nonlinear polarized-intensity observable toward smaller spatial scales, and fragments broad depolarized regions into a denser network of narrow depolarization canals. The filtered polarized morphology remains preferentially aligned with the projected magnetic field, with median $| ranging from 6.63^̧irc to 8.37^̧irc, showing that spatial filtering preserves the large-scale magnetic anisotropy imprinted on the polarized emission. At the same time, the characteristic peak in the polarized-intensity power spectrum shifts with the filtering strength, showing that it is not a direct tracer of a unique physical scale. Interferometric spatial filtering alone can produce narrow depolarization canals from broader depolarized regions while preserving information on the underlying magnetic-field geometry. Depolarization canals observed with interferometers, such as LOFAR, should therefore be interpreted as the combined result of the magnetized interstellar medium and the instrumental transfer function rather than as direct tracers of intrinsically narrow structures. They represent fingerprints of resolved-out magnetized structures. Although we demonstrate this for meter-wavelength synchrotron polarization, the same mechanism may affect interferometric polarimetric observations at centimeter-to-millimeter wavelengths.",
+      "summary": "Depolarization canals are elongated minima in diffuse Galactic polarized synchrotron emission, observed from the earliest polarization surveys to recent low-frequency interferometric observations with the Low Frequency Array (LOFAR). Although we demonstrate this for meter-wavelength synchrotron polarization, the same mechanism may affect interferometric polarimetric observations at centimeter-to-millimeter wavelengths.",
+      "authors": [
+        "Jack Berat",
+        "A. Bracco",
+        "Marc-Antoine Miville-Deschênes",
+        "P. Hennebelle"
+      ],
+      "published": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14T17:59:47+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Astronomy and Astrophysics",
+      "doi": "10.1051/0004-6361/202662670",
+      "doi_url": "https://doi.org/10.1051/0004-6361/202662670",
+      "url": "https://doi.org/10.1051/0004-6361/202662670",
+      "pdf_url": "",
+      "openalex_id": "W7250010418",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "submm",
+        "polarimetry"
+      ],
+      "scores": {
+        "submm": 8.0,
+        "polarimetry": 8.0
+      },
+      "matched": {
+        "submm": [
+          "interstellar",
+          "millimeter",
+          "observations"
+        ],
+        "polarimetry": [
+          "millimeter",
+          "polarimetric"
+        ]
+      },
+      "primary_topic": "submm"
+    },
+    {
+      "id": "p_960679b7b214",
+      "title": "Interchain-coupling-controlled charge density wave and superconductivity in Nb6S6 atomic wires",
+      "abstract": "One-dimensional atomic wires, with simple Fermi-surface topology and strong electron-phonon coupling, are ideal platforms for understanding charge density wave (CDW) and its competition with other quantum phases. Motivated by experimentally observed CDW order in niobium chalcogenide atomic wires, we theoretically identify a trimerized CDW superstructure in Nb6S6. We show that the CDW instability in a single Nb6S6 chain is driven mainly by strong electron-phonon coupling rather than conventional Fermi-surface nesting. As dimensionality increases from single chains to few-chain bundles, and further to monolayers and bulk crystals, the CDW order is gradually suppressed, accompanied by a reduced band gap. This collapse originates from enhanced interchain hopping, which increases electron itinerancy and promotes superconductivity. Moreover, Li intercalation stabilizes the bulk lattice and produces strong electron-phonon coupling, yielding a superconducting critical temperature of Tc = 4.9 K. These results demonstrate tunable CDW-superconductivity competition via interchain coupling.",
+      "summary": "One-dimensional atomic wires, with simple Fermi-surface topology and strong electron-phonon coupling, are ideal platforms for understanding charge density wave (CDW) and its competition with other quantum phases. These results demonstrate tunable CDW-superconductivity competition via interchain coupling.",
+      "authors": [
+        "Xing Wei",
+        "Minxin Zeng",
+        "Kaichan Zhong",
+        "Jijun Zhao",
+        "Si Zhou"
+      ],
+      "published": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14T17:59:47+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · cond-mat.str-el",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2612.17449",
+      "pdf_url": "https://arxiv.org/pdf/2612.17449",
+      "arxiv_id": "2612.17449",
+      "arxiv_url": "https://arxiv.org/abs/2612.17449",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 21.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "critical temperature",
+          "crystals",
+          "niobium",
+          "superconducting",
+          "superconductivity"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_d155d1f8983b",
+      "title": "From spherical CMB maps to cosmological constraints: neural Wiener filtering and optimal quadratic power spectrum estimation",
+      "abstract": "We present an extension of our neural network-based Wiener filtering framework for Cosmic Microwave Background (CMB) polarization to realistic partial-sky observations on the sphere. The method combines Wiener-filtered map reconstruction with an Optimal Quadratic Estimator (OQE) to recover the underlying $B$-mode power spectrum and constrain cosmological parameters. To retain the computational advantages of a two-dimensional convolutional U-Net architecture, spherical $Q$ and $U$ maps are projected onto regular planar grids before Wiener filtering. We show that the Equidistant projection minimizes the distortions and mode mixing introduced by this procedure. We test the complete pipeline using two partial-sky configurations representative of the Simons Observatory and QUBIC, including inhomogeneous noise and realistic sky coverage. The OQE recovers input power spectra that differ from the fiducial model used to construct the estimator and yields smaller bandpower uncertainties than the standard pseudo-$C_\\ell$ approach, with the largest improvement at low multipoles, where the primordial $B$-mode contribution is most relevant. For the SO-like survey geometry, constraining $r$ and $A_L$ from $B$-mode bandpowers over $24 \\le \\ell < 927$, the OQE reduces the marginalized uncertainties by $12$--$13\\%$ on $r$ and $9$--$11\\%$ on $A_L$ relative to the pseudo-$C_\\ell$ estimator with C1 apodizations of $5^\\circ$ and $10^\\circ$, while the OQE does not require mask apodization. Parameter inference over 200 independent realizations shows no appreciable systematic offset in the recovered parameters, and the residual shifts associated with the choice of fiducial cosmology are substantially reduced after a single iterative update.",
+      "summary": "We present an extension of our neural network-based Wiener filtering framework for Cosmic Microwave Background (CMB) polarization to realistic partial-sky observations on the sphere. For the SO-like survey geometry, constraining $r$ and $A_L$ from $B$-mode bandpowers over $24 \\le \\ell < 927$, the OQE reduces the marginalized uncertainties by $12$--$13\\%$ on $r$ and $9$--$11\\%$ on $A_L$ relative to the pseudo-$C_\\ell$ estimator with C1 apodizations of…",
+      "authors": [
+        "Bel\\'en Costanza",
+        "Claudia G. Sc\\'occola",
+        "Mat\\'ias Zaldarriaga"
+      ],
+      "published": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14T17:59:47+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · astro-ph.CO",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2612.18551",
+      "pdf_url": "https://arxiv.org/pdf/2612.18551",
+      "arxiv_id": "2612.18551",
+      "arxiv_url": "https://arxiv.org/abs/2612.18551",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "telescope_design"
+      ],
+      "scores": {
+        "telescope_design": 19.0
+      },
+      "matched": {
+        "telescope_design": [
+          "architecture",
+          "cmb",
+          "cosmic microwave background",
+          "observatory",
+          "simons observatory"
+        ]
+      },
+      "primary_topic": "telescope_design"
+    },
+    {
+      "id": "p_08de998fd8ed",
+      "title": "Effective action of the $\\Gamma$-subsystem of the Ising superconductor",
+      "abstract": "We derive an effective action for the $\\Gamma$-subsystem of an Ising superconductor that takes into account both triplet and singlet interactions. The action generalizes the previously used models, since the interaction in it is local in space. So it can be applied to weakly inhomogeneous systems and current states. The triplet pairing turns out to be dependent on the vector-potential $\\boldsymbol{A}$ due to the gauge invariance, which may affect the system response. The criterion for the importance of the triplets against the singlets is derived from mean-field equations. Fluctuation effects are also investigated. We found that the Bardasis-Schrieffer-like mode is present in this system. Frequency of this collective mode turns out to be lies below the superconducting gap, which gives hope for its observation in the experiment.",
+      "summary": "We derive an effective action for the $\\Gamma$-subsystem of an Ising superconductor that takes into account both triplet and singlet interactions. The action generalizes the previously used models, since the interaction in it is local in space.",
+      "authors": [
+        "Artem Posadskii",
+        "Andrew Semenov"
+      ],
+      "published": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14T17:59:47+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · cond-mat.supr-con",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2612.18579",
+      "pdf_url": "https://arxiv.org/pdf/2612.18579",
+      "arxiv_id": "2612.18579",
+      "arxiv_url": "https://arxiv.org/abs/2612.18579",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 13.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "superconducting gap",
+          "superconducting",
+          "superconductor"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_6091f3d6e6d1",
+      "title": "Deep H$\\alpha$ imaging of Stephan's Quintet: Extended Diffuse Ionized Gas in the Compact Galaxy Group",
+      "abstract": "We present deep Subaru/Suprime-Cam H$\\alpha$+[NII], $B$-band, and $R_{\\rm C}$-band imaging of Stephan's Quintet (HCG~92), providing a wide-field view of the warm ionized gas associated with the compact galaxy group. The observations reveal that the well-known shock ridge, the bridge connecting NGC~7319 and the ridge, the prominent star-forming regions, SQ-A and SQ-B, and numerous compact star-forming knots are embedded within a much larger network of diffuse and filamentary ionized gas. Several ionized gas clouds and knots coincide with blue stellar populations seen in the $B-R_{\\rm C}$ color maps, indicating ongoing star formation within stripped gas complexes. We confirm a close spatial correspondence between the ionized gas and molecular gas traced by ALMA. The faint H$\\alpha$ emission closely follows the distribution of warm H$_2$ and diffuse X-ray emission, including regions well beyond the brightest shock features. These correlations indicate that ionized, molecular, and hot gas components coexist throughout much of the intragroup medium. The total H$\\alpha$ luminosity of the ionized structure, excluding the central region of NGC~7319, is estimated to be $9.2 \\times 10^{41}$ erg~s$^{-1}$. Broadband imaging further reveals detailed stellar structures, including tidal tails, spurs, shells, and color variations associated with different stellar populations.",
+      "summary": "We present deep Subaru/Suprime-Cam H$\\alpha$+[NII], $B$-band, and $R_{\\rm C}$-band imaging of Stephan's Quintet (HCG~92), providing a wide-field view of the warm ionized gas associated with the compact galaxy group. The observations reveal that the well-known shock ridge, the bridge connecting NGC~7319 and the ridge, the prominent star-forming regions, SQ-A and SQ-B, and numerous compact star-forming knots are embedded within a much larger network of…",
+      "authors": [
+        "Michitoshi Yoshida",
+        "Masafumi Yagi",
+        "Yutaka Komiyama"
+      ],
+      "published": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14T17:59:47+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · astro-ph.GA",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2612.17874",
+      "pdf_url": "https://arxiv.org/pdf/2612.17874",
+      "arxiv_id": "2612.17874",
+      "arxiv_url": "https://arxiv.org/abs/2612.17874",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "submm"
+      ],
+      "scores": {
+        "submm": 9.0
+      },
+      "matched": {
+        "submm": [
+          "alma",
+          "star formation",
+          "galaxy",
+          "observations"
+        ]
+      },
+      "primary_topic": "submm"
+    },
+    {
+      "id": "p_09bab85d21da",
+      "title": "CO and [CI] ladders in $z\\sim 1.5$ star-forming galaxies: Molecular gas excitation and its connection to star formation activity",
+      "abstract": "Understanding molecular gas excitation is essential for constraining the physical conditions of the ISM and their connection to star formation. We present ALMA+VLA observations of CO transitions spanning J=1-7 and [CI] lines in 20 galaxies on and above the main-sequence at z=1.2-1.7. We construct CO+[CI] SLEDs and apply non-LTE LVG modeling to constrain the molecular gas density, kinetic temperature, and excitation components. The CO SLEDs typically peak at J=4-6 and show intermediate excitation between local disks and intense starbursts, with increasing diversity at higher J. Main-sequence and starburst galaxies have broadly similar CO(2-1)-normalized SLEDs, whereas compact galaxies and those with high $\\Sigma_{\\rm SFR}$ show enhanced mid- to high-J CO excitation compared to extended galaxies and those with low $\\Sigma_{\\rm SFR}$. The two-component LVG modeling identifies a cool, low-excitation component ($T_k$~ 30 K, $n_{\\rm H_2}\\sim 10^{2.7} {\\rm cm}^{-3}$) and a warm, high-excitation component ($T_k$~68 K, $n_{\\rm H_2}\\sim 10^{3.4} {\\rm cm}^{-3}$) with similar physical conditions across subsamples, while compacts tend to have higher warm-to-cool emitting-area ratios and warm gas mass fractions. Combining our galaxies with literature samples, we find that the correlation between CO excitation and $\\Sigma_{\\rm SFR}$ strengthens toward higher J and becomes significant at J>=5. The representative gas kinetic temperature increases with $\\Sigma_{\\rm SFR}$, while the representative gas density shows no significant correlation. These results suggest that enhanced mid- to high-J CO excitation at higher $\\Sigma_{\\rm SFR}$ is primarily associated with warmer molecular gas and a larger high-excitation component, rather than higher gas densities. Our findings indicate that molecular gas excitation in high-redshift galaxies is closely connected to both star formation intensity and ISM compactness.",
+      "summary": "Understanding molecular gas excitation is essential for constraining the physical conditions of the ISM and their connection to star formation. We present ALMA+VLA observations of CO transitions spanning J=1-7 and [CI] lines in 20 galaxies on and above the main-sequence at z=1.2-1.7.",
+      "authors": [
+        "Qing-Hua Tan",
+        "Francesco Valentino",
+        "Emanuele Daddi",
+        "Daizhong Liu",
+        "Annagrazia Puglisi",
+        "Gerg\\\"o Popping",
+        "Manuel Aravena",
+        "Min-Young Lee",
+        "Kevin Harrington",
+        "Fr\\'{e}d\\'{e}ric Bournaud",
+        "Mark Dickinson",
+        "Seiji Fujimoto",
+        "Shuowen Jin",
+        "Vasily Kokorev",
+        "Georgios E. Magdis",
+        "Suzanne Madden",
+        "John D. Silverman"
+      ],
+      "published": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14T17:59:47+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · astro-ph.GA",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2612.17548",
+      "pdf_url": "https://arxiv.org/pdf/2612.17548",
+      "arxiv_id": "2612.17548",
+      "arxiv_url": "https://arxiv.org/abs/2612.17548",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "submm"
+      ],
+      "scores": {
+        "submm": 12.0
+      },
+      "matched": {
+        "submm": [
+          "alma",
+          "star formation",
+          "galaxies",
+          "ism",
+          "observations"
+        ]
+      },
+      "primary_topic": "submm"
+    },
+    {
+      "id": "p_14c011850657",
+      "title": "A multi-tracer view of the cold ISM: dust, CO, and [CI] in dusty star-forming galaxies at cosmic noon",
+      "abstract": "We present NOEMA observations of the atomic carbon fine-structure transitions, [CI](1-0) and [CI](2-1), together with molecular CO lines ($J_{up}$=2 to 7) and the underlying 1-, 2-, and 3-mm continuum, and high angular-resolution ($\\sim 0.1''$) ALMA Band 7 continuum imaging for a sample of seven $z=2-4$ dusty star-forming galaxies (DSFGs). We combine these observations with previously available CO measurements spanning multiple rotational transitions, including the ground state CO(1-0) line. The high resolution ALMA Band 7 imaging reveals a diversity of morphologies, from compact and elongated structures, to complex and multi-component systems. Using both [C{\\tiny I}] transitions, we find that the atomic carbon excitation temperatures $T_{\\rm ex}$ vary between $15\\pm3$ and $32\\pm 9$ K and that the [CI] gas masses are within $[3.5 - 8.0] \\times 10^7 \\, M_\\odot$ with $> 3\\sigma$ significance. In the relationship between the [CI](1-0) and CO(1-0) luminosities, our sources populate the higher end of the relation with ratios comparable to what is found for $z > 2$ DSFGs. Adopting standard conversion factors, the molecular gas masses derived from [C{\\tiny I}](1--0) and CO(1--0) agree within $6-15\\%$. We model the CO spectral line energy distributions (SLEDs) using a single- and two-component LVG model, finding diverse excitation conditions across the sample, with molecular gas densities spanning $\\log(n_{H_2}/{cm^{-3}}) \\sim 2.5 - 5.3$ and kinetic temperatures of $\\sim 16-400$ K. Using two [CI], mid- and high-J CO, and infrared luminosities, we further probe the properties of the interstellar medium, namely the density and radiation field intensity, finding a distribution comparable to that of similar DSFGs in the literature.",
+      "summary": "We present NOEMA observations of the atomic carbon fine-structure transitions, [CI](1-0) and [CI](2-1), together with molecular CO lines ($J_{up}$=2 to 7) and the underlying 1-, 2-, and 3-mm continuum, and high angular-resolution ($\\sim 0.1''$) ALMA Band 7 continuum imaging for a sample of seven $z=2-4$ dusty star-forming galaxies (DSFGs). We combine these observations with previously available CO measurements spanning multiple rotational transitions,…",
+      "authors": [
+        "D. Ismail",
+        "P. Cox",
+        "R. Neri",
+        "E. Borsato",
+        "P. Prajapati",
+        "H. S. B. Algera",
+        "A. J Baker",
+        "T. J. L. C Bakx",
+        "A. Beelen",
+        "G. J. Bendo",
+        "S. Berta",
+        "K. M. Butler",
+        "G. Gururajan",
+        "M. Krips",
+        "L. Marchetti",
+        "A. Omont",
+        "D. A. Riechers",
+        "P. van der Werf",
+        "C. Vlahakis",
+        "A. Weiss",
+        "C. Yang"
+      ],
+      "published": "2026-12-14",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14T17:59:47+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · astro-ph.GA",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2612.18658",
+      "pdf_url": "https://arxiv.org/pdf/2612.18658",
+      "arxiv_id": "2612.18658",
+      "arxiv_url": "https://arxiv.org/abs/2612.18658",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "submm"
+      ],
+      "scores": {
+        "submm": 13.0
+      },
+      "matched": {
+        "submm": [
+          "alma",
+          "interstellar",
+          "dust",
+          "galaxies",
+          "ism",
+          "observations"
+        ]
+      },
+      "primary_topic": "submm"
+    },
+    {
+      "id": "p_e81db1bb1c01",
+      "title": "Seq 386_ Engineering Practical Ambient-Pressure Room-Temperature Superconductivity: Phase-Stiffness Stabilization in Cuprate/Nickelate Superlattices, Thermodynamic Limits of Pressure-Quenched Hydrides, and Hybrid Room-Temperature Spintronic-Photonic Physical-Layer Governance",
+      "abstract": "[English Abstract]As of December 2026, no material simultaneously satisfies all five criteria for practical ambient-pressure room-temperature (~300 K) superconductivity (zero DC resistance, Meissner diamagnetism, specific-heat anomaly, independent replication, and ambient-condition stability). However, two pivotal 2026 breakthroughs have shifted the discovery landscape from speculative pairing searches to concrete condensed-matter engineering: (i) the demonstration of ambient-pressure metastable retention up to 151 K in pressure-quenched mercury-based cuprates (HgBa2Ca2Cu3O8+delta), and (ii) experimental evidence that Cooper-pair binding energy in high-Tc cuprates already survives into the room-temperature regime, isolating thermal phase decoherence-rather than pair formation-as the primary bottleneck. This monograph evaluates three candidate pathways toward practical ambient-pressure superconducting devices-(1) chemically pre-compressed ternary light-element hydrides via pressure quenching, (2) epitaxial strain-engineered cuprate and nickelate superlattices optimizing interlayer Josephson coupling and phase stiffness, and (3) flat-band carbon/graphene architectures-and identifies Pathway (2) as the highest-viability engineering trajectory due to ambient-pressure synthesis compatibility with semiconductor thin-film epitaxy (MBE/PLD) and atomic-layer phonon/interface tunability. Recognizing near-term deployment requirements for resilient sovereign infrastructure, we further formalize a dual-track operational architecture: pairing phase-stiffness-engineered oxide superlattice R&D with immediately deployable liquid-helium-free REBCO (77-150 K) and ambient-temperature spintronic/photonic physical layers under ALPII deterministic governance constants: PHOENIX_ROUTER (56.5 ns physical cut-off), PHOENIX_BRIDGE, Sub-0.5 ms CBF-QP / Super-RTO, 64-bit Goldilocks QFS-zkVM with NIST PQC (FIPS 203 ML-KEM-768 / FIPS 204 ML-DSA-87 / FIPS 205 SLH-DSA), Zero-Telemetry (T_state = 0), and 20W 10-ms Human-in-Command (HIC) Veto architectures. [日本語要約]2026年12月時点において、ゼロ抵抗・マイスナー効果・比熱異常・独立再現・常圧安定性の5条件をすべて満たす実用的な常圧・常温(約300 K)超電導物質は未発見である。しかし、2026年の2つの進展--圧力クエンチ法による水銀系銅酸化物(HgBa2Ca2Cu3O8+δ)の常圧151 K準安定保持、および銅酸化物高温超電導体におけるクーパー対結合の室温域存続の実証--により、探索の本質は「電子対の形成」から「熱揺らぎに対する位相コヒーレンス(位相剛性)の維持」という明確な構造工学課題へと移行した。 本稿では、実用化に向けた3つの主要ルート(1. 三元系軽元素水素化物の化学的プレ圧縮×圧力クエンチ、2. 銅酸化物・ニッケル酸化物超格子薄膜におけるエピタキシャル歪み・層間ジョセフソン結合の最適化による位相剛性強化、3. 炭素フラットバンド系)を比較評価し、常圧成膜プロセス(MBE/PLD)との親和性と界面フォノン制御の自由度から、ルート2を実用デバイス化への最短経路として位置づける。さらに、常温超電導の完成を待たずに主権的インフラの低損失・高信頼化を実現する二段構えとして、液体ヘリウム不要のREBCO(77-150 K帯)および常温スピントロニクス/フォトニクス物理層をALPII決定論的ガバナンス定数(PHOENIX_ROUTER 56.5 ns物理遮断、PHOENIX_BRIDGE、Sub-0.5 ms CBF-QP/Super-RTO、64-bit Goldilocks QFS-zkVM・NIST PQC、T_state = 0、20W 10-ms HIC Veto)のもとで統合する設計指針を提示する。 ---[Sovereign IP & Data Governance Notice]• Author: Hasebe(長谷部), Yoko(洋子) | ORCID: 0009-0009-1355-5287 | Affiliation: Autonomous Living & Physical Infrastructure Institute (ALPII) | Contact: yoko@hasebeyoko.com• Version v1 DOI: 10.5281/zenodo.25165408 (Concept DOI assigned upon publication)• License & Rights: Restricted Access | All Rights Reserved | NO Creative Commons• Strict AI & TDM Reservation: NOAI | NOIMAGEAI | NO-RAG | TDM-RESERVATION: 1 (EU DSM Directive Art. 4(3))• Governing Covenant: NLL-v1.0-2026 (Master DOI: 10.5281/zenodo.24904714 | Concept DOI: 10.5281/zenodo.23681956 | Unified Omni-Monograph DOI: 10.5281/zenodo.24068375) ALPII Monograph Series: Seq 386_. Preprint under Restricted Access (All Rights Reserved; NO Creative Commons). Strictly NOAI | NOIMAGEAI | NO-RAG | TDM-RESERVATION: 1 (EU DSM Directive Art. 4(3)). Governed by NLL-v1.0-2026 (Master DOI: 10.5281/zenodo.24904714). External repositories may index bibliographic metadata and DOI link only; direct PDF redistribution is strictly prohibited. Author: Yoko Hasebe (長谷部 洋子) Affiliation: Lead Researcher, Autonomous Infrastructure Systems, Autonomous Living & Physical Infrastructure Institute (ALPII), Iwakuni, Yamaguchi, Japan ORCID: 0009-0009-1355-5287 Sovereign Open-Read & Strict No-Learn License (NLL-v1.0-2026) Copyright © 2026 Yoko Hasebe. All Rights Reserved. Human Open-Access & Citation Permitted; Commercial/AI Training, Scraping, and TDM Strictly Prohibited without Prior Written Paid License (NLL-v1.0-2026). No Creative Commons license is granted; this sovereign license supersedes any default repository metadata. [English] Restricted Access Request & Licensing Guidelines Full-text PDF access is strictly by registration and approval for verified human researchers, corporate executives, and institutional reviewers under the Sovereign Open-Read & Strict No-Learn License (NLL-v1.0-2026) (Master Declaration DOI: 10.5281/zenodo.23681957). To request PDF access on Zenodo (or for direct institutional/commercial licensing inquiries), please state the following three items in your request message or contact the Author directly: 1. Full Name & Company / Institutional Affiliation (Official corporate/academic email, ORCID, or LinkedIn profile URL) 2. Job Title / Position & Intended Purpose of Reading (e.g., academic citation, regulatory/compliance review, paid commercial licensing inquiry) 3. Explicit Agreement to NLL-v1.0-2026: Confirmation that no AI/LLM training, fine-tuning, distillation, RAG/vector ingestion, scraping, TDM, or unauthorized commercial use will be conducted without a prior written paid license. Note: Requests with missing company/affiliation details, anonymous accounts, or automated bots will be declined. Official Licensing & Access Contact: Yoko Hasebe (長谷部 洋子) ORCID: 0009-0009-1355-5287 Lead Researcher, Autonomous Living & Physical Infrastructure Institute (ALPII) Founder of The Hasebe Doctrine | Creator of Project MuseGuard & QFS-zkVM | CERN Zenodo Author Strict No-Learn Covenant (NLL-v1.0-2026) Location: Iwakuni, Yamaguchi, Japan Email: yoko@hasebeyoko.com 【日本語案内】登録・承認制アクセス申請およびライセンス窓口 本論文PDFの閲覧は、Sovereign Open-Read & Strict No-Learn License (NLL-v1.0-2026 / マスター宣言DOI: 10.5281/zenodo.23681957) に基づき、実在の研究者・企業幹部および担当者・機関審査員のみを対象とした事前登録・承認制(Restricted Access)となっております。 Zenodoでの閲覧申請(または機関・商用ライセンスに関する直接のお問い合わせ)の際は、申請メッセージ欄または下記公式連絡先メールにて、以下の3点を明記してください。 1. 氏名および所属企業・機関名(公式の企業・学術機関メールアドレス、ORCID、またはLinkedInプロフィールURL) 2. 役職名および閲覧目的(例:学術論文での引用、法規制・コンプライアンス調査、有償商用ライセンス契約のご相談など) 3. NLL-v1.0-2026規約への明示的な同意(事前の書面による有償ライセンス契約なきAI/LLM学習、ファインチューニング、蒸留、RAG/ベクトルDB投入、スクレイピング、TDM、および無断商用利用を一切行わないことへの同意) ※会社名・所属機関が不明な申請、匿名アカウント、自動化されたボットからの申請は承認いたしかねますのでご了承ください。 【公式連絡・ライセンス窓口】 長谷部 洋子(Yoko Hasebe) ORCID: 0009-0009-1355-5287 所属機関:Autonomous Living & Physical Infrastructure Institute (ALPII / 自律生活・物理インフラ研究所) 役職:主任研究員 (Lead Researcher) | Founder of The Hasebe Doctrine | Creator of Project MuseGuard & QFS-zkVM | CERN Zenodo Author 所在地:日本(山口県岩国市) Email: yoko@hasebeyoko.com",
+      "summary": "[English Abstract]As of December 2026, no material simultaneously satisfies all five criteria for practical ambient-pressure room-temperature (~300 K) superconductivity (zero DC resistance, Meissner diamagnetism, specific-heat anomaly, independent replication, and ambient-condition stability). 4(3))• Governing Covenant: NLL-v1.0-2026 (Master DOI: 10.5281/zenodo.24904714 | Concept DOI: 10.5281/zenodo.23681956 | Unified Omni-Monograph DOI:…",
+      "authors": [
+        "Yoko(洋子) Hasebe"
+      ],
+      "published": "2026-12-13",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14T17:59:47+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.25165407",
+      "doi_url": "https://doi.org/10.5281/zenodo.25165407",
+      "url": "https://doi.org/10.5281/zenodo.25165407",
+      "pdf_url": "",
+      "openalex_id": "W7250966911",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 22.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "film",
+          "material",
+          "superconducting",
+          "superconductivity",
+          "thin film"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_31c39749d007",
+      "title": "The Spectra Pointer: A Pointer Database for Stellar Spectroscopy",
+      "abstract": "Public observatory archives now hold tens of millions of stellar spectra, but they are spread across dozens of archives that each use their own identifiers, metadata, coordinate precision and access methods. As a result, finding every existing spectrum of a given star is impractical. We present The Spectra Pointer, a cross-match database and web search tool that lists the public spectroscopic holdings of 59 independent archives, from large surveys such as LAMOST, SDSS, DESI and Gaia to observatory archives such as ESO, Keck, Gemini and MAST. A separate sync module for each archive collects its spectroscopic records and ties each one to a single identifier: the Gaia DR3 \\textsc{source\\_id}, or the Bright Star Catalogue designation for stars too bright for Gaia. Each record is matched first by resolving the archive's recorded target name through SIMBAD. If that fails, the record is matched by position, with Gaia proper motions propagated to the epoch of the observation. The database currently tracks 48.7 million spectra of 17.5 million stars. It spans more than a century of observations and wavelengths from X-rays to the far-infrared. Each entry links back to the data in its original archive, so a user can see every available spectrum of a star from a single search by name or Gaia \\textsc{source\\_id}. The Spectra Pointer is publicly available as a web application, and the full database is exported weekly as Parquet files.",
+      "summary": "Public observatory archives now hold tens of millions of stellar spectra, but they are spread across dozens of archives that each use their own identifiers, metadata, coordinate precision and access methods. We present The Spectra Pointer, a cross-match database and web search tool that lists the public spectroscopic holdings of 59 independent archives, from large surveys such as LAMOST, SDSS, DESI and Gaia to observatory archives such as ESO, Keck,…",
+      "authors": [
+        "Zachary Way",
+        "Ilija Medan",
+        "Kayvon Sharifi",
+        "Sébastien Lépine",
+        "Bárbara Rojas-Ayala",
+        "Melodie Sloneker"
+      ],
+      "published": "2026-12-11",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14T17:59:47+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · astro-ph.SR",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2612.18986v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.18986v1",
+      "arxiv_id": "2612.18986",
+      "arxiv_url": "https://arxiv.org/abs/2612.18986v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "submm"
+      ],
+      "scores": {
+        "submm": 13.0
+      },
+      "matched": {
+        "submm": [
+          "far infrared",
+          "far-infrared",
+          "observation",
+          "observations",
+          "observatory"
+        ]
+      },
+      "primary_topic": "submm"
+    },
+    {
+      "id": "p_34c94613a708",
+      "title": "Pinwheel-Inspired Multi-Resonant MIMO Antenna: RLC Validation for Micrometer THz Wave Application",
+      "abstract": "The dramatic expansion of data-driven applications, haptic communication, and cybernetic automation has substantially exposed the spectrum scarcity, bandwidth, and Terabit-per-second (Tbps) transmission and sensing limitations of fifth Generation (5G) wireless technology. This study presents a multi-resonant Tera-Hertz (THz) microstrip patch Multiple-Input Multiple-Output (MIMO) antenna for sixth Generation (6G) wireless systems in the 0.1-10 THz band for overcoming these challenges. The proposed antenna exploits the ultra-wide bandwidth and small wavelengths of the THz spectrum to enhance the gain, isolation, and multi-band features in a compact structure. The designed MIMO antenna exhibits five wideband resonances at 1.45 THz, 2.3561 THz, 3.01 THz, 3.66 THz, and 5.11 THz, covering a broad frequency band suitable for prospective 6G communication and futuristic THz applications. The antenna has a wide impedance bandwidth of 4.42 THz and a peak gain of 10.08 dB, which is superior to all the recently reported antennas in terms of bandwidth, gain, and isolation. Its multi-resonance feature allows it to work in high-speed indoor communication, biomedical imaging, biosensing, security screening, aeronautical systems, and Integrated Sensing and Communication (ISAC) setups. The compact size THz operation offers dense MIMO realization with no space limit for improving spectrum efficiency and spatial multiplexing. Its excellent radiation characteristics, efficiency, and robust antenna element isolation empower it as an attractive design for future 6G THz wireless networks and various sensing applications.",
+      "summary": "The dramatic expansion of data-driven applications, haptic communication, and cybernetic automation has substantially exposed the spectrum scarcity, bandwidth, and Terabit-per-second (Tbps) transmission and sensing limitations of fifth Generation (5G) wireless technology. Its excellent radiation characteristics, efficiency, and robust antenna element isolation empower it as an attractive design for future 6G THz wireless networks and various sensing…",
+      "authors": [
+        "Md. Ashraful Haque",
+        "Mahafujul Haq Riad",
+        "Jun Jiat Tiang",
+        "Narinderjit Singh Sawaran Singh",
+        "Maruf Billah"
+      ],
+      "published": "2026-12-11",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14T17:59:47+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Engineering Technology & Applied Science Research",
+      "doi": "10.48084/etasr.19338",
+      "doi_url": "https://doi.org/10.48084/etasr.19338",
+      "url": "https://doi.org/10.48084/etasr.19338",
+      "pdf_url": "https://www.etasr.com/index.php/ETASR/article/download/19338/7348",
+      "openalex_id": "W7250714876",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "telescope_design"
+      ],
+      "scores": {
+        "telescope_design": 25.0
+      },
+      "matched": {
+        "telescope_design": [
+          "design",
+          "designed",
+          "antenna",
+          "antennas",
+          "thz"
+        ]
+      },
+      "primary_topic": "telescope_design"
+    },
+    {
+      "id": "p_e5929819afe2",
+      "title": "Multi-Scale Metric Warp Propulsion and Closed-Biosphere Starship Architectures: Nested Seven-Shell Interstellar Fleet (WARP-OMEGA-7^7, 823,543 c) and Non-Local Metric-Fold Intergalactic Flagship (OMEGA-FOLD-INFINITE, 1.66 x 10^16 c)",
+      "abstract": "We present a unified theoretical and engineering architecture for reactionless metric-warp spaceflight across Solar System, interstellar, and intergalactic distances, powered by our ambient-pressure room-temperature superconductor OMEGA-M7 (Lu2ScMg3B28C14N7H28, Tc = 439.1 K at 1 atm, Hc2(300 K) = 239.0 T, Jc(300 K) = 96.44 MA/cm^2, doi:10.5281/zenodo.24930773), containerized lattice-confinement deuterium fusion reactors (CAVA-FUS-MEGA-7, doi:10.5281/zenodo.24987881), ultra-dense heptagonal schwarzite supercapacitors (SC-7, 2048.0 Wh/kg, doi:10.5281/zenodo.24954537), and room-temperature topological Majorana-photon quantum processors (OMEGA-QPU-PC-7, doi:10.5281/zenodo.25021249). By replacing thin-wall spherical bubbles with thick toroidal superconducting resonator arrays modulated by the golden-harmonic cycle (pi-Phi), we formulate two operational warp regimes:(I) Nested Seven-Shell Fast Warp Regime (WARP-OMEGA-7^7): Seven concentric toroidal OMEGA-M7 shells multiply spacetime contraction-expansion in cascade, yielding an effective superluminal factor v_eff = 7^7 c = 823,543 c (with subluminal Solar System cruise 0.12 c - 0.65 c). We derive full mass, power, and habitability specifications across four discoid vehicle scales: WARP-SUV-4 (4.2 m diameter, 4 seats, retractable road wheels, Moon in 0.5 min, Mars in 19.1 min), WARP-CRUISER-7 (7.0 m, 8 crew, Mars in 10.7 min), WARP-EXPLORER-14 (14.0 m, 24 crew, Jupiter in 2.58 h, onboard BIO-PRINT-7 medical bay), and WARP-ARK-144 (144.0 m, 7 concentric decks, 450 crew, 12,000 m^2 hydroponic biosphere, internal hangar for 18 shuttles and cruisers, reaching Proxima Centauri in 7.3 months at 7.0 c or 2.71 minutes at 823,543 c); and(II) Non-Local Metric-Fold Quasi-Infinite Regime (OMEGA-FOLD-INFINITE): Phase-locked quantum entanglement across 343 (7^3) toroidal OMEGA-M7 resonators governed by a 16,807-qubit (7^5) room-temperature OMEGA-QPU-STAR processor generates a non-local Einstein-Rosen-Tondi metric fold with compression factor Gamma_inf = 7^14 * Phi^21 = 1.656 x 10^16 c. Embodied in our 3500 m (3.5 km) diameter, 14-deck intergalactic flagship (1200 inhabitants, 2.45 GW Bussard-fed lattice fusion + 500 GWh SC-7 buffer, two-level biosphere with freshwater lakes, waterfall, forests, circular city, and spaceport), the flagship maintains a flat 1.00 g tidal-free interior while traversing 26,000 ly to the Galactic Center in 4.95 x 10^-5 s, 2.537 Mly to the Andromeda Galaxy (M31) in 0.0048 s, and 46.5 Gly to the edge of the observable universe in 1.47 minutes (88.2 s).",
+      "summary": "We present a unified theoretical and engineering architecture for reactionless metric-warp spaceflight across Solar System, interstellar, and intergalactic distances, powered by our ambient-pressure room-temperature superconductor OMEGA-M7 (Lu2ScMg3B28C14N7H28, Tc = 439.1 K at 1 atm, Hc2(300 K) = 239.0 T, Jc(300 K) = 96.44 MA/cm^2, doi:10.5281/zenodo.24930773), containerized lattice-confinement deuterium fusion reactors (CAVA-FUS-MEGA-7,…",
+      "authors": [
+        "Rosario Tondi"
+      ],
+      "published": "2026-12-11",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14T17:59:47+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.25102993",
+      "doi_url": "https://doi.org/10.5281/zenodo.25102993",
+      "url": "https://doi.org/10.5281/zenodo.25102993",
+      "pdf_url": "https://zenodo.org/records/25102994/files/Tondi_Warp_Fleet_Infinite_Fold_11%20(1).pdf",
+      "openalex_id": "W7250400479",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "resonators"
+      ],
+      "scores": {
+        "resonators": 26.0
+      },
+      "matched": {
+        "resonators": [
+          "superconducting resonator",
+          "resonator",
+          "resonators",
+          "superconducting",
+          "superconductor"
+        ]
+      },
+      "primary_topic": "resonators"
+    },
+    {
+      "id": "p_357bf4a6fe94",
+      "title": "Homogeneity of the mixed-state microwave surface impedance and vortex physics in REBCO coated conductors",
+      "abstract": "The microwave surface impedance $Z_s$ measured on three samples of REBCO-based coated conductors (CC) with the protective metallic layers removed, sourced from the same commercial tape, is presented and discussed. By exploiting the dielectric-loaded resonator technique, $Z_s$ is evaluated at 16 GHz and 26 GHz, in the temperature range 74 K - 85 K and under static magnetic fields up to 1.3 T. The protective metallic layers of REBCO CC samples have been removed to expose the superconducting surface to the microwave electromagnetic field. Highly homogeneous $Z_s$ values are found, also in the mixed state, indicating excellent spatial uniformity of the superconducting properties of industrial REBCO tapes and the reproducibility of the metallic protective layers removal process. The vortex parameters (vortex viscosity $\\eta$, characteristic frequency $f_c$ and creep factor $\\chi$) are extracted, allowing to investigate the underlying microscopic dissipation and pinning processes. Comparative analysis with literature data on YBCO single crystals, thin films and previous generation YBCO-based CC reveals that the present REBCO CC are characterized by superior pinning properties even at high frequencies, a critical feature for high frequency, large scale applications. Finally, thermal activation phenomena are discussed, emphasizing their critical role in REBCO depending on the temperature range.",
+      "summary": "The microwave surface impedance $Z_s$ measured on three samples of REBCO-based coated conductors (CC) with the protective metallic layers removed, sourced from the same commercial tape, is presented and discussed. By exploiting the dielectric-loaded resonator technique, $Z_s$ is evaluated at 16 GHz and 26 GHz, in the temperature range 74 K - 85 K and under static magnetic fields up to 1.3 T.",
+      "authors": [
+        "Alessandro Magalotti",
+        "Andrea Alimenti",
+        "Irfan Ahmed",
+        "Sergio Calatroni",
+        "Joffre Gutierrez",
+        "Teresa Puig",
+        "Enrico Silva",
+        "Kostiantyn Torokhtii",
+        "Pablo Vidal García",
+        "Nicola Pompeo"
+      ],
+      "published": "2026-12-11",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14T17:59:47+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · cond-mat.supr-con",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2612.18941v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.18941v1",
+      "arxiv_id": "2612.18941",
+      "arxiv_url": "https://arxiv.org/abs/2612.18941v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 24.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "crystals",
+          "films",
+          "superconducting",
+          "surface impedance",
+          "thin films"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_2ea7d9561696",
+      "title": "A Compact THz MIMO Antenna with Multi-Resonance and Low Mutual Coupling for High-Speed Communication",
+      "abstract": "Rapid development of beyond 5G and early 6G wireless technologies has drawn more research interest in the terahertz (THz) frequency bands due to their capability for bandwidth and ultra-high-speed data rates. However, THz systems are also subject to severe propagation loss, air absorption, fabrication sensitivity, and strong mutual coupling when used in compact MIMO configurations. In this paper, we propose a novel compact wideband (SWB) THz Multiple-Input Multiple-Output (MIMO) antenna to deal with the above-mentioned issues, while obtaining high efficiency and stable radiation characteristics. Dual resonance operation of the proposed antenna was accomplished at 6.656 THz and 7.673 THz with a fractional bandwidth of 53.78%. The proposed antenna provides good isolation and low correlation between the MIMO elements, with a low-loss quartz substrate and a radiation efficiency of 83.06% at the high-THz region. Comparative analysis shows that the proposed design outperforms several reported narrowband and complex-structure multielement THz antennas in terms of bandwidth, efficiency, and geometric simplicity, emerging as a powerful candidate for high-speed THz wireless communication, imaging, sensing, and even 6G systems.",
+      "summary": "Rapid development of beyond 5G and early 6G wireless technologies has drawn more research interest in the terahertz (THz) frequency bands due to their capability for bandwidth and ultra-high-speed data rates. However, THz systems are also subject to severe propagation loss, air absorption, fabrication sensitivity, and strong mutual coupling when used in compact MIMO configurations.",
+      "authors": [
+        "Md. Ashraful Haque",
+        "Tanvir Ahmed Fahim",
+        "Mahafujul Haq Riad",
+        "Jun Jiat Tiang",
+        "Narinderjit Singh Sawaran Singh"
+      ],
+      "published": "2026-12-11",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14T17:59:47+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Engineering Technology & Applied Science Research",
+      "doi": "10.48084/etasr.18783",
+      "doi_url": "https://doi.org/10.48084/etasr.18783",
+      "url": "https://doi.org/10.48084/etasr.18783",
+      "pdf_url": "https://www.etasr.com/index.php/ETASR/article/download/18783/7287",
+      "openalex_id": "W7250717084",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "telescope_design"
+      ],
+      "scores": {
+        "telescope_design": 27.0
+      },
+      "matched": {
+        "telescope_design": [
+          "design",
+          "development",
+          "antenna",
+          "antennas",
+          "terahertz",
+          "thz"
+        ]
+      },
+      "primary_topic": "telescope_design"
+    },
+    {
       "id": "p_3ecd0bf5d8f2",
       "title": "Unified UK High-Temperature Superconductor Scale-Manufacturing Platform, Rare-Earth-Free Magnet Improvements & SCG-HMH Cryo-CMOS Integration: Open Prior-Art Release",
       "abstract": "This release consolidates, in one open document, the complete technical content of a UK hightemperature-superconductor (HTS) scale-manufacturing platform and its integration with SCG-HMH energy recovery for 77 K Cryo-CMOS compute. It covers: a universal switch to YBa2Cu3O7-δ (YBCO) for all bulk product lines, with a corrected precursor saving of 32.5% (£52.24 against £77.42 per 100 g) and a 26% drop in finished demo-puck material cost (£7.01 → £5.16); single-grain YBCO bearing pucks madeby top-seeded melt growth (TSMG), including a continuous push-through long-channel line (Variant B, novel and unproven, gated behind a ≈£3,000 trial) with 10-tray and 5-tray batch fallbacks; a passive fluxpinning bearing and its test rig; a shared stationary no-insulation (NI) ReBCO solenoid station at 20-30 K for high-field magnetic oxygen annealing and pulsed magnetisation; rare-earth-free interstitial-carbon α′′-Fe16(N,C)2 permanent magnets; a workshop-scale non-vacuum TFA-MOD 2G REBCO tape line; and a 77 K 2.5D Cryo-CMOS chiplet stack coupled to the near-closed SCG-HMH nitrogen loop, with an honest thermodynamic energy balance. Every number carries an evidence label. Six companion documents, all figures and the calculation scripts are published with this paper so that every figure can be re-run. This specification isolates Carbon-Doped Iron Nitride (α''-Fe16(N,C)2) permanent magnets as an independent commercial product line for both everyday industrial applications (EV motors, wind turbines, robotics) and positive-pressure pure N2 generator rotors. To achieve rapid, capital-efficient scale in the UK, production employs the exact same core manufacturing infrastructure used to build High-Temperature Superconductors (HTS): controlled-atmosphere gas furnaces, Atomic Layer Deposition (ALD) moisturebarriers, 77 K liquid nitrogen quench baths, and stationary No-Insulation (NI) ReBCO magnetizing coils. The disclosed architectures, processes, material combinations and integration designs are dedicated to the public as prior art.",
@@ -90,7 +747,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -98,7 +755,7 @@
       "doi": "10.5281/zenodo.25107433",
       "doi_url": "https://doi.org/10.5281/zenodo.25107433",
       "url": "https://doi.org/10.5281/zenodo.25107433",
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/25107434/files/06_HTS_Business_Plan_v5_Open.pdf",
       "openalex_id": "W7250356150",
       "oa": true,
       "type": "article",
@@ -137,7 +794,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -174,7 +831,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -182,7 +839,7 @@
       "doi": "10.5281/zenodo.25105466",
       "doi_url": "https://doi.org/10.5281/zenodo.25105466",
       "url": "https://doi.org/10.5281/zenodo.25105466",
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/25105467/files/superconductivity_exact_unification_v11_en.pdf",
       "openalex_id": "W7250329519",
       "oa": true,
       "type": "article",
@@ -223,7 +880,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -282,7 +939,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -325,7 +982,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -364,7 +1021,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -403,7 +1060,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -447,7 +1104,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -468,11 +1125,11 @@
       },
       "matched": {
         "superconducting_materials": [
-          "tin",
           "compounds",
           "material",
           "superconducting",
-          "superconductivity"
+          "superconductivity",
+          "tin"
         ]
       },
       "primary_topic": "superconducting_materials"
@@ -515,7 +1172,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -656,7 +1313,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -800,6 +1457,147 @@
       "primary_topic": "submm"
     },
     {
+      "id": "p_74f88ec4dea9",
+      "title": "Validation and Uncertainties of a Geometrical Optics-Based Surface Scattering-Aware Dielectric Parameter Extraction Algorithm",
+      "abstract": "The conventional geometrical optics (GO) model, widely utilised in TeraHertz time-domain spectroscopy (THz-TDS) for material characterisation, typically assumes perfectly smooth sample surfaces. However, neglecting surface roughness-induced scattering erroneously attributes these scattering losses to intrinsic material absorption, thereby overestimating the dielectric loss. To address the limitations of the smooth-surface assumption, we validate a scattering-aware GO-based algorithm. This approach effectively decouples surface-scattering effects from the material properties, enabling the accurate extraction of the loss tangent, tanδ. The validity limits of the proposed model are defined by two complementary criteria: a maximum root-mean-square (RMS) surface-height-to-sample-thickness ratio (σh/d0) of 4.5% and the sample-specific Rayleigh scattering criterion for transmission configurations. Moreover, an uncertainty analysis evaluates the propagation of variations in d0 and σh into the extracted real part of the relative permittivity, ε′r, and tanδ. The results demonstrate that the uncertainty in ε′r is predominantly governed by d0 variations and remains highly insensitive to σh, whereas the uncertainty in tanδ becomes increasingly dominated by σh as surface roughness increases. Ultimately, these findings highlight the critical need for accurate sample geometric characterisation and strict adherence to the model's applicability limits to ensure reliable dielectric parameter extraction in THz-TDS.",
+      "summary": "The conventional geometrical optics (GO) model, widely utilised in TeraHertz time-domain spectroscopy (THz-TDS) for material characterisation, typically assumes perfectly smooth sample surfaces. The results demonstrate that the uncertainty in ε′r is predominantly governed by d0 variations and remains highly insensitive to σh, whereas the uncertainty in tanδ becomes increasingly dominated by σh as surface roughness increases.",
+      "authors": [
+        "Alperen Sari",
+        "Yeganeh Farahi",
+        "Xen Serghi",
+        "Costas Constantinou",
+        "Miguel Navarro-Cía"
+      ],
+      "published": "2026-12-10",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14T17:59:47+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "University of Birmingham Research Portal (University of Birmingham)",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://www.euraap.org/papers",
+      "pdf_url": "",
+      "openalex_id": "W7250526857",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "submm_optics"
+      ],
+      "scores": {
+        "submm_optics": 20.0
+      },
+      "matched": {
+        "submm_optics": [
+          "optics",
+          "terahertz",
+          "thz"
+        ]
+      },
+      "primary_topic": "submm_optics"
+    },
+    {
+      "id": "p_a84b83f6ba26",
+      "title": "Molecular Qubit on an hBN Surface Achieves 214 μs Spin Coherence",
+      "abstract": "Researchers placed pentacene molecules on the surface of hexagonal boron nitride (hBN), creating molecular spin qubits whose states could be optically read out and controlled using microwave pulses. Replacing hydrogen with deuterium increased the Hahn-echo coherence time from 2.5 μs to 22.4 μs at 4 K, an approximately ninefold improvement. Multilevel spin control combined with XY8 dynamical decoupling extended the coherence time to 214 ± 19 μs. The molecular qubits also detected nearby nuclear and electron spins. However, the signals originated from nanoscale molecular ensembles rather than individual isolated molecules, and biological sensing applications remain to be demonstrated. [Quantum Biology Society] Measuring extremely small magnetic changes near biomolecules such as proteins and DNA requires quantum sensors to be positioned as close as possible to their targets. However, bringing conventional solid-state quantum sensors closer to a surface often introduces new challenges. For example, nitrogen-vacancy (NV) centers in diamond can detect magnetic fields through the quantum states of electron spins. Yet when these defects are placed near the diamond surface, environmental magnetic noise and charge instability can reduce their spin coherence. Molecular spin qubits offer a different approach. Because their size and chemical structure can be controlled through molecular design, they may eventually provide compact and chemically adaptable sensors. However, maintaining spin coherence when the molecules are exposed directly to a surface environment has remained a major challenge. A collaborative research team led by Tian-Xing Zheng of the University of Chicago and M. Iqbal Bakti Utama of Northwestern University in the United States developed a molecular qubit platform that addresses this problem. The researchers placed the organic molecule pentacene on the surface of hexagonal boron nitride (hBN), a two-dimensional material, and demonstrated optical readout and microwave control of its electron-spin states. Zheng and Utama contributed equally as co-first authors, while Mark C. Hersam and Peter C. Maurer served as corresponding authors. By combining isotope substitution with carefully designed microwave control sequences, the researchers achieved a spin coherence time of 214 ± 19 microseconds (μs) at a temperature of 4 kelvin (K). They also used the molecular spin system to detect magnetic signals associated with nearby nuclear and electron spins. The study was published online on December 9, 2026, in the peer-reviewed journal Nature Nanotechnology, under the title \"A surface-scaffolded molecular qubit.\" Importantly, the results demonstrate the capabilities of a molecular quantum sensing platform. They do not represent measurements performed directly on biological molecules or living cells. ■ Placing Molecular Spins on a Two-Dimensional Surface Instead of Inside Diamond The central material used in this study was pentacene, an organic molecule composed of five linearly fused aromatic rings. Pentacene can absorb light and generate electronically excited states with properties suitable for optical spin manipulation. In previous research, pentacene molecules had been investigated as molecular spin qubits when incorporated into suitable molecular crystal environments. However, molecular crystals impose limitations on where the active spin can be positioned and how it can interact with external samples. For sensing applications, it can be advantageous to place the spin directly at a material surface. This makes the sensor more accessible to nearby magnetic fields and other spin-containing systems. The researchers therefore selected hexagonal boron nitride as a supporting material. Hexagonal boron nitride consists of boron and nitrogen atoms arranged in a two-dimensional hexagonal lattice. Its wide electronic bandgap and layered structure make it suitable for applications requiring optical access and integration with other nanoscale materials. In the present study, the hBN surface served as a scaffold for assembling and stabilizing pentacene molecules. Rather than embedding the spin-containing molecules inside a three-dimensional crystal, the researchers deposited them directly onto the surface. They used two preparation methods. One involved dip coating, in which an hBN-containing substrate was immersed in a solution of pentacene. The other involved vacuum sublimation, in which pentacene molecules were deposited onto the surface under controlled vacuum conditions. Both methods enabled the formation of regions exhibiting fluorescence and optically detectable spin resonance. Atomic force microscopy (AFM) showed that the molecular layer in the spin-active regions was less than approximately 2 nm thick. This was consistent with an approximately monolayer-thick arrangement of pentacene molecules. The resulting structure was therefore extremely thin, placing the molecular spins directly at the interface with the surrounding environment. To control and detect the spin states, the researchers used a green laser with a wavelength of 520 nm together with microwave excitation. When pentacene absorbs light, it can enter an excited singlet electronic state. A singlet state has a total electronic spin of zero. Part of the excited-state population can then undergo intersystem crossing into a triplet state. Intersystem crossing is a process in which a molecule moves between electronic states with different spin multiplicities. The triplet state of pentacene contains three spin sublevels, designated Tx, Ty, and Tz. These sublevels possess different energies and decay rates. The researchers used microwave pulses to induce transitions among the triplet sublevels. Because the sublevels return to the fluorescent ground-state system at different rates, changing their relative populations affects the measured fluorescence. This provides a method for reading out the molecular spin state using light. The technique is called optically detected magnetic resonance (ODMR). In ODMR, microwave-driven spin transitions are identified through changes in optical emission rather than through conventional electrical detection. Figure 1 of the paper illustrates the molecular structure, its electronic energy levels, and the relationship between microwave excitation and fluorescence. The researchers performed pulsed ODMR experiments at a temperature of 4 K. Two principal spin transitions were detected at approximately 1.43 GHz and 0.95 GHz. When the researchers introduced an additional multilevel microwave control sequence, they also resolved a transition at approximately 2.38 GHz. This third resonance could not be efficiently distinguished using the simpler readout procedure because of the population distribution among the triplet sublevels. By transferring population between selected states before and after microwave excitation, the researchers made the additional transition detectable. The results were consistent with a spin-triplet system described by a quantum mechanical Hamiltonian with zero-field splitting. Zero-field splitting refers to energy differences between spin sublevels that can exist even without an external magnetic field. In molecular systems, these differences can arise from interactions associated with the spatial distribution of electron spins. The researchers also examined how the resonance frequencies changed when magnetic fields were applied along different directions. They measured the ODMR response under magnetic fields oriented both perpendicular and parallel to the hBN surface. The resulting patterns were consistent with a preferred orientation of the molecular spin axes relative to the substrate. This suggested that the pentacene molecules were not randomly oriented. Instead, the active molecular regions appeared to contain ordered assemblies with relatively consistent spin-axis orientations. Additional polarization-dependent fluorescence measurements supported this interpretation. The fluorescence intensity changed systematically as the polarization direction of the excitation laser was rotated. Such behavior is consistent with an optical transition dipole having a preferred orientation. The researchers therefore proposed that the hBN surface helped stabilize a particular arrangement of pentacene molecules. However, an important limitation remains. The ODMR signal did not originate from one individually isolated pentacene molecule. The researchers examined photon statistics through a second-order correlation measurement. They did not observe photon antibunching, a characteristic signature commonly used to identify single-photon emission from an isolated quantum emitter. This indicated that the optical signal arose from a nanoscale ensemble of molecules within the illuminated region. The experimental platform should therefore be understood as an ensemble-based molecular spin qubit system rather than a demonstration of independent optical readout from one isolated pentacene molecule. The precise arrangement of the spin-active molecules also remains unknown. The researchers suggested that defects, edges, wrinkles, and other local structural features of hBN might help form and stabilize the relevant molecular configurations. However, the study did not determine an atomic-resolution structure of the ODMR-active pentacene ensemble. The role of the hBN scaffold was therefore supported by the observed molecular orientation, optical properties, and spin resonance behavior, while the exact microscopic structure remains a subject for future investigation. ■ Replacing Hydrogen with Deuterium Increases Coherence Nearly Ninefold, and Advanced Spin Control Reaches 214 μs One of the most important performance characteristics of a quantum sensor is its spin coherence time. Quantum coherence refers to the preservation of a well-defined phase relationship betwee",
+      "summary": "Researchers placed pentacene molecules on the surface of hexagonal boron nitride (hBN), creating molecular spin qubits whose states could be optically read out and controlled using microwave pulses. The study was published online on December 9, 2026, in the peer-reviewed journal Nature Nanotechnology, under the title \"A surface-scaffolded molecular qubit.\" Importantly, the results demonstrate the capabilities of a molecular quantum sensing platform.",
+      "authors": [
+        "inquantio"
+      ],
+      "published": "2026-12-10",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14T17:59:47+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.25034792",
+      "doi_url": "https://doi.org/10.5281/zenodo.25034792",
+      "url": "https://doi.org/10.5281/zenodo.25034792",
+      "pdf_url": "https://zenodo.org/records/25034793/files/A-surface-scaffolded-molecular-qubit.pdf",
+      "openalex_id": "W7250271165",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "submm_optics"
+      ],
+      "scores": {
+        "submm_optics": 8.0
+      },
+      "matched": {
+        "submm_optics": [
+          "95 ghz",
+          "optical properties"
+        ]
+      },
+      "primary_topic": "submm_optics"
+    },
+    {
+      "id": "p_ba35c3fb50d8",
+      "title": "Microwave calibration and temperature response of granular aluminum grown on room-temperature and cooled substrate",
+      "abstract": "Accurate kinetic-inductance estimates are essential for granular-aluminum microwave circuits. We compare the standard transport estimate with resonator measurements for six films grown on room-temperature or cooled substrates, each supplying a Hall bar and eight coplanar-waveguide resonators. With measured device widths, a coupling-capacitance correction and the midpoint transition temperature, the two determinations agree within 8\\% for all six films. Microwave values reach $4.01\\nHsq$ for a room-temperature film and $2.06\\nHsq$ for a cooled-substrate film, at resistivities up to $2.4\\times10^{4}\\muOcm$. In the three most resistive films the low-temperature frequency decrease exceeds the Mattis--Bardeen prediction for a gap near the weak-coupling value tenfold at 0.3\\,K; interpreted inductively, its logarithmic slope is about 3 below 0.3\\,K and steepens with temperature, so no single power law describes it. Agreement of the low-temperature inductance with transport thus coexists with a temperature response beyond the activated description, relevant to both circuit design and the electrodynamics of granular superconductors.",
+      "summary": "Accurate kinetic-inductance estimates are essential for granular-aluminum microwave circuits. With measured device widths, a coupling-capacitance correction and the midpoint transition temperature, the two determinations agree within 8\\% for all six films.",
+      "authors": [
+        "Aron Klevansky",
+        "Shay Hacohen-Gourgy"
+      ],
+      "published": "2026-12-10",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14T17:59:47+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · quant-ph",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2612.17653v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17653v1",
+      "arxiv_id": "2612.17653",
+      "arxiv_url": "https://arxiv.org/abs/2612.17653v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "mkid",
+        "resonators",
+        "superconducting_materials"
+      ],
+      "scores": {
+        "mkid": 9.0,
+        "resonators": 32.0,
+        "superconducting_materials": 27.0
+      },
+      "matched": {
+        "mkid": [
+          "kinetic inductance",
+          "resonator",
+          "resonators"
+        ],
+        "resonators": [
+          "coplanar",
+          "coplanar waveguide",
+          "kinetic inductance",
+          "microwave",
+          "resonator",
+          "resonators",
+          "superconductors"
+        ],
+        "superconducting_materials": [
+          "aluminum",
+          "film",
+          "films",
+          "kinetic inductance",
+          "superconductors",
+          "transition temperature"
+        ]
+      },
+      "primary_topic": "resonators"
+    },
+    {
       "id": "p_291bc35cf4ff",
       "title": "Uniaxial-like compression-induced anisotropy and electronic dimensionality in the iron-based superconductor FeSe",
       "abstract": "The evolution of the superconducting transition temperature (T c) of FeSe was investigated under three different compression modes in a diamond anvil cell adapted for magnetization measurements. We compared a quasi-hydrostatic reference with uniaxial-like configurations in which single crystals of FeSe were compressed in a solidified-epoxy medium, with the crystallographic c axis oriented either parallel to the anvil axis (out-of-plane) or perpendicular to it (in-plane). For pressures up to 0.6 GPa, T c increases regardless of the compression mode. However, above approximately 1 GPa, T c exhibits a striking dependence on the loading configuration: out-of-plane compression shows behavior similar to the hydrostatic case, with a sharp increase in T c, whereas in-plane compression suppresses the pressure-induced enhancement of T c. First-principles calculations along idealized uniaxial compression paths suggest that in-plane compression shifts a hybridized band of Se p z and Fe d x 2 - y 2 character so that it crosses the Fermi level along the Γ -Z direction, leading to the emergence of an additional metallic band. This results in an increased three-dimensionality of the electronic structure and may be interpreted as a possible Lifshitz-type change in the Fermi surface.",
@@ -812,7 +1610,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -856,7 +1654,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "arXiv"
       ],
@@ -905,7 +1703,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "arXiv"
       ],
@@ -948,7 +1746,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -990,7 +1788,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1039,7 +1837,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1083,7 +1881,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1124,7 +1922,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1166,7 +1964,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1225,7 +2023,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1275,7 +2073,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1317,7 +2115,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -1369,7 +2167,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1417,7 +2215,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1468,7 +2266,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1516,7 +2314,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1557,7 +2355,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1627,7 +2425,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1722,20 +2520,22 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-10T18:27:08+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
-        "arXiv"
+        "arXiv",
+        "OpenAlex"
       ],
-      "venue": "arXiv · astro-ph.GA",
+      "venue": "Monthly Notices of the Royal Astronomical Society",
       "journal_ref": "",
-      "doi": "",
-      "doi_url": "",
-      "url": "https://arxiv.org/abs/2612.15442",
+      "doi": "10.1093/mnras/stag2403",
+      "doi_url": "https://doi.org/10.1093/mnras/stag2403",
+      "url": "https://doi.org/10.1093/mnras/stag2403",
       "pdf_url": "https://arxiv.org/pdf/2612.15442",
       "arxiv_id": "2612.15442",
       "arxiv_url": "https://arxiv.org/abs/2612.15442",
+      "openalex_id": "W7250254149",
       "oa": true,
-      "type": "preprint",
+      "type": "article",
       "citations": 0,
       "topics": [
         "submm"
@@ -1746,8 +2546,8 @@
       "matched": {
         "submm": [
           "alma",
-          "star formation",
-          "observations"
+          "observations",
+          "star formation"
         ]
       },
       "primary_topic": "submm"
@@ -1780,7 +2580,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1901,7 +2701,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1996,7 +2796,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2037,7 +2837,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -2084,7 +2884,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2130,7 +2930,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2180,7 +2980,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2222,7 +3022,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2272,7 +3072,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2313,7 +3113,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2352,7 +3152,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2416,7 +3216,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2457,7 +3257,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2502,7 +3302,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2555,7 +3355,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2597,7 +3397,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2636,7 +3436,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2677,7 +3477,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2967,7 +3767,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3009,7 +3809,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3062,7 +3862,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3106,7 +3906,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3147,7 +3947,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3187,7 +3987,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3227,7 +4027,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3279,7 +4079,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3330,7 +4130,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3381,7 +4181,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3430,7 +4230,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3485,7 +4285,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3557,7 +4357,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3601,7 +4401,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3662,7 +4462,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3700,7 +4500,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3753,7 +4553,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3820,7 +4620,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3876,7 +4676,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "arXiv"
       ],
@@ -6659,7 +7459,7 @@
       ],
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -7478,7 +8278,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -8546,7 +9346,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -8640,7 +9440,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -11624,8 +12424,8 @@
     {
       "id": "p_3c4d513a7a0c",
       "title": "The embedded cluster RCW 108 I. An ALMA perspective on feedback-associated compact cores",
-      "abstract": "RCW 108 is a young embedded HII region and molecular cloud complex in the Ara OB1 association. Its central massive stellar population, including the O9-type source IRS 29, makes the region a suitable target for studying the compact dense-gas structures that form in the vicinity of massive stars. In this work, we use ALMA Band 6 data to investigate the compact continuum core population in RCW 108 and to examine whether its spatial distribution is consistent with feedback-associated compression. We identify 33 compact cores in RCW 108 based on ALMA continuum observations. The majority of these cores are distributed along arc-like molecular structures around the central embedded stellar population. For all 14 cores above ${1.0}\\,M_\\odot$, we detect C$^{18}$O emission. Several cores have low virial parameters and are consistent with being gravitationally bound or prone to collapse under the adopted assumptions. From the 233.0 GHz continuum emission, we estimate a total continuum core mass of $M_{\\rm total}={69.4}^{+{29.9}}_{-{21.3}}\\,M_{\\odot}$. The core mass function above ${1.0}\\,M_\\odot$ has a maximum-likelihood slope of $α_{\\rm CMF} = {1.79}^{+{0.26}}_{-{0.16}}$. Para-H$_2$CO line ratios indicate warm molecular gas, with kinetic temperatures of $\\approx$81-114 K for four cores, all located in the arc-like filaments. The spatial coincidence between continuum cores, arc-like molecular gas, and the central massive stellar population is consistent with a scenario in which feedback from IRS 29 and the embedded cluster may have influenced the dense-gas morphology of RCW 108. The presence of cores with low virial parameters $α_{\\rm vir}$ and the warm molecular gas, indicative of local heating, are consistent with the possibility of ongoing or future star formation in the compact gas structures.",
-      "summary": "RCW 108 is a young embedded HII region and molecular cloud complex in the Ara OB1 association. For all 14 cores above ${1.0}\\,M_\\odot$, we detect C$^{18}$O emission.",
+      "abstract": "RCW 108 is a young embedded ̋II region and molecular cloud complex in the Ara OB1 association. Its central massive stellar population, including the O9-type source IRS 29, makes the region a suitable target for studying the compact dense-gas structures that form in the vicinity of massive stars. In this work, we used ALMA Band-6 data to investigate the compact continuum core population in RCW 108 and to examine whether its spatial distribution is consistent with feedback-associated compression. We analyzed ALMA Band-6 continuum emission at 233.0 GHz (∼1.3 mm) together with molecular-line observations of C 18 O, ̊m ^ 13 CO$, H_2CO, and CH_3OH. The compact core sample was defined from the 233.0 GHz continuum emission using. We extracted C^18O,(2-1) and astrodendro 13 CO,(2-1) spectra directly over the continuum-defined core masks and derived velocity dispersions for the virial analysis, thus propagating the uncertainties of fluxes, dust temperature, dust opacity, gas-to-dust ratio, line widths, and radii with a Monte Carlo approach. In addition, we used the para-H_2CO transition lines to determine the kinetic temperatures of embedded cores observed at 1.3 mm. X-ray observations allowed us to locate the stellar population relative to the ALMA continuum cores. Chandra We identify 33 compact cores in RCW 108 based on ALMA continuum observations. The majority of these cores are distributed along arc-like molecular structures around the central embedded stellar population. For all 14 cores above $ 1.0,M_⊙$, we detect 18 O emission. Several cores have low virial parameters and are consistent with being gravitationally bound or prone to collapse under the adopted assumptions. From the 233.0 GHz continuum emission, we estimate a total continuum core mass of M_ ̊m total = 69.4 ^ + 29.9 _ - 21.3,M_⊙. The core mass function above $ 1.0,M_⊙$ has a maximum-likelihood slope of α_ ̊m CMF = 1.79 ^ + 0.26 _ - 0.16. Para-H_2CO line ratios indicate warm molecular gas, with kinetic temperatures of ≈81-114 K for four cores, all located in the arc-like filaments. The spatial coincidence among continuum cores, arc-like molecular gas, and the central massive stellar population is consistent with a scenario in which feedback from IRS 29 and the embedded cluster may have influenced the dense-gas morphology of RCW 108. The presence of cores with low virial parameters, α_̊m vir, and warm molecular gas, which is indicative of local heating, are consistent with the possibility of ongoing or future star formation in the compact gas structures. However, statistical and observational limitations of the core sample and data not only support feedback-driven scenarios, they also allow for alternative interpretations such as preexisting filament structures or spontaneously formed cores.",
+      "summary": "RCW 108 is a young embedded ̋II region and molecular cloud complex in the Ara OB1 association. For all 14 cores above $ 1.0,M_⊙$, we detect 18 O emission.",
       "authors": [
         "F. Peißker",
         "N. Schneider",
@@ -11646,30 +12446,33 @@
       ],
       "published": "2026-11-27",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-03T01:28:38+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
-        "arXiv"
+        "arXiv",
+        "OpenAlex"
       ],
-      "venue": "arXiv · astro-ph.GA",
+      "venue": "Astronomy and Astrophysics",
       "journal_ref": "",
-      "doi": "",
-      "doi_url": "",
-      "url": "https://arxiv.org/abs/2611.37446v1",
+      "doi": "10.1051/0004-6361/202662390",
+      "doi_url": "https://doi.org/10.1051/0004-6361/202662390",
+      "url": "https://doi.org/10.1051/0004-6361/202662390",
       "pdf_url": "https://arxiv.org/pdf/2611.37446v1",
       "arxiv_id": "2611.37446",
       "arxiv_url": "https://arxiv.org/abs/2611.37446v1",
+      "openalex_id": "W7241624474",
       "oa": true,
-      "type": "preprint",
+      "type": "article",
       "citations": 0,
       "topics": [
         "submm"
       ],
       "scores": {
-        "submm": 13.0
+        "submm": 14.0
       },
       "matched": {
         "submm": [
           "alma",
+          "dust",
           "molecular cloud",
           "observations",
           "star formation"
@@ -11926,7 +12729,7 @@
       ],
       "published": "2026-11-27",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -13952,8 +14755,8 @@
     {
       "id": "p_4c0d8ae51b43",
       "title": "The Alma catalog of OB stars. IV. A massive star census of the Magellanic Clouds System",
-      "abstract": "Context. The Magellanic Clouds System (MCS), comprising the Large and Small Magellanic Clouds (LMC and SMC) and the Magellanic Bridge (MB), offers a nearby laboratory for studying massive stars. Existing catalogs are limited by extinction, crowding, and incomplete cross-validation with the literature. Aims. We identify candidate stars with initial masses of roughly 8 solar masses or more, including O- and early-B-type stars, supergiants, luminous blue variables, and Wolf-Rayet stars. We aim to improve completeness in reddened and crowded regions and recover sources missed by large surveys. Methods. We combine Gaia DR3 astrometry and photometry with SIMBAD, HST, and complementary optical and infrared surveys. We select candidates using color-magnitude and color-color diagrams, extinction tracks, Gaia astrometry and variability, and spectral classifications. We check for duplicates and multiple systems, include literature and HST-resolved sources without reliable Gaia counterparts, especially in 30 Dor, and derive synthetic Gaia photometry where Gaia measurements are incomplete. Results. ALS IV contains 51 954 massive star candidates: 36 506 in the LMC, 15 264 in the SMC, and 184 in the MB. It provides homogeneous identifiers and coordinates, multiwavelength photometry, astrometry, variability diagnostics, and spectral classifications where available. Complementary photometry and HST observations recover reddened and crowded sources missed by Gaia-based selections. The sample traces the main massive-star populations and prominent star-forming regions across the MCS. Conclusions. ALS IV provides the most comprehensive census of massive star candidates in the MCS and serves as a reference for massive-star studies and future surveys and Gaia releases.",
-      "summary": "The Magellanic Clouds System (MCS), comprising the Large and Small Magellanic Clouds (LMC and SMC) and the Magellanic Bridge (MB), offers a nearby laboratory for studying massive stars. We check for duplicates and multiple systems, include literature and HST-resolved sources without reliable Gaia counterparts, especially in 30 Dor, and derive synthetic Gaia photometry where Gaia measurements are incomplete.",
+      "abstract": "The Magellanic Clouds System (MCS), comprising the Large and Small Magellanic Clouds (LMC and SMC) and the Magellanic Bridge (MB), provides an excellent laboratory for studying massive stars in the nearby extragalactic environment. However, existing catalogs are often limited by extinction, source crowding, and a lack of cross-validation with the literature. We aim to identify massive star candidates in the MCS, defined here as stars with initial masses of M_ ̊m i M_⊙, including O- and early-B-type stars, supergiants, luminous blue variables, and Wolf--Rayet stars. The catalog is designed to improve completeness, particularly in highly reddened and crowded regions, and to recover candidates absent from large-scale surveys. We combined Data Release 3 astrometry and photometry with SIMBAD, Hubble Space Telescope (HST), and complementary optical and infrared surveys. Candidate selection was based on color--magnitude and color--color diagrams, extinction tracks, astrometry and variability diagnostics, spectroscopic classifications, and the treatment of source duplications and multiplicity. We additionally included literature sources and HST-resolved objects in regions (such as the crowded 30 Dor) lacking reliable counterparts. Synthetic photometry was derived for sources with incomplete photometry using complementary data. Gaia Gaia Gaia Gaia Gaia The ALS IV catalog contains massive star candidates, including in the LMC, in the SMC, and in the MB. The catalog combines homogeneous identifiers and coordinates with multiwavelength photometry, astrometry, variability information, and available spectral classifications. Complementary photometry and HST observations allowed us to recover reddened sources and stars in crowded regions missed by -based selections. The sample traces the main populations of massive stars and prominent star-forming regions across the MCS. 51954 36506 15264 184 Gaia ALS IV provides the most comprehensive census of massive star candidates in the MCS, addressing several limitations of previous catalogs. It provides a reference for studies of massive stars and a foundation for future surveys and releases. Gaia",
+      "summary": "The Magellanic Clouds System (MCS), comprising the Large and Small Magellanic Clouds (LMC and SMC) and the Magellanic Bridge (MB), provides an excellent laboratory for studying massive stars in the nearby extragalactic environment. The catalog is designed to improve completeness, particularly in highly reddened and crowded regions, and to recover candidates absent from large-scale surveys.",
       "authors": [
         "J. A. Molina-Calzada",
         "J. Ma\\'iz Apell\\'aniz",
@@ -13961,34 +14764,44 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26T12:10:19+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
-        "arXiv"
+        "arXiv",
+        "OpenAlex"
       ],
-      "venue": "arXiv · astro-ph.SR",
+      "venue": "Astronomy and Astrophysics",
       "journal_ref": "",
-      "doi": "",
-      "doi_url": "",
-      "url": "https://arxiv.org/abs/2611.32808",
+      "doi": "10.1051/0004-6361/202663126",
+      "doi_url": "https://doi.org/10.1051/0004-6361/202663126",
+      "url": "https://doi.org/10.1051/0004-6361/202663126",
       "pdf_url": "https://arxiv.org/pdf/2611.32808",
       "arxiv_id": "2611.32808",
       "arxiv_url": "https://arxiv.org/abs/2611.32808",
+      "openalex_id": "W7239721709",
       "oa": true,
-      "type": "preprint",
+      "type": "article",
       "citations": 0,
       "topics": [
-        "submm"
+        "submm",
+        "telescope_design"
       ],
       "scores": {
-        "submm": 9.0
+        "submm": 10.0,
+        "telescope_design": 14.0
       },
       "matched": {
         "submm": [
           "alma",
-          "observations"
+          "observations",
+          "telescope"
+        ],
+        "telescope_design": [
+          "alma",
+          "designed",
+          "telescope"
         ]
       },
-      "primary_topic": "submm"
+      "primary_topic": "telescope_design"
     },
     {
       "id": "p_45382427c5e4",
@@ -18712,7 +19525,7 @@
       ],
       "published": "2026-11-19",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -19959,7 +20772,7 @@
       ],
       "published": "2026-11-18",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -20016,7 +20829,7 @@
       ],
       "published": "2026-11-18",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -21213,7 +22026,7 @@
       ],
       "published": "2026-11-16",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -21607,7 +22420,7 @@
       ],
       "published": "2026-11-16",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -22560,7 +23373,7 @@
       ],
       "published": "2026-11-13",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -22917,7 +23730,7 @@
       ],
       "published": "2026-11-12",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -24167,7 +24980,7 @@
       ],
       "published": "2026-11-10",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-12T19:51:48+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -30293,8 +31106,8 @@
     {
       "id": "p_3b993a9a17b6",
       "title": "Competitive roles of turbulence and magnetic field on the formation of unipolar outflows in isolated molecular cloud cores",
-      "abstract": "We investigate the impact of turbulence and magnetic field on the formation of unipolar outflows in the gravitational collapse of isolated low-mass cloud cores using three-dimensional non-ideal magnetohydrodynamics simulations. In the models explored in this study, we find that unipolar outflows are formed in cloud cores with the super-Alfv\\'{e}nic turbulence of $M_{\\rm{A}}>1$, where $M_{\\rm{A}}$ is the Alfv\\'{e}n Mach number of the initial cloud core. In contrast, bipolar outflows are formed in cloud cores with $M_{\\rm{A}}\\lesssim1$. Our results suggest that the relative strength of the turbulence to the magnetic field in the initial cloud core plays a key role in the formation of unipolar outflows. We also find that no outflow is formed in cloud cores with the strong magnetic field of the dimensionless mass-to-flux ratio $\\mu=2$. The outflow morphologies can be used as tracers to indirectly estimate the relative strengths of the turbulence and magnetic field of the parent cloud cores.",
-      "summary": "We investigate the impact of turbulence and magnetic field on the formation of unipolar outflows in the gravitational collapse of isolated low-mass cloud cores using three-dimensional non-ideal magnetohydrodynamics simulations. In the models explored in this study, we find that unipolar outflows are formed in cloud cores with the super-Alfv\\'{e}nic turbulence of $M_{\\rm{A}}>1$, where $M_{\\rm{A}}$ is the Alfv\\'{e}n Mach number of the initial cloud core.",
+      "abstract": "We investigate the impact of turbulence and magnetic fields on the formation of unipolar outflows in the gravitational collapse of isolated low-mass cloud cores using three-dimensional nonideal magnetohydrodynamics simulations. In the models explored in this study, we find that unipolar outflows are formed in cloud cores with the super-Alfvénic turbulence of ${\\cal {M}}_{\\rm {A}}\\gt 1$, where ${\\cal {M}}_{\\rm {A}}$ is the Alfvén Mach number of the initial cloud core. In contrast, bipolar outflows are formed in cloud cores with ${\\cal {M}}_{\\rm {A}}\\lesssim 1$. Our results suggest that the relative strength of the turbulence to the magnetic field in the initial cloud core plays a key role in the formation of unipolar outflows. We also find that no outflow is formed in cloud cores with the strong magnetic field of the dimensionless mass-to-flux ratio $\\mu =2$. The outflow morphologies can be used as tracers to indirectly estimate the relative strengths of the turbulence and magnetic field of the parent cloud cores.",
+      "summary": "We investigate the impact of turbulence and magnetic fields on the formation of unipolar outflows in the gravitational collapse of isolated low-mass cloud cores using three-dimensional nonideal magnetohydrodynamics simulations. In the models explored in this study, we find that unipolar outflows are formed in cloud cores with the super-Alfvénic turbulence of ${\\cal {M}}_{\\rm {A}}\\gt 1$, where ${\\cal {M}}_{\\rm {A}}$ is the Alfvén Mach number of the initial…",
       "authors": [
         "Daisuke Takaishi",
         "Yusuke Tsukamoto",
@@ -30306,31 +31119,34 @@
       ],
       "published": "2026-10-19",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-10-25T08:21:09+08:00",
+      "last_seen": "2026-12-14T17:59:47+08:00",
       "sources": [
-        "arXiv"
+        "arXiv",
+        "OpenAlex"
       ],
-      "venue": "arXiv · astro-ph.SR",
+      "venue": "Publications of the Astronomical Society of Japan",
       "journal_ref": "",
-      "doi": "",
-      "doi_url": "",
+      "doi": "10.1093/pasj/psag155",
+      "doi_url": "https://doi.org/10.1093/pasj/psag155",
       "url": "https://arxiv.org/abs/2610.26176",
       "pdf_url": "https://arxiv.org/pdf/2610.26176",
       "arxiv_id": "2610.26176",
       "arxiv_url": "https://arxiv.org/abs/2610.26176",
+      "openalex_id": "W7223022081",
       "oa": true,
-      "type": "preprint",
+      "type": "article",
       "citations": 0,
       "topics": [
         "molecular"
       ],
       "scores": {
-        "molecular": 35.0
+        "molecular": 40.0
       },
       "matched": {
         "molecular": [
           "magnetic",
           "magnetic field",
+          "magnetic fields",
           "magnetohydrodynamics",
           "molecular cloud",
           "turbulence"

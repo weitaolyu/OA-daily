@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T17:51:35+08:00",
-    "generated_label": "2026-12-16 17:51",
-    "today": "2026-12-16",
+    "generated_at": "2026-12-17T10:29:36+08:00",
+    "generated_label": "2026-12-17 10:29",
+    "today": "2026-12-17",
     "timezone_label": "UTC+8",
     "lookback_days": 7,
     "archive_days": 60,
-    "paper_count": 755,
-    "new_count": 44,
-    "digest_url": "digests/2026-12-16.md",
+    "paper_count": 756,
+    "new_count": 1,
+    "digest_url": "digests/2026-12-17.md",
     "archive_url": "digests/index.md"
   },
   "topics": [
@@ -104,7 +104,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -144,7 +144,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -189,7 +189,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -212,9 +212,9 @@
       },
       "matched": {
         "telescope_design": [
-          "development",
           "antenna",
           "antennas",
+          "development",
           "radio astronomy",
           "telescope"
         ]
@@ -236,7 +236,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -286,7 +286,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -310,9 +310,9 @@
       "matched": {
         "submm": [
           "alma",
-          "star formation",
           "dust",
-          "galaxies"
+          "galaxies",
+          "star formation"
         ]
       },
       "primary_topic": "submm"
@@ -340,7 +340,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -364,8 +364,8 @@
       "matched": {
         "superconducting_materials": [
           "pair breaking",
-          "superconducting gap",
           "superconducting",
+          "superconducting gap",
           "superconductivity",
           "superconductor"
         ]
@@ -384,7 +384,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -405,14 +405,14 @@
       },
       "matched": {
         "submm": [
+          "alma",
+          "dust",
           "far infrared",
           "far-infrared",
-          "alma",
-          "interstellar",
-          "star formation",
-          "dust",
           "galaxies",
-          "observations"
+          "interstellar",
+          "observations",
+          "star formation"
         ]
       },
       "primary_topic": "submm"
@@ -438,7 +438,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -461,9 +461,64 @@
       },
       "matched": {
         "superconducting_materials": [
-          "transition temperature",
           "superconducting",
-          "superconductivity"
+          "superconductivity",
+          "transition temperature"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_02ed3fd530b6",
+      "title": "NbCl$_5$-Mediated Native Oxide Etching and In Situ ALD Capping of Niobium Thin Films for Superconducting Quantum Devices",
+      "abstract": "The performance of superconducting quantum devices depends strongly on the quality of their surfaces and interfaces. In niobium-based devices, the native oxide and its associated defects can contribute to microwave losses through two-level systems (TLS), motivating surface treatments for superconducting resonators and qubits. Here, we investigate pulsed NbCl$_5$ vapor etching of native niobium oxide, followed immediately by Al$_2$O$_3$ capping via atomic layer deposition (ALD) in the same reactor without intermediate air exposure. We characterize the treated surfaces and films using X-ray photoelectron spectroscopy (XPS), X-ray diffraction (XRD), and electrical transport measurements. The surface chemistry after treatment depends on NbCl$_5$ pulse count, purge duration and processing temperature. By varying these parameters, we find an optimal combination of strong pentoxide suppression, ultrathin passivation, and modest reduction in superconducting critical temperature (from 9.18 to 9.0 K). Our optimized process is a promising route for engineering Nb surfaces in superconducting resonators and qubits.",
+      "summary": "The performance of superconducting quantum devices depends strongly on the quality of their surfaces and interfaces. By varying these parameters, we find an optimal combination of strong pentoxide suppression, ultrathin passivation, and modest reduction in superconducting critical temperature (from 9.18 to 9.0 K).",
+      "authors": [
+        "H. Lamrani",
+        "P. Abgrall",
+        "D. Vion",
+        "Y. Zheng",
+        "D. Hrabovsky",
+        "Y. Kalboussi"
+      ],
+      "published": "2026-12-15",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17T10:29:36+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · physics.app-ph",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2612.25369v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25369v1",
+      "arxiv_id": "2612.25369",
+      "arxiv_url": "https://arxiv.org/abs/2612.25369v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "resonators",
+        "superconducting_materials"
+      ],
+      "scores": {
+        "resonators": 24.0,
+        "superconducting_materials": 36.0
+      },
+      "matched": {
+        "resonators": [
+          "microwave",
+          "resonators",
+          "superconducting",
+          "superconducting resonators"
+        ],
+        "superconducting_materials": [
+          "critical temperature",
+          "films",
+          "niobium",
+          "superconducting",
+          "thin films"
         ]
       },
       "primary_topic": "superconducting_materials"
@@ -491,7 +546,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -543,7 +598,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -583,7 +638,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -604,12 +659,12 @@
       },
       "matched": {
         "resonators": [
-          "coplanar waveguide",
-          "resonators",
-          "superconducting",
           "coplanar",
+          "coplanar waveguide",
           "ghz",
-          "rf"
+          "resonators",
+          "rf",
+          "superconducting"
         ]
       },
       "primary_topic": "resonators"
@@ -699,7 +754,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -742,7 +797,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -767,8 +822,8 @@
           "alloys",
           "material",
           "materials",
-          "transition temperature",
-          "superconducting"
+          "superconducting",
+          "transition temperature"
         ]
       },
       "primary_topic": "superconducting_materials"
@@ -872,7 +927,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -911,7 +966,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -949,7 +1004,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -997,7 +1052,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1151,7 +1206,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1208,7 +1263,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1356,7 +1411,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1400,7 +1455,7 @@
       ],
       "published": "2026-12-14",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1445,7 +1500,7 @@
       ],
       "published": "2026-12-14",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1486,7 +1541,7 @@
       ],
       "published": "2026-12-14",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1528,7 +1583,7 @@
       ],
       "published": "2026-12-14",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1571,7 +1626,7 @@
       ],
       "published": "2026-12-14",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1623,7 +1678,7 @@
       ],
       "published": "2026-12-14",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1666,7 +1721,7 @@
       ],
       "published": "2026-12-14",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1713,7 +1768,7 @@
       ],
       "published": "2026-12-14",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1762,7 +1817,7 @@
       ],
       "published": "2026-12-14",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1799,7 +1854,7 @@
       ],
       "published": "2026-12-14",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1839,7 +1894,7 @@
       ],
       "published": "2026-12-14",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1929,7 +1984,7 @@
       ],
       "published": "2026-12-14",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2273,7 +2328,7 @@
       ],
       "published": "2026-12-13",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2336,7 +2391,7 @@
       ],
       "published": "2026-12-13",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2378,7 +2433,7 @@
       ],
       "published": "2026-12-13",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2424,7 +2479,7 @@
       ],
       "published": "2026-12-13",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2484,7 +2539,7 @@
       ],
       "published": "2026-12-13",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2526,7 +2581,7 @@
       ],
       "published": "2026-12-12",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2579,7 +2634,7 @@
       ],
       "published": "2026-12-12",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2626,7 +2681,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2672,7 +2727,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2718,7 +2773,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2758,7 +2813,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2807,7 +2862,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2853,7 +2908,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2896,7 +2951,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2943,7 +2998,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2980,7 +3035,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3029,7 +3084,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3088,7 +3143,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3131,7 +3186,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3170,7 +3225,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3209,7 +3264,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3253,7 +3308,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3321,7 +3376,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3462,7 +3517,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -4669,7 +4724,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -10427,7 +10482,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -13586,7 +13641,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -14597,7 +14652,7 @@
       ],
       "published": "2026-11-27",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -15311,7 +15366,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -16414,7 +16469,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -16915,7 +16970,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -19183,7 +19238,7 @@
       ],
       "published": "2026-11-23",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -20953,7 +21008,7 @@
       ],
       "published": "2026-11-20",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -22457,7 +22512,7 @@
       ],
       "published": "2026-11-18",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -22980,7 +23035,7 @@
       ],
       "published": "2026-11-18",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -26756,7 +26811,7 @@
       ],
       "published": "2026-11-12",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -33273,7 +33328,7 @@
       ],
       "published": "2026-10-19",
       "first_seen": "2026-10-20",
-      "last_seen": "2026-12-16T17:51:35+08:00",
+      "last_seen": "2026-12-17T10:29:36+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"

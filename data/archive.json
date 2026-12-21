@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T09:01:28+08:00",
-    "generated_label": "2026-12-20 09:01",
-    "today": "2026-12-20",
+    "generated_at": "2026-12-21T09:17:54+08:00",
+    "generated_label": "2026-12-21 09:17",
+    "today": "2026-12-21",
     "timezone_label": "UTC+8",
     "lookback_days": 7,
     "archive_days": 60,
-    "paper_count": 718,
-    "new_count": 15,
-    "digest_url": "digests/2026-12-20.md",
+    "paper_count": 722,
+    "new_count": 4,
+    "digest_url": "digests/2026-12-21.md",
     "archive_url": "digests/index.md"
   },
   "topics": [
@@ -79,6 +79,154 @@
   ],
   "papers": [
     {
+      "id": "p_5981d224a6af",
+      "title": "Observing biases and the quest for the disc mass. Bulk properties of protostellar discs from the 3mm and 7mm continuum",
+      "abstract": "Constraining the bulk properties of young stellar objects (YSOs) from millimetre-continuum observations can be challenging, especially for Class 0/I discs that are still embedded in their envelopes. We explored the potential of using long millimetre-wavelengths (specifically 3,mm and 7,mm) to recover reliable disc masses, radii, and inclinations. The purpose of doing so is to limit the impact of dust optical depth, which dominates at shorter wavelengths. We used as ground truth a sample of synthetic young stars with discs generated from magneto-hydrodynamic simulations of a star-forming clump. These were later post-processed with radiative transfer while assuming homogeneous dust properties. For each band, we simulated ALMA observations at 0.89, 3, and 7,mm (i.e. Bands 7, 3 or 2, and 1) and fitted the resulting visibilities with parametric models for discs and envelopes following the same procedures used in observational surveys. We compared the results to the ground truth, and we assessed existing biases in the analysis of YSO observations to derive bulk properties. We find 3,mm to be the best wavelength among the three for constraining all bulk disc properties, namely mass, radius, and inclination. The disc mass can be inferred from the 3,mm continuum with a median accuracy of obs / between 0.7 and 0.9, with one and two antenna configurations, respectively (assuming the dust opacity and an average disc temperature profile are known). We find that a physically and numerically motivated disc temperature profile $ T(r) ∝ r^ sim -0.52 $ is critical to be accurate across the whole disc mass range. Disc radii can be accurately measured also at 0.89,mm, contrary to masses, which are generally underestimated. These results can inform future surveys aimed at obtaining accurate estimates of bulk YSO properties, which are essential to constraining the initial conditions for planet formation.",
+      "summary": "Constraining the bulk properties of young stellar objects (YSOs) from millimetre-continuum observations can be challenging, especially for Class 0/I discs that are still embedded in their envelopes. These results can inform future surveys aimed at obtaining accurate estimates of bulk YSO properties, which are essential to constraining the initial conditions for planet formation.",
+      "authors": [
+        "G. Columba",
+        "L. Testi",
+        "Ugo Lebreuilly",
+        "N. D. Tung",
+        "A. Maury",
+        "E. Fiorellino",
+        "Luca Cacciapuoti",
+        "S. Gavino",
+        "Patrick Hennebelle",
+        "D. E. Kang",
+        "R. S. Klessen",
+        "S. Mercimek",
+        "C. Toci"
+      ],
+      "published": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21T09:17:54+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Astronomy and Astrophysics",
+      "doi": "10.1051/0004-6361/202662220",
+      "doi_url": "https://doi.org/10.1051/0004-6361/202662220",
+      "url": "https://doi.org/10.1051/0004-6361/202662220",
+      "pdf_url": "",
+      "openalex_id": "W7242014121",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "submm"
+      ],
+      "scores": {
+        "submm": 11.0
+      },
+      "matched": {
+        "submm": [
+          "alma",
+          "dust",
+          "millimetre",
+          "observations"
+        ]
+      },
+      "primary_topic": "submm"
+    },
+    {
+      "id": "p_fee05539bc90",
+      "title": "A multi-scale view of molecular gas and magnetic fields in the Antennae galaxies",
+      "abstract": "Major mergers are transformative events in galaxy evolution, dynamically reshaping the stellar and gas makeup of the hosts, as well as the galaxy-scale magnetic fields (B-fields) that permeate their interstellar medium, altering the B-field strength and configuration. We studied the link between the co-evolving gas and B-fields in the cold interstellar medium phase of the nearby Antennae galaxy merger (NGC 4038/4039) in detail using CO(3--2) data from the LAsMA receiver at the APEX telescope and ALMA, together with archival 154 μm dust polarization data from SOFIA/HAWC+. We characterized trends between measurements of molecular gas intensity and velocity dispersion with polarization measurements at kiloparsec-scales with the APEX and SOFIA data. We found anticorrelations with CO intensity (̊hołesssim-0.6) and CO velocity dispersion (̊hołesssim-0.4), which are signposts of geometric depolarization. Since dust polarization measurements are a density-weighted line-of-sight-integrated average of B-field vectors below the beam size, the ALMA data can serve as a proxy of density structures below the SOFIA beam on a channel-by-channel basis. Through a geometric analysis of structures in the ALMA channels, we identified salient kinematic features in the overlap region that are strongly aligned with the SOFIA-inferred B-field orientation. This indicates that these kinematic features might dominantly lend their orientation to the measured field direction, assuming a correspondence between molecular gas structures and galactic B-fields because of their density or high polarization fraction. We also identified a modest trend (̊ho between the coherence of the molecular gas, a proxy of the line-of-sight angular dispersion at small scales, and the SOFIA polarization fraction, showing that the polarization fraction measured at sim2 kpc scales is sensitive to structures at sim50 pc scales.",
+      "summary": "Major mergers are transformative events in galaxy evolution, dynamically reshaping the stellar and gas makeup of the hosts, as well as the galaxy-scale magnetic fields (B-fields) that permeate their interstellar medium, altering the B-field strength and configuration. We also identified a modest trend (̊ho between the coherence of the molecular gas, a proxy of the line-of-sight angular dispersion at small scales, and the SOFIA polarization fraction,…",
+      "authors": [
+        "Akhil Lasrado",
+        "Enrique López-Rodríguez",
+        "Claudia Cicone",
+        "Axel Weiss",
+        "Andreas A. Lundgren",
+        "Boy Lankhaar",
+        "Robert Wissing",
+        "Sijing Shen"
+      ],
+      "published": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21T09:17:54+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Astronomy and Astrophysics",
+      "doi": "10.1051/0004-6361/202663427",
+      "doi_url": "https://doi.org/10.1051/0004-6361/202663427",
+      "url": "https://doi.org/10.1051/0004-6361/202663427",
+      "pdf_url": "",
+      "openalex_id": "W7220382299",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "submm",
+        "polarimetry"
+      ],
+      "scores": {
+        "submm": 13.0,
+        "polarimetry": 9.0
+      },
+      "matched": {
+        "submm": [
+          "alma",
+          "dust",
+          "galaxies",
+          "galaxy",
+          "interstellar",
+          "sofia",
+          "telescope"
+        ],
+        "polarimetry": [
+          "hawc+"
+        ]
+      },
+      "primary_topic": "submm"
+    },
+    {
+      "id": "p_64c8bb625abe",
+      "title": "Design and performance analysis of an antiresonant terahertz 1×4 power-splitting coupler",
+      "abstract": "An antiresonant terahertz (THz) 1×4 power-splitting coupler based on cyclic olefin copolymer (COC) is proposed. The structure comprises a central air core and four symmetrically arranged outer air cores. Power launched into the central core is transferred to the four outer cores through coherent beating between the dominant bright supermodes of the five-core system, enabling approximately equal power splitting. Full-vector finite-element eigenmode analysis and coupled-mode theory are used to determine the coupling length, propagation loss, insertion loss, and polarizationdependent loss (PDL). The results show that reducing the air-core radius R and innerring radius r enhances inter-core coupling, shortening the coupling length to the hundred-millimeter scale. Introducing outer annular rings strengthens peripheral antiresonant confinement, yielding an insertion loss of 6.8 dB at the optimum operating frequency of 0.79 THz. Under the ILworst ≤ 7.5 dB criterion, the effective bandwidth is 0.050 THz, with PDL below 0.3 dB. To mechanically secure the inner antiresonant rings, a five-point discrete inner-ring support scheme is further proposed. Its mechanical response and equivalent optical performance are evaluated using static stability criteria and an axial-length-weighted model. The five-point configuration with a support-layer thickness of 0.20 mm satisfies the static stability criteria adopted in this study under self-weight loading and a rigidly fixed bottom-surface condition, with an axial fraction of 0.571% for the fixing cross-section. It thus provides a mechanically stable structure under these conditions while retaining the loss and bandwidth characteristics of the original structure incorporating only outer annular rings.",
+      "summary": "An antiresonant terahertz (THz) 1×4 power-splitting coupler based on cyclic olefin copolymer (COC) is proposed. The results show that reducing the air-core radius R and innerring radius r enhances inter-core coupling, shortening the coupling length to the hundred-millimeter scale.",
+      "authors": [
+        "Rui-Song Xue",
+        "Ye-Qing Wu",
+        "Ming-Yang Chen",
+        "Zhen Xing Yue",
+        "Zijie Dai"
+      ],
+      "published": "2026-12-18",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21T09:17:54+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Physica Scripta",
+      "doi": "10.1088/1402-4896/aed0e6",
+      "doi_url": "https://doi.org/10.1088/1402-4896/aed0e6",
+      "url": "https://doi.org/10.1088/1402-4896/aed0e6",
+      "pdf_url": "https://iopscience.iop.org/article/10.1088/1402-4896/aed0e6/pdf",
+      "openalex_id": "W7252885337",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "submm_optics"
+      ],
+      "scores": {
+        "submm_optics": 20.0
+      },
+      "matched": {
+        "submm_optics": [
+          "millimeter",
+          "optical performance",
+          "terahertz",
+          "thz"
+        ]
+      },
+      "primary_topic": "submm_optics"
+    },
+    {
       "id": "p_7568d9f72e8b",
       "title": "Triplon-mediated pairing and the superconducting gap structure in bilayer nickelates",
       "abstract": "We investigate the superconducting gap structure in bilayer nickelates within a model where conduction bands of dx2-y2 symmetry coexist with localized d3z2-r2 spins. Strong interlayer coupling drives the local moments into a singlet ground state, whose virtual singlet-triplet excitations (“triplons”) mediate the pairing interaction. This mechanism yields interband s± pairing, with opposite signs of the order parameter on the two (α and β) bands. The calculated tunneling spectra reproduce the recently observed two-peak structure, the larger gap on the α band despite its smaller density of states, and the gap anisotropy. The results provide strong evidence for the triplon-mediated pairing mechanism in bilayer nickelates.",
@@ -89,7 +237,7 @@
       ],
       "published": "2026-12-18",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -139,7 +287,7 @@
       ],
       "published": "2026-12-18",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -147,7 +295,7 @@
       "doi": "10.1093/mnras/stag2443",
       "doi_url": "https://doi.org/10.1093/mnras/stag2443",
       "url": "https://doi.org/10.1093/mnras/stag2443",
-      "pdf_url": "",
+      "pdf_url": "https://academic.oup.com/mnras/advance-article-pdf/doi/10.1093/mnras/stag2443/75148171/stag2443.pdf",
       "openalex_id": "W7171643316",
       "oa": true,
       "type": "article",
@@ -187,7 +335,7 @@
       ],
       "published": "2026-12-18",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -229,7 +377,7 @@
       ],
       "published": "2026-12-18",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -270,7 +418,7 @@
       ],
       "published": "2026-12-18",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -292,9 +440,9 @@
       "matched": {
         "superconducting_materials": [
           "material",
-          "transition temperature",
           "superconducting",
-          "superconductivity"
+          "superconductivity",
+          "transition temperature"
         ]
       },
       "primary_topic": "superconducting_materials"
@@ -321,7 +469,7 @@
       ],
       "published": "2026-12-18",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -359,7 +507,7 @@
       ],
       "published": "2026-12-18",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -367,7 +515,7 @@
       "doi": "10.14288/1.0459101",
       "doi_url": "https://doi.org/10.14288/1.0459101",
       "url": "https://doi.org/10.14288/1.0459101",
-      "pdf_url": "",
+      "pdf_url": "https://open.library.ubc.ca/media/download/pdf/24/1.0459101/3",
       "openalex_id": "W7252903578",
       "oa": true,
       "type": "article",
@@ -380,11 +528,11 @@
       },
       "matched": {
         "submm": [
-          "submillimeter",
           "dust",
           "galaxies",
           "galaxy",
           "observations",
+          "submillimeter",
           "telescope"
         ]
       },
@@ -410,7 +558,7 @@
       ],
       "published": "2026-12-18",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -451,7 +599,7 @@
       ],
       "published": "2026-12-18",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -508,7 +656,7 @@
       ],
       "published": "2026-12-18",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -516,7 +664,7 @@
       "doi": "10.3847/1538-4357/aeb49a",
       "doi_url": "https://doi.org/10.3847/1538-4357/aeb49a",
       "url": "https://doi.org/10.3847/1538-4357/aeb49a",
-      "pdf_url": "",
+      "pdf_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aeb49a/pdf",
       "openalex_id": "W7222484538",
       "oa": true,
       "type": "article",
@@ -554,7 +702,7 @@
       ],
       "published": "2026-12-18",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -667,7 +815,7 @@
       ],
       "published": "2026-12-17",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -708,7 +856,7 @@
       ],
       "published": "2026-12-17",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -746,7 +894,7 @@
       ],
       "published": "2026-12-17",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -754,11 +902,11 @@
       "doi": "10.5281/zenodo.25342048",
       "doi_url": "https://doi.org/10.5281/zenodo.25342048",
       "url": "https://doi.org/10.5281/zenodo.25342048",
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/25396629/files/SuperconductorDesign_v2.0.pdf",
       "openalex_id": "W7252882887",
       "oa": true,
       "type": "article",
-      "citations": 0,
+      "citations": 1,
       "topics": [
         "superconducting_materials"
       ],
@@ -787,7 +935,7 @@
       ],
       "published": "2026-12-17",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "arXiv"
       ],
@@ -828,7 +976,7 @@
       ],
       "published": "2026-12-17",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -868,7 +1016,7 @@
       ],
       "published": "2026-12-17",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -917,7 +1065,7 @@
       ],
       "published": "2026-12-17",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -961,7 +1109,7 @@
       ],
       "published": "2026-12-17",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -973,7 +1121,7 @@
       "openalex_id": "W7224835773",
       "oa": true,
       "type": "article",
-      "citations": 5,
+      "citations": 6,
       "topics": [
         "superconducting_materials"
       ],
@@ -1260,7 +1408,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1304,7 +1452,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1355,7 +1503,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1400,7 +1548,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1442,7 +1590,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1492,7 +1640,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1504,7 +1652,7 @@
       "openalex_id": "W7252537313",
       "oa": true,
       "type": "article",
-      "citations": 3,
+      "citations": 5,
       "topics": [
         "superconducting_materials"
       ],
@@ -1535,7 +1683,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1579,7 +1727,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1622,7 +1770,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1666,7 +1814,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1722,7 +1870,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1752,48 +1900,6 @@
       "primary_topic": "submm"
     },
     {
-      "id": "p_906fb1be4407",
-      "title": "Symmetry Selection Rules for Atomic-Scale Josephson Tunneling in Unconventional Superconductors",
-      "abstract": "Atomic-scale Josephson scanning tunneling microscopy provides a phase-sensitive probe of unconventional superconducting pairing symmetry. Here, we establish a general theoretical framework for understanding how crystal and spin symmetries constrain the spatial distribution and harmonic content of Josephson tunneling. We derive symmetry selection rules that determine which Josephson harmonics are forbidden at high-symmetry positions, leading to symmetry-enforced nodal lines and isolated zeros in atomic-scale Josephson patterns. Applying these rules to spin-singlet superconductors on square and honeycomb lattices, we demonstrate how distinct pairing representations, including their orbital and sublattice structures, produce characteristic spatial patterns. For spin-triplet superconductors, spin conservation imposes additional constraints that can suppress odd Josephson harmonics or eliminate the Josephson response entirely, while permitting higher-harmonic tunneling in certain pairing states. Spin--orbit coupling modifies these constraints through combined spin--spatial symmetries, allowing otherwise forbidden Josephson processes. Our results establish the spatial structure and harmonic content of atomic-scale Josephson tunneling as complementary, phase-sensitive signatures for identifying unconventional superconducting pairing symmetries.",
-      "summary": "Atomic-scale Josephson scanning tunneling microscopy provides a phase-sensitive probe of unconventional superconducting pairing symmetry. Here, we establish a general theoretical framework for understanding how crystal and spin symmetries constrain the spatial distribution and harmonic content of Josephson tunneling.",
-      "authors": [
-        "Jiong Mei",
-        "Yu-Jie Sun",
-        "Kun Jiang"
-      ],
-      "published": "2026-12-16",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20T09:01:28+08:00",
-      "sources": [
-        "arXiv"
-      ],
-      "venue": "Chin. Phys. Lett. 44, 010710 (2027)",
-      "journal_ref": "Chin. Phys. Lett. 44, 010710 (2027)",
-      "doi": "10.1088/0256-307x/44/1/010710",
-      "doi_url": "https://doi.org/10.1088/0256-307x/44/1/010710",
-      "url": "https://arxiv.org/abs/2612.26489v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.26489v1",
-      "arxiv_id": "2612.26489",
-      "arxiv_url": "https://arxiv.org/abs/2612.26489v1",
-      "oa": true,
-      "type": "preprint",
-      "citations": 0,
-      "topics": [
-        "superconducting_materials"
-      ],
-      "scores": {
-        "superconducting_materials": 13.0
-      },
-      "matched": {
-        "superconducting_materials": [
-          "crystal",
-          "superconducting",
-          "superconductors"
-        ]
-      },
-      "primary_topic": "superconducting_materials"
-    },
-    {
       "id": "p_4a3d9e193069",
       "title": "Quasiclassical theory of nonlinear response in d -wave superconductors",
       "abstract": "Motivated by recent THz pump-probe experiments in unconventional superconductors, in this paper we use the Keldysh-Nambu quasiclassical theory to analyze third-harmonic generation in d -wave superconductors. A systematic perturbative solution of the out-of-equilibrium Eilenberger equation for the Keldysh propagator is developed with respect to the amplitude of an external electromagnetic field. We show that in a clean superconductor and for a spatially uniform electromagnetic field the third harmonic response is absent. In the presence of elastic impurity scattering which we treat using the self-consistent scattering matrix approximation in the Born limit we find that the third-harmonic current density is a sum of the Higgs (amplitude) mode and quasiparticle contributions. We compute their dependence on disorder, temperature, frequency and polarization of external radiation.",
@@ -1805,7 +1911,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1849,7 +1955,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1904,7 +2010,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1949,7 +2055,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1992,7 +2098,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2052,7 +2158,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2064,7 +2170,7 @@
       "openalex_id": "W4415318456",
       "oa": true,
       "type": "article",
-      "citations": 9,
+      "citations": 10,
       "topics": [
         "superconducting_materials"
       ],
@@ -2092,7 +2198,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2134,7 +2240,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2190,7 +2296,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2526,7 +2632,7 @@
       ],
       "published": "2026-12-16",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2611,6 +2717,53 @@
       "primary_topic": "superconducting_materials"
     },
     {
+      "id": "p_fa17fb472375",
+      "title": "Modified low-temperature scanning tunneling microscope for ultrafast pump-probe spectroscopy",
+      "abstract": "Combining scanning tunneling microscopy (STM) with terahertz pulses (THz-STM) enables ultrafast dynamics of phonons, spins, and charge carriers to be probed with atomic-scale spatial and sub-picosecond temporal resolution. However, coupling THz radiation into a low-temperature STM junction presents some technical challenges as it requires optical access for laser illumination while maintaining junction stability. Instead of designing a completely new STM head with customized optical access and optics within the ultra-high vacuum chamber, we modified a Besocke ”Beetle” style STM with minimal changes of the cryogenic radiation shields. Despite the given geometrical conditions, we achieved efficient coupling of THz and optical pulses to the STM junction while maintaining temperatures of ∼ 6 ⁢ K. We designed the optical setup on a separate laser table, starting with femtosecond laser pulses that are used to generate THz pulses in a LiNbO 3 crystal. We show the obtained THz pulse shapes and determine the effective time resolution using cross-correlation measurements. We further demonstrate the stable performance of the modified STM by measuring THz-induced tunneling currents from monolayer molybdenum disulfide (MoS 2) grown on Au(111). The resulting current maps resolve atomic-scale contrast revealing a point defect. The measurements confirm efficient THz coupling and stable low-temperature STM operation with atomic resolution.",
+      "summary": "Combining scanning tunneling microscopy (STM) with terahertz pulses (THz-STM) enables ultrafast dynamics of phonons, spins, and charge carriers to be probed with atomic-scale spatial and sub-picosecond temporal resolution. We show the obtained THz pulse shapes and determine the effective time resolution using cross-correlation measurements.",
+      "authors": [
+        "Vibhuti N. Rai",
+        "Junyoung Sim",
+        "Nils Bogdanoff",
+        "Sergey Trishin",
+        "Florian Faaber",
+        "Paul Wiechers",
+        "Caroline Firschke",
+        "Tobias Kampfrath",
+        "Christian Lotze",
+        "Katharina J. Franke"
+      ],
+      "published": "2026-12-15",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21T09:17:54+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Surface Science",
+      "doi": "10.1016/j.susc.2026.123154",
+      "doi_url": "https://doi.org/10.1016/j.susc.2026.123154",
+      "url": "https://doi.org/10.1016/j.susc.2026.123154",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0039602826002244/pdf",
+      "openalex_id": "W7214031225",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "submm_optics"
+      ],
+      "scores": {
+        "submm_optics": 14.0
+      },
+      "matched": {
+        "submm_optics": [
+          "optics",
+          "terahertz",
+          "thz"
+        ]
+      },
+      "primary_topic": "submm_optics"
+    },
+    {
       "id": "p_dc00aa849ad7",
       "title": "Arterial pulse waveform recovery from simulated noisy 60-GHz FMCW radar phase signals via harmonic-constrained IPSO-VMD",
       "abstract": "The morphology of the arterial pulse waveform underlies the estimation of blood pressure and arterial stiffness. Millimetre-wave radar can detect the micrometre-scale motion of the wrist without contact, but recovery of the pulse waveform is impeded by body sway, interference and oscillator phase noise. This problem is investigated in silico: the radial-artery wall displacements of all 4374 Pulse Wave Database subjects were converted into 30-s phase records of a 60-GHz frequency-modulated continuous-wave (FMCW) radar, corrupted by sway, tremor, electronic interference and coloured phase noise of the BGT60TR13C sensor. The proposed harmonic-constrained improved particle swarm optimisation-variational mode decomposition (HC-IPSO-VMD) subtracts the interference modes, namely those outside the pulse band and narrow-band modes away from the multiples of the estimated heart rate, and selects its parameters with a reference-free harmonic-fidelity criterion. Across the cohort, HC-IPSO-VMD achieved a Pearson correlation of 0.990 ± 0.004 and a signal-to-noise-ratio improvement of 33.7 dB, outperforming empirical mode decomposition (EMD), ensemble EMD and an entropy-based IPSO-VMD (r = 0.082). The ensemble-averaged beat reached r = 0.998, with mean absolute timing errors of 1.5 and 5.2 ms for the systolic peak and the dicrotic notch. Fixed-parameter VMD was equally accurate under nominal conditions, but the adaptive search improved robustness: with interference inside the heart-rate band, the median r was 0.986, against 0.918 for fixed-parameter VMD and 0.483 for a band-pass filter. These simulation results define performance bounds of the signal-processing chain and require experimental confirmation.",
@@ -2625,7 +2778,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2653,6 +2806,50 @@
       "primary_topic": "submm_optics"
     },
     {
+      "id": "p_906fb1be4407",
+      "title": "Symmetry Selection Rules for Atomic-Scale Josephson Tunneling in Unconventional Superconductors",
+      "abstract": "Atomic-scale Josephson scanning tunneling microscopy provides a phase-sensitive probe of unconventional superconducting pairing symmetry. Here, we establish a general theoretical framework for understanding how crystal and spin symmetries constrain the spatial distribution and harmonic content of Josephson tunneling. We derive symmetry selection rules that determine which Josephson harmonics are forbidden at high-symmetry positions, leading to symmetry-enforced nodal lines and isolated zeros in atomic-scale Josephson patterns. Applying these rules to spin-singlet superconductors on square and honeycomb lattices, we demonstrate how distinct pairing representations, including their orbital and sublattice structures, produce characteristic spatial patterns. For spin-triplet superconductors, spin conservation imposes additional constraints that can suppress odd Josephson harmonics or eliminate the Josephson response entirely, while permitting higher-harmonic tunneling in certain pairing states. Spin--orbit coupling modifies these constraints through combined spin--spatial symmetries, allowing otherwise forbidden Josephson processes. Our results establish the spatial structure and harmonic content of atomic-scale Josephson tunneling as complementary, phase-sensitive signatures for identifying unconventional superconducting pairing symmetries.",
+      "summary": "Atomic-scale Josephson scanning tunneling microscopy provides a phase-sensitive probe of unconventional superconducting pairing symmetry. Here, we establish a general theoretical framework for understanding how crystal and spin symmetries constrain the spatial distribution and harmonic content of Josephson tunneling.",
+      "authors": [
+        "Jiong Mei",
+        "Yu-Jie Sun",
+        "Kun Jiang"
+      ],
+      "published": "2026-12-15",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-21T09:17:54+08:00",
+      "sources": [
+        "arXiv",
+        "OpenAlex"
+      ],
+      "venue": "Chin. Phys. Lett. 44, 010710 (2027)",
+      "journal_ref": "Chin. Phys. Lett. 44, 010710 (2027)",
+      "doi": "10.1088/0256-307x/44/1/010710",
+      "doi_url": "https://doi.org/10.1088/0256-307x/44/1/010710",
+      "url": "https://arxiv.org/abs/2612.26489v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.26489v1",
+      "arxiv_id": "2612.26489",
+      "arxiv_url": "https://arxiv.org/abs/2612.26489v1",
+      "openalex_id": "W7252465627",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 13.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "crystal",
+          "superconducting",
+          "superconductors"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
       "id": "p_8aed3d97c3d1",
       "title": "Robust and Artificial Intelligence-Assisted Extensions to Fresnel-Zone Near-Field Wideband Beamforming for Reconfigurable Intelligent Surfaces",
       "abstract": "Electrically large reconfigurable intelligent surfaces operating at millimeter-wave frequencies can suffer severe, frequency-dependent near-field beam split when a single frequency-flat phase profile is applied over a wide bandwidth. This paper reproduces two Fresnel-zone beamforming methods, one based on the stationary-phase principle and one based on the Gerchberg-Saxton algorithm, and extends them with objective-driven, robust, and learning-assisted optimization. A projected-gradient method directly refines the unit-modulus phase vector, whereas a Riemannian adaptive-moment method performs manifold optimization by using worst-subcarrier, mean-gain, ripple, and uncertainty terms. A physics-informed residual surrogate is used only as a warm start, and deterministic refinement is retained. The framework is further generalized to a shared multi-user phase profile with mobility-aware initialization and fairness-oriented optimization. MATLAB simulations at 30 GHz show that the advanced methods preserve the wideband advantage of Fresnel-zone shaping, remain robust to moderate phase errors, and improve the tolerance to position uncertainty. In the tested single-user case, the learning-assisted method preserves the achievable rate of the robust method while reducing the optimization time from 0.1572 s to 0.1271 s. The results indicate a practical progression from reproducible Fresnel-zone beamforming toward robust and adaptive control of reconfigurable intelligent surfaces.",
@@ -2663,7 +2860,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2705,7 +2902,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2768,7 +2965,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2820,7 +3017,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2860,7 +3057,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2976,7 +3173,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3019,7 +3216,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3149,7 +3346,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3188,7 +3385,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3226,7 +3423,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3274,7 +3471,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3428,7 +3625,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3485,7 +3682,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3633,7 +3830,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "arXiv"
       ],
@@ -12423,7 +12620,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -12433,7 +12630,7 @@
       "doi": "10.3847/2041-8213/aecaaa",
       "doi_url": "https://doi.org/10.3847/2041-8213/aecaaa",
       "url": "https://doi.org/10.3847/2041-8213/aecaaa",
-      "pdf_url": "https://arxiv.org/pdf/2612.04534v1",
+      "pdf_url": "https://iopscience.iop.org/article/10.3847/2041-8213/aecaaa/pdf",
       "arxiv_id": "2612.04534",
       "arxiv_url": "https://arxiv.org/abs/2612.04534v1",
       "openalex_id": "W7242542958",
@@ -15547,7 +15744,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -15683,7 +15880,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -15868,7 +16065,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -17593,7 +17790,7 @@
       ],
       "published": "2026-11-26",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -19946,7 +20143,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -20838,7 +21035,7 @@
       ],
       "published": "2026-11-24",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -23113,7 +23310,7 @@
       ],
       "published": "2026-11-20",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -29038,7 +29235,7 @@
       ],
       "published": "2026-11-12",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -33871,7 +34068,7 @@
       ],
       "published": "2026-10-23",
       "first_seen": "2026-10-24",
-      "last_seen": "2026-12-20T09:01:28+08:00",
+      "last_seen": "2026-12-21T09:17:54+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"

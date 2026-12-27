@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-27",
+    "total": 3,
+    "counts": {
+      "mkid": 0,
+      "submm": 0,
+      "molecular": 0,
+      "polarimetry": 0,
+      "resonators": 0,
+      "superconducting_materials": 1,
+      "submm_optics": 1,
+      "telescope_design": 1
+    },
+    "generated": "2026-12-27 09:33"
+  },
+  {
     "date": "2026-12-26",
     "total": 51,
     "counts": {

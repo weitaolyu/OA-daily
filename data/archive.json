@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T10:21:59+08:00",
-    "generated_label": "2026-12-26 10:21",
-    "today": "2026-12-26",
+    "generated_at": "2026-12-27T09:33:39+08:00",
+    "generated_label": "2026-12-27 09:33",
+    "today": "2026-12-27",
     "timezone_label": "UTC+8",
     "lookback_days": 7,
     "archive_days": 60,
-    "paper_count": 815,
-    "new_count": 51,
-    "digest_url": "digests/2026-12-26.md",
+    "paper_count": 806,
+    "new_count": 3,
+    "digest_url": "digests/2026-12-27.md",
     "archive_url": "digests/index.md"
   },
   "topics": [
@@ -78,6 +78,132 @@
     }
   ],
   "papers": [
+    {
+      "id": "p_69798dd6f0b7",
+      "title": "Интегральный оптоэлектронный терагерцевый трансивер со встроенной квазиоптической системой",
+      "abstract": "An original integrated optoelectronic transmit-receive module (transceiver), combining a terahertz (THz) source and a THz detector on a single semiconductor chip, is proposed. Numerical optimization of the quasi-optical subsystem (the passive part) of the optoelectronic THz transceiver was performed for operation in a reflection-mode imaging geometry. The application of the solid immersion principle enabled a THz radiation spot diameter of approximately 1.6 mm on the target, making the transceiver suitable for raster-scanning THz imaging systems. A small angle of incidence on the target (7.3°) was achieved while maintaining a THz power transmission efficiency of η = 5% from the source to the target and back to the detector. The diameter of the radiation spot in the detector plane was matched to the geometrical dimensions of the THz detector electrodes. A semiconductor chip layout representing the active part of the transceiver was designed, and prototype semiconductor chips were fabricated for subsequent assembly of the transceiver.",
+      "summary": "An original integrated optoelectronic transmit-receive module (transceiver), combining a terahertz (THz) source and a THz detector on a single semiconductor chip, is proposed. A small angle of incidence on the target (7.3°) was achieved while maintaining a THz power transmission efficiency of η = 5% from the source to the target and back to the detector.",
+      "authors": [
+        "Denis V. Lavrukhin",
+        "Ю.И. Борисов",
+        "Denis Garabov",
+        "Р.Р. Галиев",
+        "Rustam Anvarovich Khabibullin",
+        "Zaytsev K. I.",
+        "Dmitry S. Ponomarev"
+      ],
+      "published": "2026-12-25",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27T09:33:39+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Письма в журнал технической физики",
+      "doi": "10.83906/pjtf.2027.04.64522.20903",
+      "doi_url": "https://doi.org/10.83906/pjtf.2027.04.64522.20903",
+      "url": "https://doi.org/10.83906/pjtf.2027.04.64522.20903",
+      "pdf_url": "",
+      "openalex_id": "W7254643734",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "submm_optics"
+      ],
+      "scores": {
+        "submm_optics": 14.0
+      },
+      "matched": {
+        "submm_optics": [
+          "quasi-optical",
+          "terahertz",
+          "thz"
+        ]
+      },
+      "primary_topic": "submm_optics"
+    },
+    {
+      "id": "p_e676518f66ea",
+      "title": "Influence of the mechanoactivation on physicochemical characteristics of the superconducting carbon black",
+      "abstract": "The aim of the research is to investigate the effect of the mechanoactivation on the physicochemical characteristics of the highly electrically conductive carbon black grade OMCARB CH1000, manufactured by Omsk Carbon Group. This material is a promising filler for the development of electrically conductive composite materials based on various polymers, including elastomers. The mechanoactivation (commination) of the granular carbon black is carried out in an air environment using a DM-6 knife mill for durations ranging from 1 to 4 minutes Based on the research findings, the authors recommend an optimal mechanoactivation time of 2 minutes; this duration results in a significant reduction in particle size with only minor changes to the surface physicochemical properties and an increase in the oxygen concentration within the surface functional groups. Extending the mechanoactivation time further to 4 minutes does not lead to any substantial additional size reduction. Maintaining the primary structure during a 2-minute mechanoactivation process helps to preserve the intrinsic electrical conductivity of the carbon black. Simultaneously, the reduction in particle size enhances its dispersion within the polymer matrix, which in turn improves the tensile strength and elongation at break of the resulting polymer composites. The research demonstrates that the use of the mechanoactivated carbon black as a filler in electrically conductive polymer composites is recommended as a means to simultaneously enhance electrical conductivity, tensile strength and elongation at break, compared to composites formulated with the original (granular) carbon black particles.",
+      "summary": "The aim of the research is to investigate the effect of the mechanoactivation on the physicochemical characteristics of the highly electrically conductive carbon black grade OMCARB CH1000, manufactured by Omsk Carbon Group. The mechanoactivation (commination) of the granular carbon black is carried out in an air environment using a DM-6 knife mill for durations ranging from 1 to 4 minutes Based on the research findings, the authors recommend an optimal…",
+      "authors": [
+        "Дроздова Екатерина Андреевна",
+        "Рогачев Евгений Анатольевич",
+        "Кропотин Олег Витальевич",
+        "Несов Сергей Николаевич"
+      ],
+      "published": "2026-12-25",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27T09:33:39+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Omsk Scientific Bulletin. Series Aviation-Rocket and Power Engineering",
+      "doi": "10.25206/2588-0373-2026-10-4-96-103",
+      "doi_url": "https://doi.org/10.25206/2588-0373-2026-10-4-96-103",
+      "url": "https://doi.org/10.25206/2588-0373-2026-10-4-96-103",
+      "pdf_url": "",
+      "openalex_id": "W7252767724",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 14.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "material",
+          "materials",
+          "superconducting"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_83f62500798f",
+      "title": "Design of a square-spiral microstrip antenna for heavy metal detection",
+      "abstract": "This paper presents a microwave sensing structure based on a microstrip antenna featuring five square-spiral resonant rings and a rectangular sensing cavity for the numerical evaluation of metallic samples. The proposed structure was investigated using full-wave electromagnetic simulations in CST Studio Suite. The sensing cavity has a volume of 10.1043 mm3. Seven metallic samples-Aluminum, chromium, copper, iron, lead, mercury, and nickel-were independently considered to investigate their influence on the simulated S 11 response. The Initial configuration exhibits a resonance at 5.400 GHz with a minimum S 11 of -20.597 dB. The introduction of the metallic samples produces relative resonance-frequency shifts ranging from -0.148% to 3.556%, with the largest shift obtained for nickel. However, chromium, copper, iron, lead, and mercury exhibit the same simulated resonance frequency of 5.504 GHz, indicating that resonance-frequency shift alone is not sufficient for unique material discrimination. The results demonstrate the feasibility of further investigating the proposed structure as a microwave sensing platform. Experimental fabrication and validation remain as future work.",
+      "summary": "This paper presents a microwave sensing structure based on a microstrip antenna featuring five square-spiral resonant rings and a rectangular sensing cavity for the numerical evaluation of metallic samples. The results demonstrate the feasibility of further investigating the proposed structure as a microwave sensing platform.",
+      "authors": [
+        "Edison Andrés Zapata Ochoa",
+        "Vanessa García Pineda",
+        "Alejandro Valencia-Arias",
+        "Jackeline Andrea Macías Urrego"
+      ],
+      "published": "2026-12-25",
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27T09:33:39+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Next Materials",
+      "doi": "10.1016/j.nxmate.2026.104205",
+      "doi_url": "https://doi.org/10.1016/j.nxmate.2026.104205",
+      "url": "https://doi.org/10.1016/j.nxmate.2026.104205",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2949822826026225/pdf",
+      "openalex_id": "W7152019303",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "telescope_design"
+      ],
+      "scores": {
+        "telescope_design": 19.0
+      },
+      "matched": {
+        "telescope_design": [
+          "design",
+          "400 ghz",
+          "antenna"
+        ]
+      },
+      "primary_topic": "telescope_design"
+    },
     {
       "id": "p_e776f685eaa0",
       "title": "Conversion of a Telecommunications Antenna into a Radio Telescope: Laser-Scanning Metrology of the Complete Cassegrain Beam-Waveguide System",
@@ -180,7 +306,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -188,7 +314,7 @@
       "doi": "10.5281/zenodo.25605739",
       "doi_url": "https://doi.org/10.5281/zenodo.25605739",
       "url": "https://doi.org/10.5281/zenodo.25605739",
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/25605740/files/%E6%8E%92%E6%96%A5%E4%B8%8E%E5%90%B8%E5%BC%95%E7%9A%84%E5%90%8C%E6%BA%90%EF%BC%9A%E4%B8%A4%E9%80%9A%E9%81%93%E7%BB%93%E6%9E%84%E5%90%8C%E6%BA%90%E4%B8%8E%E8%B6%85%E5%AF%BC%E6%9D%90%E6%96%99%E5%88%86%E6%A1%A3%E5%88%A4%E6%8D%AE.pdf",
       "openalex_id": "W7254324070",
       "oa": true,
       "type": "article",
@@ -222,7 +348,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -230,7 +356,7 @@
       "doi": "10.3847/2041-8213/aecc45",
       "doi_url": "https://doi.org/10.3847/2041-8213/aecc45",
       "url": "https://doi.org/10.3847/2041-8213/aecc45",
-      "pdf_url": "",
+      "pdf_url": "https://iopscience.iop.org/article/10.3847/2041-8213/aecc45/pdf",
       "openalex_id": "W7250277577",
       "oa": true,
       "type": "article",
@@ -263,7 +389,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -305,7 +431,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -348,7 +474,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -460,7 +586,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -503,7 +629,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -559,7 +685,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -626,7 +752,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -634,7 +760,7 @@
       "doi": "10.1093/mnras/stag2482",
       "doi_url": "https://doi.org/10.1093/mnras/stag2482",
       "url": "https://doi.org/10.1093/mnras/stag2482",
-      "pdf_url": "",
+      "pdf_url": "https://academic.oup.com/mnras/advance-article-pdf/doi/10.1093/mnras/stag2482/75455692/stag2482.pdf",
       "openalex_id": "W7202186560",
       "oa": true,
       "type": "article",
@@ -743,7 +869,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -905,7 +1031,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1005,7 +1131,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1189,7 +1315,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1343,7 +1469,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1365,8 +1491,8 @@
       "matched": {
         "superconducting_materials": [
           "materials",
-          "superconducting gap",
           "superconducting",
+          "superconducting gap",
           "superconductor"
         ]
       },
@@ -1391,7 +1517,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1521,7 +1647,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1606,7 +1732,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1646,7 +1772,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1667,8 +1793,8 @@
       },
       "matched": {
         "submm": [
-          "submillimeter",
-          "observation"
+          "observation",
+          "submillimeter"
         ]
       },
       "primary_topic": "submm"
@@ -1746,7 +1872,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1785,7 +1911,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1824,7 +1950,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1866,7 +1992,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1928,7 +2054,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1951,9 +2077,9 @@
         "superconducting_materials": [
           "compounds",
           "materials",
-          "transition temperature",
           "superconducting",
-          "superconductivity"
+          "superconductivity",
+          "transition temperature"
         ]
       },
       "primary_topic": "superconducting_materials"
@@ -1977,7 +2103,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2024,7 +2150,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2065,7 +2191,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2148,7 +2274,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2201,7 +2327,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2286,7 +2412,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2764,7 +2890,7 @@
       ],
       "published": "2026-12-21",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2806,7 +2932,7 @@
       ],
       "published": "2026-12-21",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2892,7 +3018,7 @@
       ],
       "published": "2026-12-21",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3026,7 +3152,7 @@
       ],
       "published": "2026-12-21",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3136,7 +3262,7 @@
       ],
       "published": "2026-12-21",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3191,7 +3317,7 @@
       ],
       "published": "2026-12-21",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3345,7 +3471,7 @@
       ],
       "published": "2026-12-21",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -3399,7 +3525,7 @@
       ],
       "published": "2026-12-21",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3597,7 +3723,7 @@
       ],
       "published": "2026-12-21",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3767,7 +3893,7 @@
       ],
       "published": "2026-12-21",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -3878,7 +4004,7 @@
       ],
       "published": "2026-12-21",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -4050,7 +4176,7 @@
       ],
       "published": "2026-12-21",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -4096,7 +4222,7 @@
       ],
       "published": "2026-12-21",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -11152,7 +11278,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -12419,7 +12545,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -14069,7 +14195,7 @@
       ],
       "published": "2026-12-08",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -15974,7 +16100,7 @@
       ],
       "published": "2026-12-04",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -17937,7 +18063,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -19730,7 +19856,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -19775,7 +19901,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -20885,7 +21011,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -33846,7 +33972,7 @@
       ],
       "published": "2026-11-12",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -34963,7 +35089,7 @@
       ],
       "published": "2026-11-10",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-27T09:33:39+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -34973,7 +35099,7 @@
       "doi": "10.1051/0004-6361/202664101",
       "doi_url": "https://doi.org/10.1051/0004-6361/202664101",
       "url": "https://doi.org/10.1051/0004-6361/202664101",
-      "pdf_url": "https://arxiv.org/pdf/2611.14203v1",
+      "pdf_url": "https://www.aanda.org/10.1051/0004-6361/202664101/pdf",
       "arxiv_id": "2611.14203",
       "arxiv_url": "https://arxiv.org/abs/2611.14203v1",
       "openalex_id": "W7225814461",
@@ -39475,611 +39601,6 @@
           "observations",
           "submillimeter",
           "submillimeter wave"
-        ]
-      },
-      "primary_topic": "submm"
-    },
-    {
-      "id": "p_7d3c82ec92c5",
-      "title": "Measurement of the photon-induced pair-breaking efficiency in far-infrared kinetic inductance detectors",
-      "abstract": "The Cooper-pair breaking efficiency quantifies the effectiveness with which incident energy, such as that delivered by photons or phonons, is converted into quasiparticles-a process central to the response of superconducting pair-breaking detectors. We measure the pair-breaking efficiency in two far-infrared kinetic inductance detectors (KIDs) operating at 4.3 THz and 15 THz by comparing photon noise and thermal generation-recombination noise. Both KIDs are lumped-element devices consisting of a tantalum interdigitated capacitor in parallel with an aluminum inductor meandered line, which also acts as a low-volume absorber. The measured pair-breaking efficiencies are 0.42 and 0.07 for the 4.3 THz and 15 THz devices, respectively. The extremely low efficiency at 15 THz, a frequency well above the aluminum Debye frequency, is mainly attributed to rapid anharmonic decay of phonons, with additional phonon relaxation in the tantalum layer further reducing the available phonon population for pair-breaking. Furthermore, a relationship between the pair-breaking efficiency and detector resolving power is derived.",
-      "summary": "The Cooper-pair breaking efficiency quantifies the effectiveness with which incident energy, such as that delivered by photons or phonons, is converted into quasiparticles-a process central to the response of superconducting pair-breaking detectors. We measure the pair-breaking efficiency in two far-infrared kinetic inductance detectors (KIDs) operating at 4.3 THz and 15 THz by comparing photon noise and thermal generation-recombination noise.",
-      "authors": [
-        "Runfeng Su",
-        "Rui Tan",
-        "Junhua Chen",
-        "Zichen Gu",
-        "Jingbo Wu",
-        "Xuecou Tu",
-        "Yan Wang",
-        "Jian Chen",
-        "Peiheng Wu"
-      ],
-      "published": "2026-10-21",
-      "first_seen": "2026-10-26",
-      "last_seen": "2026-10-27T09:30:05+08:00",
-      "sources": [
-        "OpenAlex"
-      ],
-      "venue": "Superconductor Science and Technology",
-      "doi": "10.1088/1361-6668/aeb76d",
-      "doi_url": "https://doi.org/10.1088/1361-6668/aeb76d",
-      "url": "https://doi.org/10.1088/1361-6668/aeb76d",
-      "pdf_url": "",
-      "openalex_id": "W7223085304",
-      "oa": true,
-      "type": "article",
-      "citations": 0,
-      "topics": [
-        "mkid"
-      ],
-      "scores": {
-        "mkid": 30.0
-      },
-      "matched": {
-        "mkid": [
-          "kinetic inductance",
-          "kinetic inductance detectors"
-        ]
-      },
-      "primary_topic": "mkid"
-    },
-    {
-      "id": "p_bce8503cea39",
-      "title": "Systematic detection of Zeeman splitting of 6.7 GHz class II methanol masers by long-term monitoring observations using Hitachi 32 m radio telescope",
-      "abstract": "Magnetic fields in massive star-forming regions (MSFRs) play crucial roles, such as supporting massive molecular cloud cores and/or driving strong outflows and jets. However, the strength of the magnetic fields in MSFRs remains largely uncertain because high-sensitivity observations are required for their detection. The Zeeman effect of the 6.7 GHz class II methanol maser is one of the most appropriate tools for detecting magnetic fields in the upper layer of the circumstellar disk in MSFRs. In this study, we averaged each circularly polarized spectral data obtained by high-cadence simultaneous dual circular polarization monitoring observations of the 6.7 GHz methanol maser at the Hitachi 32 m radio telescope over 5 years (2017-2022). The typical $1\\sigma$ rms noise of the averaged spectra was ${\\sim }20\\,\\,{\\rm mJy}$. We attempted to detect Zeeman splitting in 103 sources by applying a method called the Cross-Correlation method. Consequently, we detected Zeeman splitting in 62 sources, 38 of which were newly identified in this study. The average and median values of the strength of the line-of-sight components of the magnetic fields detected in this study were $1.8\\times 10^2$ and $1.3\\times 10^2$ mG, respectively. These results are consistent with those of previous studies by Vlemmings (2008, A&A, 484, 773) and Vlemmings, Torres, and Dodson (2011, A&A, 529, A95). For 17 sources in which magnetic fields were detected in multiple velocity components, different signs and strengths of the magnetic fields were derived for each source. The cause of these differences can be explained by the helical magnetic field.",
-      "summary": "Magnetic fields in massive star-forming regions (MSFRs) play crucial roles, such as supporting massive molecular cloud cores and/or driving strong outflows and jets. Consequently, we detected Zeeman splitting in 62 sources, 38 of which were newly identified in this study.",
-      "authors": [
-        "Ren Moriizumi",
-        "Tomoya Hirota",
-        "Koichiro Sugiyama",
-        "Yoshinori Yonekura"
-      ],
-      "published": "2026-10-21",
-      "first_seen": "2026-10-23",
-      "last_seen": "2026-10-27T09:30:05+08:00",
-      "sources": [
-        "OpenAlex"
-      ],
-      "venue": "Publications of the Astronomical Society of Japan",
-      "doi": "10.1093/pasj/psag139",
-      "doi_url": "https://doi.org/10.1093/pasj/psag139",
-      "url": "https://doi.org/10.1093/pasj/psag139",
-      "pdf_url": "",
-      "openalex_id": "W7223142900",
-      "oa": true,
-      "type": "article",
-      "citations": 0,
-      "topics": [
-        "molecular"
-      ],
-      "scores": {
-        "molecular": 33.0
-      },
-      "matched": {
-        "molecular": [
-          "magnetic",
-          "magnetic field",
-          "magnetic fields",
-          "molecular cloud",
-          "polarization",
-          "zeeman"
-        ]
-      },
-      "primary_topic": "molecular"
-    },
-    {
-      "id": "p_3407c3bc27c5",
-      "title": "Sub-arcsecond imaging of HCN and CN in the Orion Bar. UV-driven warm nitrogen chemistry in dense environments",
-      "abstract": "Rotationally excited HCN and CN lines, due to their high critical densities, are often used as tracers of gas densities. The Atacama Large (sub-) Millimeter Array (ALMA), with its high spectral and spatial resolution, provides unique access to the fundamental spatial morphology and kinematics of HCN and CN emission to study the substructures of the molecular cloud edges. We present new sub-arcsecond imaging of HCN 4-3 and CN 3-2 lines to probe the density structure in the Orion Bar photodissociation region (PDR). We study HCN 4-3 and CN 3-2 lines spatial distribution at very small scales (down to 0.5\", ≃ 200 au) and compare them to other existing tracers inside the PDR, such as H_2 observed with JWST and C_2H observed with ALMA. We complemented these data with multiple J lines observed with the IRAM 30m and telescopes to study HCN and CN excitation near the dissociation front (DF). Finally, we compared observations with PDR and radiative transfer models to study nitrogen chemistry and to estimate gas density. Herschel We find that HCN and CN emission are more spatially extended toward the more UV-shielded cloud than C_2H 4-3 and H_2. However, they both peak very close to the DF, in contrast to previous lower-angular-resolution observations of lower-energy lines, which showed that HCN peaked deeper inside the PDR and traced colder gas. This morphology can be explained by the enhanced UV-driven chemistry. In very dense and irradiated environments, HCN is efficiently formed by the endoergic reaction H_2 + CN. Hence, its emission can also probe warmer gas near the DF. In addition, CN emission is observed in the atomic PDR -- where the PAH emission is strongest -- not accounted by stationary gas-phase chemistry due to the very low H_2 abundances. We interpret this as photoprocessing of CN-bearing PAHs. We find that the excitation of HCN and CN is subthermal T_ ̊m rot ∼ 20 K (when the gas temperature is around T_ ̊m gas ∼ 200 K), meaning that the gas cannot have densities much higher than the critical densities of the lines. We still derive high densities near the DF n_ ̊m H ∼ 10^6 cm -3 $ when comparing observations with and Meudon PDR Code models. Finally, we do not find evidence of small-scale (∼ 100 au, ∼ 10^ RADEX 15 cm size), high-density clumps and argue that the observed density gradient could explain the variation in excitation between the different tracers. At the small spatial scales probed by ALMA, we resolve two velocity components in HCN emission: 10.5 km s^-1 (the systemic velocity of the Bar) and 11.5 km s$^ -1. The very structured emission of HCN observed in this redshifted component is more compatible with the signature of the propagation of a UV-induced shock compressing the gas than clumps. This study highlights the bright HCN emission in warm layers of the PDR, challenging the traditional assumption that HCN primarily traces cold, dense gas.",
-      "summary": "Rotationally excited HCN and CN lines, due to their high critical densities, are often used as tracers of gas densities. We present new sub-arcsecond imaging of HCN 4-3 and CN 3-2 lines to probe the density structure in the Orion Bar photodissociation region (PDR).",
-      "authors": [
-        "M. Zannese",
-        "Javier R. Goicoechea",
-        "S. Cuadrado",
-        "Jérôme Pety",
-        "Maryvonne Gérin",
-        "Edwige Chapillon"
-      ],
-      "published": "2026-10-21",
-      "first_seen": "2026-10-23",
-      "last_seen": "2026-10-27T09:30:05+08:00",
-      "sources": [
-        "OpenAlex"
-      ],
-      "venue": "Astronomy and Astrophysics",
-      "doi": "10.1051/0004-6361/202661358",
-      "doi_url": "https://doi.org/10.1051/0004-6361/202661358",
-      "url": "https://doi.org/10.1051/0004-6361/202661358",
-      "pdf_url": "",
-      "openalex_id": "W7213593982",
-      "oa": true,
-      "type": "article",
-      "citations": 0,
-      "topics": [
-        "submm"
-      ],
-      "scores": {
-        "submm": 9.0
-      },
-      "matched": {
-        "submm": [
-          "alma",
-          "herschel",
-          "molecular cloud",
-          "observations"
-        ]
-      },
-      "primary_topic": "submm"
-    },
-    {
-      "id": "p_12c8da06e437",
-      "title": "Resolving the heart of the Wolf-Rayet binary Apep with ALMA",
-      "abstract": "The Wolf-Rayet (WR) phase is a critical stage in the evolution of massive stars. During this phase, stars experience a significant loss of mass in the form of fast winds that are enriched with heavy elements. There are only a few WR binaries in the Galaxy, with being a truly exceptional system that exhibits a bright colliding-wind region at radio wavelengths and an impressive dust plume in the infrared. Although the angular separation between the two components of the binary (WN and WC) has been indirectly inferred to be about 47 mas, it has yet to be confirmed through direct measurements. Apep We aim to image the system at millimetre wavelengths to determine the position of the WR stars and their mass-loss rates. Apep We observed with ALMA in Bands 6 and 7 in a large baseline configuration and we achieved an angular resolution of ≈20 mas. We used a canonical spherical wind model to convert the measured flux densities into wind mass-loss rates. Apep Towards, we detect point-like emission coming from the WN star and elongated emission most likely from the colliding-wind region; the WC star is not detected. We also detect the O star that has been associated with the system at an angular distance of 0.7$''$. Our analysis favours mass-loss rates for the WN and WC components of dot Apep M _ ∼ 2 _ WN -5 and dot M WC -5 respectively. The mass-loss rates of these WR stars are significantly lower than previously reported, and we examine several factors that may account for this discrepancy. The diffuse emission from the colliding-wind region cannot be accounted for by the synchrotron flux, and thus additional free--free or dust emission is present.",
-      "summary": "The Wolf-Rayet (WR) phase is a critical stage in the evolution of massive stars. Apep Towards, we detect point-like emission coming from the WN star and elongated emission most likely from the colliding-wind region; the WC star is not detected.",
-      "authors": [
-        "S del Palacio",
-        "W. Vlemmings",
-        "M. Fernández-López",
-        "M. De Becker",
-        "P. Benaglia",
-        "V. Bosch-Ramon",
-        "B. Marcote",
-        "Luis A. Zapata"
-      ],
-      "published": "2026-10-21",
-      "first_seen": "2026-10-23",
-      "last_seen": "2026-10-27T09:30:05+08:00",
-      "sources": [
-        "OpenAlex"
-      ],
-      "venue": "Astronomy and Astrophysics",
-      "doi": "10.1051/0004-6361/202662582",
-      "doi_url": "https://doi.org/10.1051/0004-6361/202662582",
-      "url": "https://doi.org/10.1051/0004-6361/202662582",
-      "pdf_url": "",
-      "openalex_id": "W7222921575",
-      "oa": true,
-      "type": "article",
-      "citations": 0,
-      "topics": [
-        "submm"
-      ],
-      "scores": {
-        "submm": 10.0
-      },
-      "matched": {
-        "submm": [
-          "alma",
-          "dust",
-          "galaxy"
-        ]
-      },
-      "primary_topic": "submm"
-    },
-    {
-      "id": "p_89191985a686",
-      "title": "Magnetized Interstellar Molecular Clouds. III. Filament Collisions and Core Formation: Insights into Substructures and Evolution",
-      "abstract": "We present the results of a driven, ideal magnetohydrodynamics simulation of a molecular cloud to study the formation of filamentary structures in molecular clouds and their fragmentation into dense cloud cores. Shock compression results in the formation of subparsec-long filamentary structures. Large-scale supersonic flows push these small filaments together and form massive filamentary clouds. The main filament that forms stretches across the full 4.4 pc length of the simulation and has a median FWHM of 0.075 pc, similar to that observed in many molecular clouds. Subfilaments inside the main filament have a median FWHM of 0.03-0.04 pc, similar to the “fibers” observed in molecular lines. The collision and merger of subcritical subfilaments is an important mechanism for the formation of prestellar cores. Colliding subfilaments and the resulting core at their intersection form a hub-filament system similar to that associated with massive star formation, but on a smaller scale. Core mergers can be significant in the growth of prestellar cores and may play a role in the formation of binary stars.",
-      "summary": "We present the results of a driven, ideal magnetohydrodynamics simulation of a molecular cloud to study the formation of filamentary structures in molecular clouds and their fragmentation into dense cloud cores. The main filament that forms stretches across the full 4.4 pc length of the simulation and has a median FWHM of 0.075 pc, similar to that observed in many molecular clouds.",
-      "authors": [
-        "Pak Shing Li",
-        "Christopher F. McKee",
-        "R. Klein"
-      ],
-      "published": "2026-10-21",
-      "first_seen": "2026-10-23",
-      "last_seen": "2026-10-27T09:30:05+08:00",
-      "sources": [
-        "OpenAlex"
-      ],
-      "venue": "The Astrophysical Journal",
-      "doi": "10.3847/1538-4357/aea6cb",
-      "doi_url": "https://doi.org/10.3847/1538-4357/aea6cb",
-      "url": "https://doi.org/10.3847/1538-4357/aea6cb",
-      "pdf_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aea6cb/pdf",
-      "openalex_id": "W7212609739",
-      "oa": true,
-      "type": "article",
-      "citations": 0,
-      "topics": [
-        "molecular"
-      ],
-      "scores": {
-        "molecular": 29.0
-      },
-      "matched": {
-        "molecular": [
-          "filament",
-          "magnetohydrodynamics",
-          "molecular cloud",
-          "molecular clouds",
-          "star formation"
-        ]
-      },
-      "primary_topic": "molecular"
-    },
-    {
-      "id": "p_6929f5584156",
-      "title": "Magnetic Regulation of Molecular Clouds in Dwarf Galaxy Simulations",
-      "abstract": "",
-      "summary": "",
-      "authors": [
-        "David J Whitworth"
-      ],
-      "published": "2026-10-21",
-      "first_seen": "2026-10-23",
-      "last_seen": "2026-10-27T09:30:05+08:00",
-      "sources": [
-        "OpenAlex"
-      ],
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "doi": "10.5281/zenodo.23535914",
-      "doi_url": "https://doi.org/10.5281/zenodo.23535914",
-      "url": "https://doi.org/10.5281/zenodo.23535914",
-      "pdf_url": "",
-      "openalex_id": "W7223119697",
-      "oa": true,
-      "type": "article",
-      "citations": 0,
-      "topics": [
-        "molecular"
-      ],
-      "scores": {
-        "molecular": 18.0
-      },
-      "matched": {
-        "molecular": [
-          "magnetic",
-          "molecular clouds"
-        ]
-      },
-      "primary_topic": "molecular"
-    },
-    {
-      "id": "p_a2d2dcc9d3e2",
-      "title": "MUSE-ALMA Haloes. XVI. A census of the condensed baryons in z~0.5 HI absorption-selected galaxies",
-      "abstract": "We used the MUSE-ALMA Haloes sample to build a census of the condensed baryons (stars and cold gas) to study the interaction of different gas phases in the interstellar medium and circumgalactic medium (CGM). The sample includes 79 gas-rich galaxies at 0.2 10^ 18 cm -2 $) along quasar sightlines within projected separations of sim5-270 kpc and radial velocity separations of up to 500 km s^-1. Hubble Space Telescope (HST) and ground-based spectroscopy characterise the absorbers, while HST imaging and MUSE and ALMA observations trace the stellar populations, ionised gas, and molecular gas. We found the following key results. (i) The ̋I masses inferred from optical galaxy properties show broad agreement with those derived from the CGM absorber properties for impact parameters $<100$ kpc, although group environments can significantly influence these estimates. (ii) The molecular gas fraction declines more steeply with stellar mass than the ̋I fraction. This suggests that stellar mass builds up more rapidly than the cold gas reservoir, while massive galaxies either consume their molecular gas more efficiently or convert ̋I into H_2 less efficiently. (iii) Galaxies with high stellar surface densities exhibit the highest baryon fractions. This may reflect baryonic feedback, which can produce flatter inner dark matter profiles in high surface density systems or aperture effects, where the ionised gas kinematic tracer probes only the innermost baryon-dominated regions in compact sources but extends further into the dark matter halo in sources with extended baryonic distributions. (iv) A few galaxies are consistent with being the baryon-dominated descendants of the low-mass $z galaxies detected by JWST, while many appear to be substantially more dark matter dominated lower-mass systems with progenitors beyond JWST detection limits. This study provides a multiscale, multiphase view of the gas in and around galaxies, allowing us to probe the baryon budget across cosmic time.",
-      "summary": "We used the MUSE-ALMA Haloes sample to build a census of the condensed baryons (stars and cold gas) to study the interaction of different gas phases in the interstellar medium and circumgalactic medium (CGM). We found the following key results. (i) The ̋I masses inferred from optical galaxy properties show broad agreement with those derived from the CGM absorber properties for impact parameters $<100$ kpc, although group environments can significantly…",
-      "authors": [
-        "Tamsyn O’Beirne",
-        "C. Péroux",
-        "M. Zwaan",
-        "C. Barfety",
-        "Victoria Bollo",
-        "J. Chen",
-        "A. Lola Danhaive",
-        "N. M. Förster Schreiber",
-        "Linda J. Tacconi",
-        "S. Weng",
-        "V. Kulkarni",
-        "L. Chemin",
-        "R. Augustin",
-        "Benedetta Casavecchia",
-        "M.E. Cluver",
-        "Mitchell Halley",
-        "A. Karki",
-        "V. A. Kilborn",
-        "O. I. Wong"
-      ],
-      "published": "2026-10-21",
-      "first_seen": "2026-10-23",
-      "last_seen": "2026-10-27T09:30:05+08:00",
-      "sources": [
-        "OpenAlex"
-      ],
-      "venue": "Astronomy and Astrophysics",
-      "doi": "10.1051/0004-6361/202660851",
-      "doi_url": "https://doi.org/10.1051/0004-6361/202660851",
-      "url": "https://doi.org/10.1051/0004-6361/202660851",
-      "pdf_url": "",
-      "openalex_id": "W7220970188",
-      "oa": true,
-      "type": "article",
-      "citations": 0,
-      "topics": [
-        "submm"
-      ],
-      "scores": {
-        "submm": 15.0
-      },
-      "matched": {
-        "submm": [
-          "alma",
-          "galaxies",
-          "galaxy",
-          "interstellar",
-          "observations",
-          "telescope"
-        ]
-      },
-      "primary_topic": "submm"
-    },
-    {
-      "id": "p_6e965ddc56e1",
-      "title": "Electric charge modifies the far-infrared and millimetre opacity of cosmic dust grains",
-      "abstract": "Electrically charged dust grains are ubiquitous in astrophysical environments, yet their extinction properties at far-infrared (FIR) and millimetre wavelengths have not been studied. Using the modified Lorenz--Mie formalism with charge-induced surface conductivity, we compute the column-density-normalised extinction of four grain materials representative of interstellar medium dust, over a range of size distributions and surface electric potentials. For electrically neutral grains the results reproduce conventional Mie extinction behaviour. When a surface potential of only a few volts is imposed, new extinction features emerge at łambda ≳ 50,μm that are entirely absent in neutral grains. The amplitude depends strongly on grain material. For amorphous silica the enhancement reaches several orders of magnitude at łambda > 50,μm, while astronomical silicate develops a broad new bump at łambda > 100,μm. The physical origin is resonant excitation of surface plasmon-like modes by excess charge carriers. These results show that the opacity of cosmic dust in the submillimetre and millimetre domain depends on the grain charge state, a factor not considered in current interstellar medium dust models or cosmic microwave background foreground analyses.",
-      "summary": "Electrically charged dust grains are ubiquitous in astrophysical environments, yet their extinction properties at far-infrared (FIR) and millimetre wavelengths have not been studied. When a surface potential of only a few volts is imposed, new extinction features emerge at łambda ≳ 50,μm that are entirely absent in neutral grains.",
-      "authors": [
-        "M. Kocifaj",
-        "F. Kundracik",
-        "S. Wallner"
-      ],
-      "published": "2026-10-21",
-      "first_seen": "2026-10-23",
-      "last_seen": "2026-10-27T09:30:05+08:00",
-      "sources": [
-        "OpenAlex"
-      ],
-      "venue": "Astronomy and Astrophysics",
-      "doi": "10.1051/0004-6361/202661488",
-      "doi_url": "https://doi.org/10.1051/0004-6361/202661488",
-      "url": "https://doi.org/10.1051/0004-6361/202661488",
-      "pdf_url": "",
-      "openalex_id": "W7223150866",
-      "oa": true,
-      "type": "article",
-      "citations": 0,
-      "topics": [
-        "submm"
-      ],
-      "scores": {
-        "submm": 37.0
-      },
-      "matched": {
-        "submm": [
-          "astronomical",
-          "astrophysical",
-          "dust",
-          "far infrared",
-          "far-infrared",
-          "interstellar",
-          "submillimetre"
-        ]
-      },
-      "primary_topic": "submm"
-    },
-    {
-      "id": "p_38fcb14c4c01",
-      "title": "Disk survey in the Serpens star-forming region: Environmental effects in nearby star-forming regions",
-      "abstract": "The external environment where protoplanetary disks are embedded regulates disk evolution. External irradiation, which heats and evaporates gas, as well as frequent stellar encounters, which truncate disks, can reduce disk sizes and masses. Disk surveys in nearby star-forming regions with various environments can help us understand how external environments impact disk evolution. The Serpens star-forming region, which is thought to be dense but not highly irradiated by massive stars, is an ideal laboratory for studying the dynamical effects on disk properties. We aim to study how dynamical interactions modify disk dust masses by comparing the Serpens star-forming region (distance sim400 pc) with other nearby star-forming regions through their disk masses and 3D stellar densities. We surveyed 321 class I to III young stellar objects in Serpens using the Atacama Large Millimeter/submillimeter Array (ALMA) at a resolution of ∼ 0. We measured disk dust masses from millimeter observations under the optically thin assumption and recomputed the 3D stellar density using Gaia data. We applied the same method to other nearby star-forming regions for direct comparison with Serpens. The cumulative disk dust mass distribution of Serpens is similar to those of similarly aged nearby star-forming regions, such as Lupus and Taurus. Along with a reassessment of the 3D stellar density, it suggests that Serpens is not likely to have experienced strong tidal truncation capable of producing lower disk dust masses. We also find that the low disk dust mass tension in Ophiuchus and Corona Australis can be resolved when only disks explicitly identified as members of young (1-2 Myr) sub-clusters are considered. Disks without Gaia identifications, especially in Ophiuchus, are spatially clustered in the 2D projected sky plane and less massive than nearby disks with Gaia identifications. This may trace the effects of tidal truncation in denser environments at earlier evolutionary stages.",
-      "summary": "The external environment where protoplanetary disks are embedded regulates disk evolution. We measured disk dust masses from millimeter observations under the optically thin assumption and recomputed the 3D stellar density using Gaia data.",
-      "authors": [
-        "Simin Tong",
-        "Nienke van der Marel",
-        "Jonathan P. Williams",
-        "Alexa R. Anderson"
-      ],
-      "published": "2026-10-21",
-      "first_seen": "2026-10-23",
-      "last_seen": "2026-10-27T09:30:05+08:00",
-      "sources": [
-        "OpenAlex"
-      ],
-      "venue": "Astronomy and Astrophysics",
-      "doi": "10.1051/0004-6361/202658865",
-      "doi_url": "https://doi.org/10.1051/0004-6361/202658865",
-      "url": "https://doi.org/10.1051/0004-6361/202658865",
-      "pdf_url": "",
-      "openalex_id": "W7208761783",
-      "oa": true,
-      "type": "article",
-      "citations": 0,
-      "topics": [
-        "submm"
-      ],
-      "scores": {
-        "submm": 14.0
-      },
-      "matched": {
-        "submm": [
-          "alma",
-          "dust",
-          "observations",
-          "protoplanetary",
-          "submillimeter"
-        ]
-      },
-      "primary_topic": "submm"
-    },
-    {
-      "id": "p_51e968fd8853",
-      "title": "Chandra X-Ray Imaging and an Inverse Compton/Cosmic Microwave Background Model for the Inner Jet of PKS 0637-752",
-      "abstract": "We present the X-ray surface brightness maps of the jet from the quasar PKS 0637-752, using two epochs of archival Chandra observations (1999 and 2017). We present, for the first time, a model of the faint inner jet extending from 3. ′′ 4 to 7′′ from the core, interpreting its X-ray emission as inverse Compton (CMB) scattering of cosmic microwave background photons by the synchrotron-emitting relativistic electrons. The inner jet contrasts with the bright outer part of the jet, dominated by several discrete knots for which upper limits to the Fermi gamma-ray flux rule out the CMB mechanism. It is the first detailed CMB model published for this inner jet. We examine three physically motivated scenarios, distinguished by the high-energy cutoff of the electron distribution, that can account for the observed radio, millimeter/submillimeter, and X-ray emission while remaining consistent with optical and gamma-ray upper limits. We also report for the first time X-rays from the radio lobe at the end of the receding jet.",
-      "summary": "We present the X-ray surface brightness maps of the jet from the quasar PKS 0637-752, using two epochs of archival Chandra observations (1999 and 2017). We present, for the first time, a model of the faint inner jet extending from 3. ′′ 4 to 7′′ from the core, interpreting its X-ray emission as inverse Compton (CMB) scattering of cosmic microwave background photons by the synchrotron-emitting relativistic electrons.",
-      "authors": [
-        "Jaya Maithil",
-        "DANIEL A. SCHWARTZ",
-        "Aneta Siemiginowska",
-        "Diana Mary Worrall",
-        "Preeti Kharb"
-      ],
-      "published": "2026-10-21",
-      "first_seen": "2026-10-23",
-      "last_seen": "2026-10-27T09:30:05+08:00",
-      "sources": [
-        "OpenAlex"
-      ],
-      "venue": "The Astrophysical Journal",
-      "doi": "10.3847/1538-4357/aea562",
-      "doi_url": "https://doi.org/10.3847/1538-4357/aea562",
-      "url": "https://doi.org/10.3847/1538-4357/aea562",
-      "pdf_url": "",
-      "openalex_id": "W7223156031",
-      "oa": true,
-      "type": "article",
-      "citations": 0,
-      "topics": [
-        "submm"
-      ],
-      "scores": {
-        "submm": 8.0
-      },
-      "matched": {
-        "submm": [
-          "observations",
-          "submillimeter"
-        ]
-      },
-      "primary_topic": "submm"
-    },
-    {
-      "id": "p_c526b31747fe",
-      "title": "B-fields In STar-forming Region Observations (BISTRO): Technical Foundations for Quantitative 450/850 $μ$m JCMT SCUBA-2/POL-2 Polarimetry",
-      "abstract": "We present five technical validations of SCUBA-2/POL-2 polarimetry on the James Clerk Maxwell Telescope at 450 and 850 $\\mu$m, using 174 archival fields in 69 molecular cloud regions and subsets appropriate to each test. Extended-source calibration avoids a deterministic shift of $\\Delta\\beta=-1.05$ in the dust emissivity index $\\beta$ that would result from calibrating extended emission using peak brightness. We modeled Stokes $I$ noise with additive and signal-dependent components. The measured median ratio of surface-brightness noise at 450/850 $\\mu$m is 25. Independent tests of Stokes $Q,U$ noise support approximately equal additive variances and weak error correlations, providing a basis for propagating polarization uncertainties. Corrections determined for individual fields reduce additive zero-level offsets of order $1$ mJy arcsec$^{-2}$ in the 450 $\\mu$m Stokes $Q$ and $U$ intensities. The three-step regression leaves a median combined residual amplitude of $0.07$ mJy arcsec$^{-2}$. Independent comparisons with SOFIA/HAWC+ at 154 and 214 $\\mu$m support the correction in strongly affected fields. We matched the 450 $\\mu$m maps to the modeled 850 $\\mu$m beam and the common $12.6''$-$300''$ range of angular scales. We compared three reductions of the same 450 $\\mu$m observations across 30 sources. Taking the median angular residual relative to the final product for each source, we find that beam matching reduces the median over sources from $6.3^\\circ$ to $4.7^\\circ$. After matching, 29 of the 30 sources have median residuals below $10^\\circ$. We also quantified how residual $Q/U$ offsets propagate in ratios of polarization fractions, differences in spectral indices, and polarization angles. These validations provide procedures and quantitative references for interpreting POL-2 measurements and combining them with polarimetry at other wavelengths.",
-      "summary": "We present five technical validations of SCUBA-2/POL-2 polarimetry on the James Clerk Maxwell Telescope at 450 and 850 $\\mu$m, using 174 archival fields in 69 molecular cloud regions and subsets appropriate to each test. Taking the median angular residual relative to the final product for each source, we find that beam matching reduces the median over sources from $6.3^\\circ$ to $4.7^\\circ$.",
-      "authors": [
-        "Ray S. Furuya",
-        "David Berry",
-        "Pierre Bastien",
-        "Tetsuo Hasegawa",
-        "Masafumi Matsumura",
-        "Koji Kawabata",
-        "Kazunari Iwasaki",
-        "Per Friberg",
-        "Simon Coudé",
-        "Lapo Fanciullo",
-        "Thiem Hoang",
-        "Yasuo Doi",
-        "Hua-bai Li",
-        "Jia-Wei Wang",
-        "Tao-Chung Ching",
-        "Hiroko Shinnaga",
-        "Hiroyuki Nakanishi",
-        "Sarah Graves",
-        "A-Ran Lyo",
-        "Junhao Liu",
-        "Janik Karoly",
-        "Jihye Hwang",
-        "Glenn J. White",
-        "Doris Arzoumanian",
-        "Sarah Sadavoy",
-        "Kohji Tomisaka",
-        "Pham Ngoc Diep",
-        "Mehrnoosh Tahani",
-        "Nguyen Bich Ngoc",
-        "Archana Soam",
-        "Hsi-Wei Yen",
-        "Chakali Eswaraiah",
-        "Vera Könyves",
-        "Jeong-Eun Lee",
-        "Valentin J. M. Le Gouellec",
-        "Ekta Sharma",
-        "Le Ngoc Tram",
-        "Frédérick Poidevin",
-        "Tie Liu",
-        "Mark Rawlings",
-        "Najimudeen Bijas",
-        "Fumitaka Nakamura",
-        "Rachel Friesen",
-        "Jean-François Robitaille",
-        "Yoshiaki Misugi",
-        "Raiga Kashiwagi",
-        "Takashi Onaka",
-        "Motohide Tamura",
-        "Harriet Parsons",
-        "Tyler L. Bourke",
-        "David Eden",
-        "Huei-Ru Vivien Chen",
-        "Nagayoshi Ohashi",
-        "Jongsoo Kim",
-        "Shih-Ping Lai",
-        "Keping Qiu",
-        "Di Li",
-        "Woojin Kwon",
-        "Shu-ichiro Inutsuka",
-        "Kate Pattle",
-        "Derek Ward-Thompson",
-        "BISTRO Collaboration"
-      ],
-      "published": "2026-10-21",
-      "first_seen": "2026-10-23",
-      "last_seen": "2026-10-27T09:30:05+08:00",
-      "sources": [
-        "arXiv"
-      ],
-      "venue": "arXiv · astro-ph.GA",
-      "journal_ref": "",
-      "doi": "",
-      "doi_url": "",
-      "url": "https://arxiv.org/abs/2610.29273v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.29273v1",
-      "arxiv_id": "2610.29273",
-      "arxiv_url": "https://arxiv.org/abs/2610.29273v1",
-      "oa": true,
-      "type": "preprint",
-      "citations": 0,
-      "topics": [
-        "submm",
-        "molecular"
-      ],
-      "scores": {
-        "submm": 34.0,
-        "molecular": 31.0
-      },
-      "matched": {
-        "submm": [
-          "dust",
-          "molecular cloud",
-          "observations",
-          "pol-2",
-          "scuba-2",
-          "sofia",
-          "telescope"
-        ],
-        "molecular": [
-          "jcmt",
-          "molecular cloud",
-          "polarimetry",
-          "polarization",
-          "star-forming region",
-          "stokes"
-        ]
-      },
-      "primary_topic": "submm"
-    },
-    {
-      "id": "p_bfbe3ca1b47c",
-      "title": "A breath of fresh air: Oxygen enhancement from silicate sublimation during early protostellar evolution",
-      "abstract": "Recently, an analog to the t=0 moment of our Solar System's meteoritic record was identified for the first time around the Class I protostar HOPS-315, using the James Webb Space Telescope (JWST). Crystalline silicates were found to recondense from SiO gas that cools as it advects upward from a hot thermostat region in the inner midplane. A depletion of iron and silicon in the protostellar jet suggests this t=0 moment may be associated with the formation of the first planetesimals in this disk, similar to the association of refractory inclusions and iron-meteorite parent bodies in the Solar System. In this work, we explored whether HOPS-68, a Class I protostar with similar properties and system geometries, is engaged in such refractory recondensation as well. A detection of cooler gas-phase SiO in absorption above a hot disk midplane would allow us to achieve this goal, thanks to a previous detection of crystalline silicates. Spitzer HOPS-68 was observed with the JWST Mid-Infrared Instrument and Near Infrared Spectrograph, showing multiple bands of molecular absorption similar to HOPS-315. We used local thermal equilibrium slab models to measure the temperature, column density, velocity, and radial location of these bands. The molecular absorption bands of gaseous SiO, trace a warm molecular inversion layer (∼ 300 - 500,) at mid-altitudes above the hot disk midplane from 0.3 - 16 AU, which is consistently blueshifted with respect to the system velocity by 33-53 rm and rm ^ 13 CO K -1. Atacama Large Millimeter/submillimeter Array (ALMA) observations of HOPS-68 kinematically resolve an SiO-rich jet and wind. We confirm that HOPS-68, like HOPS-315, is undergoing an epoch analogous to the t=0 moment in the Solar System's planet formation timeline. The detected warm molecular layer traces the base of a disk wind, which carries sublimated material from the thermostat region near 2 AU up into the outer disk. As for HOPS-315, the molecular layer in the inner few AU of HOPS-68 is enhanced in bulk oxygen as a result of this sublimation. Since HOPS-68 is less evolved than HOPS-315, this may indicate a prolonged epoch in protostellar evolution in which such oxygen enhancement occurs, perhaps associated with the expected radial drift of icy pebbles, supplemented by the drift of ice-free silicates into the thermostat region. We also find that the outer disk gas of HOPS-68, unlike HOPS-315, is unexpectedly carbon-rich, which will be discussed in detail in a companion paper.",
-      "summary": "Recently, an analog to the t=0 moment of our Solar System's meteoritic record was identified for the first time around the Class I protostar HOPS-315, using the James Webb Space Telescope (JWST). The detected warm molecular layer traces the base of a disk wind, which carries sublimated material from the thermostat region near 2 AU up into the outer disk.",
-      "authors": [
-        "F. J. Ballieux",
-        "M. K. McClure",
-        "Ł. Tychoniec",
-        "L. Francis",
-        "A. Egliene",
-        "E. A. Bergin",
-        "M. R. Van 't Hoff",
-        "Ewine F. van Dishoeck"
-      ],
-      "published": "2026-10-21",
-      "first_seen": "2026-10-23",
-      "last_seen": "2026-10-27T09:30:05+08:00",
-      "sources": [
-        "OpenAlex"
-      ],
-      "venue": "Astronomy and Astrophysics",
-      "doi": "10.1051/0004-6361/202661414",
-      "doi_url": "https://doi.org/10.1051/0004-6361/202661414",
-      "url": "https://doi.org/10.1051/0004-6361/202661414",
-      "pdf_url": "",
-      "openalex_id": "W7221804674",
-      "oa": true,
-      "type": "article",
-      "citations": 0,
-      "topics": [
-        "submm"
-      ],
-      "scores": {
-        "submm": 13.0
-      },
-      "matched": {
-        "submm": [
-          "alma",
-          "observations",
-          "submillimeter",
-          "telescope"
         ]
       },
       "primary_topic": "submm"

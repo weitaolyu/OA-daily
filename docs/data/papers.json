@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T09:33:39+08:00",
-    "generated_label": "2026-12-27 09:33",
-    "today": "2026-12-27",
+    "generated_at": "2026-12-28T10:10:57+08:00",
+    "generated_label": "2026-12-28 10:10",
+    "today": "2026-12-28",
     "timezone_label": "UTC+8",
     "lookback_days": 7,
     "archive_days": 60,
-    "paper_count": 806,
-    "new_count": 3,
-    "digest_url": "digests/2026-12-27.md",
+    "paper_count": 802,
+    "new_count": 2,
+    "digest_url": "digests/2026-12-28.md",
     "archive_url": "digests/index.md"
   },
   "topics": [
@@ -79,6 +79,62 @@
   ],
   "papers": [
     {
+      "id": "p_6a0cbf26d01f",
+      "title": "Organic Superconductor κ-(BEDT-TTF) 2 Cu(NCS) 2 is a Homochiral Ferroelectric Crystal",
+      "abstract": "The coexistence of ferroelectricity and superconductivity within a single-phase material remains a longstanding challenge in condensed matter physics. To date, such coexistence has been realized only in a few inorganic systems, including two-dimensional bilayers and ferroelectric-superconducting superlattices, where ferroelectricity originates from interfacial or composite effects rather than from an intrinsic bulk crystal structure. Consequently, bulk superconductors exhibiting intrinsic long-range ferroelectric order have not yet been reported. Here, we report an organic superconductor, κ-(BEDT-TTF) 2 Cu(NCS) 2, crystallizing in the chiral polar space group P2 1, which provides a structural basis for intrinsic ferroelectricity. Robust room-temperature ferroelectricity and piezoelectricity are observed in this polar single crystal, with ferroelectric polarization primarily originating from the polar [Cu(NCS) 2] -sublattice and a calculated spontaneous polarization of ~1 μC cm -2. Chirality is confirmed by crystal packing analysis and circular dichroism spectroscopy. Superconducting measurements reveal type-II superconductivity with a transition temperature of ~10 K. This work establishes",
+      "summary": "The coexistence of ferroelectricity and superconductivity within a single-phase material remains a longstanding challenge in condensed matter physics. Superconducting measurements reveal type-II superconductivity with a transition temperature of ~10 K.",
+      "authors": [
+        "Chen-Kai Yang",
+        "Han-Yue Zhang",
+        "Xinyu Yang",
+        "Hui-Peng Lv",
+        "AI Yong",
+        "Yan Qin",
+        "Xiao-Gang Chen",
+        "Huan-Huan Chen",
+        "Yuan-Yuan Tang",
+        "Song Xian-jiang",
+        "Zhe-Kun Xu",
+        "Yan-Ran Weng",
+        "Shuai Dong",
+        "Wei-Qiang Liao",
+        "Ren-Gen Xiong"
+      ],
+      "published": "2026-12-26",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28T10:10:57+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "CCS Chemistry",
+      "doi": "10.31635/ccschem.026.202608814",
+      "doi_url": "https://doi.org/10.31635/ccschem.026.202608814",
+      "url": "https://doi.org/10.31635/ccschem.026.202608814",
+      "pdf_url": "http://www.chinesechemsoc.org/doi/pdf/10.31635/ccschem.026.202608814",
+      "openalex_id": "W7240946066",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 31.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "crystal",
+          "material",
+          "superconducting",
+          "superconductivity",
+          "superconductor",
+          "superconductors",
+          "transition temperature"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
       "id": "p_69798dd6f0b7",
       "title": "Интегральный оптоэлектронный терагерцевый трансивер со встроенной квазиоптической системой",
       "abstract": "An original integrated optoelectronic transmit-receive module (transceiver), combining a terahertz (THz) source and a THz detector on a single semiconductor chip, is proposed. Numerical optimization of the quasi-optical subsystem (the passive part) of the optoelectronic THz transceiver was performed for operation in a reflection-mode imaging geometry. The application of the solid immersion principle enabled a THz radiation spot diameter of approximately 1.6 mm on the target, making the transceiver suitable for raster-scanning THz imaging systems. A small angle of incidence on the target (7.3°) was achieved while maintaining a THz power transmission efficiency of η = 5% from the source to the target and back to the detector. The diameter of the radiation spot in the detector plane was matched to the geometrical dimensions of the THz detector electrodes. A semiconductor chip layout representing the active part of the transceiver was designed, and prototype semiconductor chips were fabricated for subsequent assembly of the transceiver.",
@@ -94,7 +150,7 @@
       ],
       "published": "2026-12-25",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -135,7 +191,7 @@
       ],
       "published": "2026-12-25",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -176,7 +232,7 @@
       ],
       "published": "2026-12-25",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -197,9 +253,9 @@
       },
       "matched": {
         "telescope_design": [
-          "design",
           "400 ghz",
-          "antenna"
+          "antenna",
+          "design"
         ]
       },
       "primary_topic": "telescope_design"
@@ -297,6 +353,50 @@
       "primary_topic": "telescope_design"
     },
     {
+      "id": "p_46d239c28acf",
+      "title": "A compact frequency-reconfigurable antenna for sub-6 GHz and mmWave dual-band operation in UAV platforms",
+      "abstract": "This paper presents a compact frequency-reconfigurable patch antenna for unmanned aerial vehicle (UAV) platforms, achieving operation across sub-6 GHz and millimeter-wave (mmWave) frequency bands. Frequency reconfiguration between 5.36 GHz (simulated; 5.08 GHz measured) and 60 GHz is achieved using a single PIN diode, providing a frequency transition ratio of 11.2:1 (simulated) and 11.8:1 (measured) while minimizing hardware complexity. The proposed antenna is initially characterized in free space and subsequently integrated onto a physical UAV platform to investigate the impact of airframe interaction on antenna performance. The standalone antenna achieves realized gains of 3.95 dBi and 8.45 dBi at 5.08 GHz and 60 GHz, respectively. Following UAV integration, the measured realized gains are improved to 6.10 dBi at sub-6 GHz and maintained at 7.60 dBi at mmWave frequencies. Surface current analysis indicates frequency-dependent antenna-airframe interaction, where the UAV structure contributes reflector-like effects at lower frequencies while introducing scattering effects at mmWave frequencies. The proposed antenna provides a compact reconfigurable solution that exploits the complementary advantages of sub-6 GHz and mmWave bands, combining the wider coverage of the sub-6 GHz band with the larger available bandwidth of the mmWave band for future UAV applications.",
+      "summary": "This paper presents a compact frequency-reconfigurable patch antenna for unmanned aerial vehicle (UAV) platforms, achieving operation across sub-6 GHz and millimeter-wave (mmWave) frequency bands. Following UAV integration, the measured realized gains are improved to 6.10 dBi at sub-6 GHz and maintained at 7.60 dBi at mmWave frequencies.",
+      "authors": [
+        "Ayesha Iqbal",
+        "Abdul Jabbar",
+        "Sultan Shoaib",
+        "Muhammad A. Imran",
+        "Masood Ur Rehman"
+      ],
+      "published": "2026-12-24",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28T10:10:57+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Results in Engineering",
+      "doi": "10.1016/j.rineng.2026.114916",
+      "doi_url": "https://doi.org/10.1016/j.rineng.2026.114916",
+      "url": "https://doi.org/10.1016/j.rineng.2026.114916",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2590123026059189/pdf",
+      "openalex_id": "W7254352785",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "telescope_design"
+      ],
+      "scores": {
+        "telescope_design": 22.0
+      },
+      "matched": {
+        "telescope_design": [
+          "reflector",
+          "antenna",
+          "millimeter",
+          "mmwave",
+          "performance"
+        ]
+      },
+      "primary_topic": "telescope_design"
+    },
+    {
       "id": "p_513b075b248a",
       "title": "The Homology of Repulsion and Attraction: Two-Channel Structural Homology and Classification Criteria for Superconducting Materials",
       "abstract": "",
@@ -306,7 +406,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -348,7 +448,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -389,7 +489,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -431,7 +531,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -474,7 +574,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -531,7 +631,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -586,7 +686,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -629,7 +729,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -685,7 +785,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -752,7 +852,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -803,7 +903,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -869,7 +969,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -908,7 +1008,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -986,7 +1086,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1010,8 +1110,8 @@
       "matched": {
         "submm": [
           "alma",
-          "star formation",
-          "galaxies"
+          "galaxies",
+          "star formation"
         ]
       },
       "primary_topic": "submm"
@@ -1031,7 +1131,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1080,7 +1180,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1103,8 +1203,8 @@
       },
       "matched": {
         "superconducting_materials": [
-          "superconducting gap",
           "superconducting",
+          "superconducting gap",
           "superconductivity",
           "superconductor"
         ]
@@ -1131,7 +1231,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1172,7 +1272,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1215,7 +1315,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1260,7 +1360,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1283,11 +1383,11 @@
       },
       "matched": {
         "superconducting_materials": [
-          "thin film",
           "film",
-          "superconducting gap",
           "superconducting",
-          "superconductivity"
+          "superconducting gap",
+          "superconductivity",
+          "thin film"
         ]
       },
       "primary_topic": "superconducting_materials"
@@ -1315,7 +1415,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1359,7 +1459,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1384,11 +1484,11 @@
       },
       "matched": {
         "resonators": [
-          "superconducting",
           "cavities",
           "cavity",
           "radio frequency",
-          "rf"
+          "rf",
+          "superconducting"
         ],
         "superconducting_materials": [
           "crystal",
@@ -1417,7 +1517,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1440,11 +1540,11 @@
       },
       "matched": {
         "resonators": [
-          "resonators",
-          "superconducting",
           "cavities",
           "cavity",
-          "microwave"
+          "microwave",
+          "resonators",
+          "superconducting"
         ]
       },
       "primary_topic": "resonators"
@@ -1469,7 +1569,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1517,7 +1617,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1561,7 +1661,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1606,7 +1706,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1647,7 +1747,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1688,7 +1788,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1712,8 +1812,8 @@
       "matched": {
         "submm": [
           "millimeter",
-          "star formation",
-          "observations"
+          "observations",
+          "star formation"
         ]
       },
       "primary_topic": "submm"
@@ -1732,7 +1832,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1772,7 +1872,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1829,7 +1929,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1852,10 +1952,10 @@
       },
       "matched": {
         "submm": [
-          "submillimeter",
           "alma",
           "dust",
-          "galaxies"
+          "galaxies",
+          "submillimeter"
         ]
       },
       "primary_topic": "submm"
@@ -1872,7 +1972,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1911,7 +2011,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1950,7 +2050,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1992,7 +2092,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2054,7 +2154,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2103,7 +2203,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2150,7 +2250,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2191,7 +2291,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2232,7 +2332,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2274,7 +2374,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2327,7 +2427,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2369,7 +2469,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2412,7 +2512,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2453,7 +2553,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2476,11 +2576,11 @@
       },
       "matched": {
         "resonators": [
-          "superconducting cavities",
-          "superconducting",
           "cavities",
           "cavity",
-          "microwave"
+          "microwave",
+          "superconducting",
+          "superconducting cavities"
         ]
       },
       "primary_topic": "resonators"
@@ -2499,7 +2599,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2849,7 +2949,7 @@
       ],
       "published": "2026-12-22",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-26T10:21:59+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3471,7 +3571,7 @@
       ],
       "published": "2026-12-21",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -11278,7 +11378,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -12545,7 +12645,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -16100,7 +16200,7 @@
       ],
       "published": "2026-12-04",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -18063,7 +18163,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -19856,7 +19956,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -19901,7 +20001,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -35089,7 +35189,7 @@
       ],
       "published": "2026-11-10",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-27T09:33:39+08:00",
+      "last_seen": "2026-12-28T10:10:57+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -38994,57 +39094,6 @@
       "primary_topic": "submm"
     },
     {
-      "id": "p_d377776d59c9",
-      "title": "The origin and distribution of diffuse HI in the close interacting MHONGOOSE galaxy systems",
-      "abstract": "We present the deepest HI observations of the two systems with Dproj < 100 kpc, and $\\Delta$ vsys < 200 km/s in the MHONGOOSE survey. The MeerKAT observations have a 3$\\sigma$ NHI = 10$^{17.9}$ cm$^{-2}$ over 16 km/s at 4 kpc scales. The new data detect HI in seven galaxies -- the interacting NGC 3511/3513 pair, and an interacting triplet (NGC 4781, NGC 4790 and UGCA 308) along with two new (2MASX J1255 and MKT 25413) dwarf satellites. Six galaxies lie on the star-forming main sequence, and their HI gas fractions are typical for such systems. In contrast, MKT 25413 has a log(MHI/Msun) = 5.7, which is the lowest MHI detected of a galaxy that is not a Milky Way satellite. This low surface brightness dwarf galaxy shows an anomalously low star formation and HI fraction for its stellar mass. We find ubiquitous low column density HI surrounding the galaxies, which is likely a consequence of mild tidal interactions from fly-bys in the past few hundred megayears. We derive the stellar and H$\\alpha$ kinematics from VLT/MUSE observations and the H2 kinematics from ALMA observations. The kinematics of the stellar and multiphase interstellar medium of the interacting galaxies display ordered rotation, and the atomic-to-molecular gas ratios are indistinguishable from star-forming field galaxies. The stellar morphology of all the interacting galaxies (except the low-mass dwarf UGCA 308) does not show major disruptions, and there is no stellar component associated with the HI tails, bridges or clouds in the intra-group mediums, down to $\\mu_{g}$ = 29 mag arcsec$^{-2}$. We surmise that the mild environmental interactions in the close systems are able to pull the diffuse HI out of the disk and redistribute it. The gas is not in equilibrium, although it remains bound and is in the process of falling back onto the disk.",
-      "summary": "We present the deepest HI observations of the two systems with Dproj < 100 kpc, and $\\Delta$ vsys < 200 km/s in the MHONGOOSE survey. The new data detect HI in seven galaxies -- the interacting NGC 3511/3513 pair, and an interacting triplet (NGC 4781, NGC 4790 and UGCA 308) along with two new (2MASX J1255 and MKT 25413) dwarf satellites.",
-      "authors": [
-        "D. Kleiner",
-        "W. J. G. de Blok",
-        "J. Healy",
-        "F. M. Maccagni",
-        "E. M. Di Teodoro",
-        "A. Fraser-McKelvie",
-        "A. Marasco",
-        "S. Veronese",
-        "S. Kurapati"
-      ],
-      "published": "2026-10-27",
-      "first_seen": "2026-10-28",
-      "last_seen": "2026-10-28T09:25:28+08:00",
-      "sources": [
-        "arXiv"
-      ],
-      "venue": "arXiv · astro-ph.GA",
-      "journal_ref": "",
-      "doi": "",
-      "doi_url": "",
-      "url": "https://arxiv.org/abs/2610.34366",
-      "pdf_url": "https://arxiv.org/pdf/2610.34366",
-      "arxiv_id": "2610.34366",
-      "arxiv_url": "https://arxiv.org/abs/2610.34366",
-      "oa": true,
-      "type": "preprint",
-      "citations": 0,
-      "topics": [
-        "submm"
-      ],
-      "scores": {
-        "submm": 12.0
-      },
-      "matched": {
-        "submm": [
-          "alma",
-          "interstellar",
-          "star formation",
-          "galaxies",
-          "galaxy",
-          "observations"
-        ]
-      },
-      "primary_topic": "submm"
-    },
-    {
       "id": "p_06600e2471dd",
       "title": "A Collimated Protostellar Outflow Likely Driven by Jet and Reshaped by Environment in the Sagittarius C Cloud of the Central Molecular Zone",
       "abstract": "The Central Molecular Zone (CMZ) at the center of the Galaxy provides a nearby laboratory for studying star formation under extreme physical and chemical conditions. Recent ALMA (Atacama Large Millimeter/Submillimeter Array) observations have identified 43 candidate protostellar outflows in three CMZ clouds. One of these, the Sgr C-F#2 outflow in Sagittarius C (Sgr C), has a highly collimated lobe extending approximately 0.8 pc in projection. Here we present a joint analysis of ALMA observations of SiO J=8-7, 5-4, and 2-1. We use local thermodynamic equilibrium (LTE) and non-LTE methods to constrain the SiO column densities, H2 number density, and gas temperature. The low SiO rotational temperatures and higher kinetic temperatures inferred from non-LTE methods suggest subthermal excitation. The elongated SiO morphology, shock-excited gas, position-velocity structure, and the alignment of the red shifted molecular lobe with JWST infrared knots altogether favor jet-dominated entrainment, whereas a broader disk-wind component close to the source cannot be excluded. The outflow shows asymmetries in its morphology and physical properties, which can be attributed to dense gas on the path of its lobe impeding its propagation and feedback from a nearby HII region imposing different pressure on its two sides.",
@@ -39089,84 +39138,6 @@
           "observations",
           "star formation",
           "submillimeter"
-        ]
-      },
-      "primary_topic": "submm"
-    },
-    {
-      "id": "p_a4a524194a66",
-      "title": "$El\\ Ascua$: An ultra-luminous, radio-loud, Compton-thick AGN at $z\\sim 3.8$ hiding in plain sight revealed by MINERVA multi-band MIRI observations",
-      "abstract": "Heavily dust-obscured active galactic nuclei (AGN) are crucial for understanding supermassive black hole growth. Using multi-band MIRI photometry from the MINERVA survey, we report the discovery in the UDS field of an extremely mid-infrared bright Compton-thick AGN (CT AGN) at $z \\sim 3.8$, \\textit{el Ascua} (the Ember). The AGN and/or its host galaxy is detected at 870\\,$\\mu$m with ALMA and at 1.4\\,GHz with the VLA. With UV-to-radio spectral energy distribution modeling, we estimate that the dusty host galaxy has a stellar mass of $\\log\\left( M_\\star / M_\\odot \\right)=10.82 \\pm 0.57$ and a star formation rate of ${\\rm{SFR}} =157 \\pm 8 \\,M_\\odot\\,{\\rm yr^{-1}}$, and we confirm the presence of a powerful dusty AGN with an intrinsic accretion luminosity of $\\log\\left( L_{\\rm{acc}} /{\\rm erg\\,s^{-1}} \\right)=47.12 \\pm 0.58$. CT obscuration is revealed by comparing the upper limit on the X-ray luminosity over $2-10 \\,{\\rm{keV}}$ with the $6 \\,{\\rm\\mu{m}}$ mid-IR AGN luminosity. We additionally find evidence for a radio excess by comparing its total IR-to-radio ratio to those of typical star-forming galaxies and radio-quiet AGN, implying that \\textit{el Ascua} could be a rare radio-loud CT AGN. With an extremely high ratio between black hole accretion rate and SFR, the AGN is likely nearing the peak of a deeply obscured phase of black hole growth before AGN feedback blows away the obscuring material. Our work demonstrates the power of MIRI to reveal heavily obscured AGN missing from our supermassive black hole census.",
-      "summary": "Heavily dust-obscured active galactic nuclei (AGN) are crucial for understanding supermassive black hole growth. CT obscuration is revealed by comparing the upper limit on the X-ray luminosity over $2-10 \\,{\\rm{keV}}$ with the $6 \\,{\\rm\\mu{m}}$ mid-IR AGN luminosity.",
-      "authors": [
-        "Aidan P. Cloonan",
-        "Edgar P. Vidal",
-        "Alexandra Pope",
-        "Anna Sajina",
-        "Nicholas S. Martis",
-        "Yoshihisa Asada",
-        "Olivia R. Cooper",
-        "Adam Muzzin",
-        "Stacey Alberts",
-        "Jacqueline Antwi-Danso",
-        "Gabriel Brammer",
-        "Sam E. Cutler",
-        "Kartheik G. Iyer",
-        "Ivo Labb\\'e",
-        "Danilo Marchesini",
-        "Tim B. Miller",
-        "Ikki Mitsuhashi",
-        "Luke Robbins",
-        "Ghassan T. E. Sarrouh",
-        "Monu Sharma",
-        "Mauro Stefanon",
-        "Katherine A. Suess",
-        "Katherine E. Whitaker",
-        "Chris J. Willott",
-        "Pratika Dayal",
-        "Anna de Graaff",
-        "Ben Forrest",
-        "Karl Glazebrook",
-        "Jenny E. Greene",
-        "Kelsey Hargraves",
-        "William W. H. Jarvis",
-        "Daniel J. Lyon",
-        "Ian McConachie",
-        "Ga\\\"el Noirot",
-        "Veronica Pratt",
-        "Bingjie Wang"
-      ],
-      "published": "2026-10-27",
-      "first_seen": "2026-10-28",
-      "last_seen": "2026-10-28T09:25:28+08:00",
-      "sources": [
-        "arXiv"
-      ],
-      "venue": "arXiv · astro-ph.GA",
-      "journal_ref": "",
-      "doi": "",
-      "doi_url": "",
-      "url": "https://arxiv.org/abs/2610.33155",
-      "pdf_url": "https://arxiv.org/pdf/2610.33155",
-      "arxiv_id": "2610.33155",
-      "arxiv_url": "https://arxiv.org/abs/2610.33155",
-      "oa": true,
-      "type": "preprint",
-      "citations": 0,
-      "topics": [
-        "submm"
-      ],
-      "scores": {
-        "submm": 11.0
-      },
-      "matched": {
-        "submm": [
-          "alma",
-          "star formation",
-          "dust",
-          "galaxies",
-          "galaxy",
-          "observations"
         ]
       },
       "primary_topic": "submm"
@@ -39462,150 +39433,6 @@
       "primary_topic": "submm"
     },
     {
-      "id": "p_d56b0d3a8c9b",
-      "title": "Magnetic Field Geometry and Stability in Two Molecular Clouds toward the Galactic Center and Anticenter",
-      "abstract": "",
-      "summary": "",
-      "authors": [
-        "Bijita Barman",
-        "Himadri Sekhar Das"
-      ],
-      "published": "2026-10-22",
-      "first_seen": "2026-10-24",
-      "last_seen": "2026-10-28T09:25:28+08:00",
-      "sources": [
-        "OpenAlex"
-      ],
-      "venue": "OpenAlex",
-      "doi": "10.13140/rg.2.2.25662.24649",
-      "doi_url": "https://doi.org/10.13140/rg.2.2.25662.24649",
-      "url": "https://doi.org/10.13140/rg.2.2.25662.24649",
-      "pdf_url": "",
-      "openalex_id": "W7223247654",
-      "oa": true,
-      "type": "article",
-      "citations": 0,
-      "topics": [
-        "molecular"
-      ],
-      "scores": {
-        "molecular": 28.0
-      },
-      "matched": {
-        "molecular": [
-          "magnetic",
-          "magnetic field",
-          "molecular clouds"
-        ]
-      },
-      "primary_topic": "molecular"
-    },
-    {
-      "id": "p_5939d5872b04",
-      "title": "Distinguishing between the Strongest Millimeter Compact Emission and Maser and Outflow Activities in the G40.282-0.219 Massive Young Stellar Object Cluster",
-      "abstract": "We present Atacama Large Millimeter/submillimeter Array (ALMA) 1.3 mm continuum and molecular-line observations of the star-forming region G40.282-0.219. The continuum resolves the source, previously considered a single massive young stellar object (MYSO), into three compact cores within a common natal clump. Using 13 bright molecular transitions, we investigate gas kinematics, chemistry, and evolutionary differences among the cores. MM1 is the dominant continuum source. MM2, the second-brightest core, drives a powerful outflow; its SiO jet shows velocity offsets of ±25 km s -1 from the systemic velocity. SiO jet and wider-angle H 2 CO and CH 3 OH emission trace the outflow, whose alignment with the H 2 knot MHO 2463 suggests a preceding ejection from MM2. MM3 is weakest in continuum but appears to be the principal hot core, harboring Class II 6.7 GHz CH 3 OH masers and the richest molecular inventory, including complex organic molecules (CH 3 OH and CH 3 CN) and shock/dense-gas tracers (OCS, HC 3 N, H 2 CO, and SO). We find clear spatial decoupling between continuum brightness and chemical, outflow, and maser activity. MM1 appears chemically poor, whereas weaker MM2 harbors outflow activity, and the least-bright MM3 contains an MYSO, the highest dust temperature, and the greatest chemical complexity. These hot cores may represent an evolutionary sequence from youngest MM1 to most evolved MM3 within one fragmenting clump. We conclude that accretion luminosity, localized heating, and evolutionary stage, rather than 1.3 mm continuum flux, likely govern observable chemical richness in clustered high-mass star-forming regions.",
-      "summary": "We present Atacama Large Millimeter/submillimeter Array (ALMA) 1.3 mm continuum and molecular-line observations of the star-forming region G40.282-0.219. We conclude that accretion luminosity, localized heating, and evolutionary stage, rather than 1.3 mm continuum flux, likely govern observable chemical richness in clustered high-mass star-forming regions.",
-      "authors": [
-        "Antneh Gashaye Tegegne",
-        "Jarken Esimbek",
-        "Andrey M. Sobolev",
-        "Sergey Yu. Parfenov",
-        "Dmitry A. Ladeyschikov",
-        "Gang Wu",
-        "Sheng-Yuan Liu",
-        "Man-Nung Su",
-        "Jianjun Zhou",
-        "Dalei Li",
-        "Xindi Tang",
-        "Yuxin He",
-        "Toktarkhan Komesh",
-        "Dongdong Zhou",
-        "Yingxiu Ma",
-        "Kadirya Tursun",
-        "Dilda Berdikhan",
-        "Jinjin Xie",
-        "Qaynar Jandaolet",
-        "Nurzhan Shaimoldin",
-        "Abay Jengis"
-      ],
-      "published": "2026-10-22",
-      "first_seen": "2026-10-23",
-      "last_seen": "2026-10-28T09:25:28+08:00",
-      "sources": [
-        "OpenAlex"
-      ],
-      "venue": "The Astrophysical Journal",
-      "doi": "10.3847/1538-4357/aea6ad",
-      "doi_url": "https://doi.org/10.3847/1538-4357/aea6ad",
-      "url": "https://doi.org/10.3847/1538-4357/aea6ad",
-      "pdf_url": "",
-      "openalex_id": "W7223176699",
-      "oa": true,
-      "type": "article",
-      "citations": 0,
-      "topics": [
-        "submm"
-      ],
-      "scores": {
-        "submm": 13.0
-      },
-      "matched": {
-        "submm": [
-          "alma",
-          "dust",
-          "observations",
-          "submillimeter"
-        ]
-      },
-      "primary_topic": "submm"
-    },
-    {
-      "id": "p_ad11bb3ebfa4",
-      "title": "A hybrid ice hydrometeor retrieval algorithm for submillimeter-wave radiometers in support of the PolSIR and PMM missions",
-      "abstract": "This paper presents an ice hydrometeor retrieval algorithm for submillimeter-wave radiometers in support of the upcoming PolSIR (Polarized Submillimeter Ice Cloud Radiometer) and PMM (Precipitation Measuring Mission) satellite missions. The algorithm employs a hybrid Bayesian Monte Carlo Integration (BMCI) and Optimal Estimation Method (OEM) approach, which leverages the strengths of the BMCI method but extends the retrieval capability beyond the limitations of the a priori database when BMCI alone fails to identify enough database cases matching the observations. To address the highly non-Gaussian nature of the a priori statistics, a method using cumulative distribution functions (CDFs) and empirical orthogonal functions (EOFs) is applied to enable effective implementation of the OEM algorithm. With the CDFs/EOFs method, the OEM can maximize the posterior probability density function using the a priori constraint that is largely consistent with that used in the BMCI step, ensuring that the entire retrieval operates under a nearly uniform prior constraint. The algorithm is first applied to evaluate the PMM-C2OMODO (Convective Core Observations through MicrOwave Derivatives in the trOpics) radiometer using simulated observations. Retrieval accuracies for key microphysical parameters are presented. Also, the retrieval diagnostics, including the vertical resolution, Degrees of Freedom (DoF), and Shannon information content, are analyzed. The algorithm is further applied to real CoSSIR (Configurable Scanning Submillimeter-wave Instrument/Radiometer) observations during the IMPACTS (Investigation of Microphysics and Precipitation for Atlantic Coast-Threatening Snowstorms) campaign, and the results are evaluated against the collocated triple-frequency radar retrievals from CRS (Cloud Radar System) and HIWARP (High-altitude Imaging Wind & Rain Airborne Profiler) observations. Multiple ice particle habits are examined, and both layer-resolved and column-integrated mass and size parameters are evaluated. Both simulated experiments and real-observation retrievals demonstrate that the hybrid BMCI-OEM method is highly effective in reducing simulated and observed brightness temperature (TB) discrepancies. With an appropriate selection of ice cloud particle habits, the TB simulations closely reproduce the observations. Using the logarithmic difference as the quantitative metric, the CoSSIR-retrieved ice water content, layer-resolved particle diameter, ice water path, and column-averaged mean mass diameter with the hybrid BMCI-OEM algorithm differ from triple-frequency radar retrievals by 3.75, 0.82, 2.53, and 0.55 dB, respectively, representing reductions of 0.21, 0.02, 0.85, and 0.13 dB relative to BMCI-only retrievals. The hybrid Bayesian framework also demonstrates high extensibility to other remote-sensing observations. As more information becomes available through multi-sensor integration or the use of hyperspectral measurements, the hybrid Bayesian algorithm shows increasing potential to better constrain cloud microphysical properties.",
-      "summary": "This paper presents an ice hydrometeor retrieval algorithm for submillimeter-wave radiometers in support of the upcoming PolSIR (Polarized Submillimeter Ice Cloud Radiometer) and PMM (Precipitation Measuring Mission) satellite missions. As more information becomes available through multi-sensor integration or the use of hyperspectral measurements, the hybrid Bayesian algorithm shows increasing potential to better constrain cloud microphysical properties.",
-      "authors": [
-        "Yuli Liu",
-        "Jie Gong",
-        "Ian Stuart Adams",
-        "Rachael A. Kroodsma",
-        "Ruiyao Chen",
-        "Dong L. Wu",
-        "Ralf Bennartz",
-        "Scott A. Braun"
-      ],
-      "published": "2026-10-22",
-      "first_seen": "2026-10-23",
-      "last_seen": "2026-10-28T09:25:28+08:00",
-      "sources": [
-        "OpenAlex"
-      ],
-      "venue": "Atmospheric measurement techniques",
-      "doi": "10.5194/amt-19-6661-2026",
-      "doi_url": "https://doi.org/10.5194/amt-19-6661-2026",
-      "url": "https://doi.org/10.5194/amt-19-6661-2026",
-      "pdf_url": "",
-      "openalex_id": "W7151974708",
-      "oa": true,
-      "type": "article",
-      "citations": 1,
-      "topics": [
-        "submm"
-      ],
-      "scores": {
-        "submm": 30.0
-      },
-      "matched": {
-        "submm": [
-          "observation",
-          "observations",
-          "submillimeter",
-          "submillimeter wave"
-        ]
-      },
-      "primary_topic": "submm"
-    },
-    {
       "id": "p_3b94c464f2a6",
       "title": "The T-matrix method for modeling the optical properties of grains in exoplanetary atmospheres",
       "abstract": "Observations of exoplanetary atmospheres have revealed a rather complex co-existence between the gaseous and condensed phases, ranging from atmospheres apparently covered in clouds to clear ones, across a myriad of intermediate regimes. The interaction between solids and stellar radiation is of fundamental importance when forward or retrieval models are compared to observations. The simplest approach is to assume spherical particles, whose scattering and absorption properties are readily computed with Mie theory. More advanced computational methods, however, can also treat non-spherical condensates. Among these, the transition matrix approach has proven to provide a rigorous and efficient calculation of the extinction by non-spherical particles over a broad range of sizes and refractive indices. We here focus on the absorption and scattering cross sections of forsterite, spinel and silicon monoxide from the near to the far infrared range for particles of different sizes, with shapes ranging from compact ensembles of spheres to porous aggregates. We find that, depending on the size and the configuration chosen, the differences in extinction can be as high as a factor of 2-3, with structured grains being more efficient absorbers in the near infrared for sizes greater than 1 $\\mu$m. In a fiducial transmission spectrum we show that in the $\\lambda = 1-5\\,\\mu$m range the amount of spherical material needed to match the contribution of the structured grains can be a factor 2 higher. Such calculations, available for the community through a Zenodo repository, prove to be useful for interpreting recent and future observations of exoplanetary atmospheres.",
@@ -39789,50 +39616,6 @@
           "far infrared",
           "far-infrared",
           "galaxies"
-        ]
-      },
-      "primary_topic": "submm"
-    },
-    {
-      "id": "p_e647b2901a98",
-      "title": "Extending the M33 Extinction Map with Radio and Far-Infrared Gas Observations",
-      "abstract": "As the third-largest galaxy in the Local Group, M33 requires high-precision, wide-area extinction maps to recover the intrinsic luminosity and enable accurate studies, yet the available maps remain limited in coverage. In this work, we extend the stellar-based extinction map within the Panchromatic Hubble Andromeda Treasury: Triangulum Extended Region (PHATTER) footprint to the outer disk by calibrating empirical $A_V$-H\\,\\textsc{i} and $A_V$-total hydrogen relations in the PHATTER overlap region. Within the PHATTER footprint, we retain the stellar-based map at 6$^{\\prime\\prime}$ resolution, and outside the area covered by the stellar-based extinction map we produce an extended map at $\\approx 12^{\\prime\\prime}$ resolution. The resulting map preserves a continuous morphology across the PHATTER boundary and reveals clear spiral-arm and interarm contrast and patchy dust substructures across a broader area. The median and maximum extinction values, $\\mathrm{median}(A_V)\\approx 0.91$ mag and $A_{V,\\mathrm{max}} \\approx 2.62$ mag, are consistent with the high-extinction range reported by previous M33 studies, while naturally reflecting differences in tracers and spatial coverage. The extinction map provides a practical, publicly available dataset for galaxy-wide extinction correction and for further studies in M33.",
-      "summary": "As the third-largest galaxy in the Local Group, M33 requires high-precision, wide-area extinction maps to recover the intrinsic luminosity and enable accurate studies, yet the available maps remain limited in coverage. The resulting map preserves a continuous morphology across the PHATTER boundary and reveals clear spiral-arm and interarm contrast and patchy dust substructures across a broader area.",
-      "authors": [
-        "Yuxi Wang"
-      ],
-      "published": "2026-10-19",
-      "first_seen": "2026-10-20",
-      "last_seen": "2026-10-28T09:25:28+08:00",
-      "sources": [
-        "arXiv",
-        "OpenAlex"
-      ],
-      "venue": "Universe",
-      "journal_ref": "",
-      "doi": "10.3390/universe12110316",
-      "doi_url": "https://doi.org/10.3390/universe12110316",
-      "url": "https://doi.org/10.3390/universe12110316",
-      "pdf_url": "https://arxiv.org/pdf/2610.26571",
-      "arxiv_id": "2610.26571",
-      "arxiv_url": "https://arxiv.org/abs/2610.26571",
-      "openalex_id": "W7223047774",
-      "oa": true,
-      "type": "article",
-      "citations": 0,
-      "topics": [
-        "submm"
-      ],
-      "scores": {
-        "submm": 24.0
-      },
-      "matched": {
-        "submm": [
-          "dust",
-          "far infrared",
-          "far-infrared",
-          "galaxy",
-          "observations"
         ]
       },
       "primary_topic": "submm"

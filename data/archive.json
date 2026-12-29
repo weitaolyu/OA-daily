@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T10:10:57+08:00",
-    "generated_label": "2026-12-28 10:10",
-    "today": "2026-12-28",
+    "generated_at": "2026-12-29T12:13:53+08:00",
+    "generated_label": "2026-12-29 12:13",
+    "today": "2026-12-29",
     "timezone_label": "UTC+8",
     "lookback_days": 7,
     "archive_days": 60,
-    "paper_count": 802,
-    "new_count": 2,
-    "digest_url": "digests/2026-12-28.md",
+    "paper_count": 808,
+    "new_count": 7,
+    "digest_url": "digests/2026-12-29.md",
     "archive_url": "digests/index.md"
   },
   "topics": [
@@ -79,6 +79,176 @@
   ],
   "papers": [
     {
+      "id": "p_f21a8fb7f28b",
+      "title": "Three Prior Predictions on the Grading Criteria of Superconducting Materials: BK-borophene, Stanene, and χ3 Borophene",
+      "abstract": "",
+      "summary": "",
+      "authors": [
+        "wangchao"
+      ],
+      "published": "2026-12-27",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29T12:13:53+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.25678913",
+      "doi_url": "https://doi.org/10.5281/zenodo.25678913",
+      "url": "https://doi.org/10.5281/zenodo.25678913",
+      "pdf_url": "",
+      "openalex_id": "W7254851570",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 14.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "materials",
+          "superconducting"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_de87ea29b7e9",
+      "title": "Flexible micro-prism structured PET surfaces for Brewster-angle reflection suppression via impedance-matched overcoating",
+      "abstract": "This work introduces a polarimetrically grounded Brewster-angle characterization methodology to evaluate specular reflection suppression in flexible polyethylene terephthalate (PET) micro-prism arrays. Using angle-resolved p -polarized reflectance measurements, reflection suppression behavior is systematically evaluated across twelve configurations varying in substrate thickness, prism base width, and optical resin overcoating. We implement a dual-metric diagnostic framework comprising a peak-based Brewster Reflection Suppression Index (CI B) and an Integrated Angular-Band Index (CI Band) to evaluate both local resonance nulls and operational angular acceptance. Resin encapsulation fundamentally restores optical impedance matching across the micro-patterned boundary, driving specular reflection suppression to a distinct geometric optimum in the 1.0 mm thick PET substrate with 250 μm micro-prisms (CI B ≈ 80.7%). Angle-resolved p-polarized specular reflectance measurements indicate that resin overcoating reduces specular reflection relative to the uncoated arrays and is consistent with index-matched phase redirection, while transmitted and off-axis polarization states were not directly measured in this study. Structural metrology via 3D optical profilometry and cross-sectional SEM validates high-fidelity pattern replication and void-free planarization. Beyond fundamental optics, this transferable platform holds direct relevance for glare reduction in flexible displays, low-signature optical surfaces, and polarimetric sensing applications.",
+      "summary": "This work introduces a polarimetrically grounded Brewster-angle characterization methodology to evaluate specular reflection suppression in flexible polyethylene terephthalate (PET) micro-prism arrays. Using angle-resolved p -polarized reflectance measurements, reflection suppression behavior is systematically evaluated across twelve configurations varying in substrate thickness, prism base width, and optical resin overcoating.",
+      "authors": [
+        "M.S. Khan",
+        "Salwan al-Ani",
+        "Muhammad Miqdad Khan",
+        "Hira Lodhi",
+        "Umar Amjad",
+        "Elsadig Mahdi Ahmed",
+        "R.A. Shakoor"
+      ],
+      "published": "2026-12-27",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29T12:13:53+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Optics & Laser Technology",
+      "doi": "10.1016/j.optlastec.2026.117572",
+      "doi_url": "https://doi.org/10.1016/j.optlastec.2026.117572",
+      "url": "https://doi.org/10.1016/j.optlastec.2026.117572",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0030399226029233/pdf",
+      "openalex_id": "W7214723068",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "polarimetry",
+        "submm_optics"
+      ],
+      "scores": {
+        "polarimetry": 8.0,
+        "submm_optics": 10.0
+      },
+      "matched": {
+        "polarimetry": [
+          "250 μm",
+          "polarimetric"
+        ],
+        "submm_optics": [
+          "250 μm",
+          "optics"
+        ]
+      },
+      "primary_topic": "submm_optics"
+    },
+    {
+      "id": "p_5dbe84de74b0",
+      "title": "Design, Mission Architecture, and Simulation of a Space-Based Cryogenic Optomechanical Quantum Sensor for Ultra-Light Dark Matter Detection",
+      "abstract": "This technical research whitepaper details a space-borne quantum sensor architecture optimized to detect ultra-light dark matter particles via resonant optomechanical displacement. The proposed system integrates a high-Q single-crystal silicon nitride nanomembrane embedded inside a superconducting niobium-titanium microwave cavity coupled with a single-photon counting readout, maintained at 1.5 K using a closed-cycle pulse tube cryocooler. Achieving sub-attometer sensitivity (10^-19 m/√Hz) within a compact 46.5 kg mass envelope and 112 W power budget, the study also includes orbital transfer mission simulations, material specifications, and cosmic ray mitigation strategies for deep space conditions.",
+      "summary": "This technical research whitepaper details a space-borne quantum sensor architecture optimized to detect ultra-light dark matter particles via resonant optomechanical displacement. Achieving sub-attometer sensitivity (10^-19 m/√Hz) within a compact 46.5 kg mass envelope and 112 W power budget, the study also includes orbital transfer mission simulations, material specifications, and cosmic ray mitigation strategies for deep space conditions.",
+      "authors": [
+        "Indu M B"
+      ],
+      "published": "2026-12-27",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29T12:13:53+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.25683970",
+      "doi_url": "https://doi.org/10.5281/zenodo.25683970",
+      "url": "https://doi.org/10.5281/zenodo.25683970",
+      "pdf_url": "",
+      "openalex_id": "W7254840503",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 19.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "crystal",
+          "material",
+          "niobium",
+          "superconducting",
+          "titanium"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_6a2681a57225",
+      "title": "Correlated electronic structure and high-temperature $d$-wave pairing in pressurized infinite-layer LaNiO$_2$ single crystals",
+      "abstract": "The resistive onset temperature for superconductivity in bulk LaNiO$_2$ single crystals reaches 96~K at 56.9~GPa, a record for infinite-layer nickelates. The onset temperature shows no sign of saturation. To investigate how pressure promotes pairing at fixed stoichiometry, we construct a pressure-dependent single-band Hubbard model using Wannier functions and the constrained random phase approximation (cRPA). From 0 to 45.5~GPa, self-doping more than doubles the hole density in the Ni $d_{x^2-y^2}$ band while $U/t$ decreases from 6.80 to 5.43. Dynamical mean-field theory (DMFT) reveals intermediate correlations, a sizable quasiparticle weight, and a fluctuating local moment. The fluctuation-exchange approximation (FLEX) predicts a G-type antiferromagnetic instability at ambient pressure. At 29.8~GPa, antiferromagnetic fluctuations are much stronger at $q_z=π/c$ than at $q_z=0$. Scattering near $(π/a,π/a,π/c)$ connects regions of opposite gap sign on different $k_z$ planes. The leading $d_{x^2-y^2}$ pairing eigenvalue approaches unity near 100~K. These results identify a three-dimensional magnetic scattering channel that favors pairing in pressurized bulk LaNiO$_2$.",
+      "summary": "The resistive onset temperature for superconductivity in bulk LaNiO$_2$ single crystals reaches 96~K at 56.9~GPa, a record for infinite-layer nickelates. These results identify a three-dimensional magnetic scattering channel that favors pairing in pressurized bulk LaNiO$_2$.",
+      "authors": [
+        "Zhongshan Yang",
+        "Weiyi Guo",
+        "Yichen Hua",
+        "Wei-Qiang Chen",
+        "Changming Yue"
+      ],
+      "published": "2026-12-26",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29T12:13:53+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · cond-mat.str-el",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2612.42948v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.42948v1",
+      "arxiv_id": "2612.42948",
+      "arxiv_url": "https://arxiv.org/abs/2612.42948v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 15.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "crystals",
+          "quasiparticle",
+          "superconductivity"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
       "id": "p_6a0cbf26d01f",
       "title": "Organic Superconductor κ-(BEDT-TTF) 2 Cu(NCS) 2 is a Homochiral Ferroelectric Crystal",
       "abstract": "The coexistence of ferroelectricity and superconductivity within a single-phase material remains a longstanding challenge in condensed matter physics. To date, such coexistence has been realized only in a few inorganic systems, including two-dimensional bilayers and ferroelectric-superconducting superlattices, where ferroelectricity originates from interfacial or composite effects rather than from an intrinsic bulk crystal structure. Consequently, bulk superconductors exhibiting intrinsic long-range ferroelectric order have not yet been reported. Here, we report an organic superconductor, κ-(BEDT-TTF) 2 Cu(NCS) 2, crystallizing in the chiral polar space group P2 1, which provides a structural basis for intrinsic ferroelectricity. Robust room-temperature ferroelectricity and piezoelectricity are observed in this polar single crystal, with ferroelectric polarization primarily originating from the polar [Cu(NCS) 2] -sublattice and a calculated spontaneous polarization of ~1 μC cm -2. Chirality is confirmed by crystal packing analysis and circular dichroism spectroscopy. Superconducting measurements reveal type-II superconductivity with a transition temperature of ~10 K. This work establishes",
@@ -102,7 +272,7 @@
       ],
       "published": "2026-12-26",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -133,6 +303,98 @@
         ]
       },
       "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_0361cc9ee9d1",
+      "title": "Quantum Noise Spectroscopy of Activated Dynamics",
+      "abstract": "Thermally activated Arrhenius dynamics of metastable many-body states is ubiquitous in nature. However, a quantitative extraction of the associated activation energy barriers remains a significant challenge. We show that decoherence noise spectroscopy by defect spin-qubits can detect and characterize activated dynamics in a proximate material. Focusing on vortex dynamics in thin-film superconductors with disorder, we develop a theoretical framework to extract the barrier energy scale from the measured decoherence rate. We utilize this framework to extract typical vortex pinning potentials from decoherence data of nitrogen-vacancy (NV) centers near a high-$T_c$ cuprate and a conventional superconductor NbSe$_2$. Our results establish decoherence noise spectroscopy as a powerful probe of thermally activated dynamics and energy barriers in disordered quantum materials.",
+      "summary": "Thermally activated Arrhenius dynamics of metastable many-body states is ubiquitous in nature. We show that decoherence noise spectroscopy by defect spin-qubits can detect and characterize activated dynamics in a proximate material.",
+      "authors": [
+        "Jiajie Cheng",
+        "Zhongyuan Liu",
+        "Chunhao Bao",
+        "Chong Zu",
+        "Shubhayu Chatterjee"
+      ],
+      "published": "2026-12-25",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29T12:13:53+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · cond-mat.supr-con",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2612.42343v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.42343v1",
+      "arxiv_id": "2612.42343",
+      "arxiv_url": "https://arxiv.org/abs/2612.42343v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 23.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "thin film",
+          "film",
+          "material",
+          "materials",
+          "superconductor",
+          "superconductors"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_5d46a06c209a",
+      "title": "Phonon-enhanced dynamic electro-optic response in ferroelectric membranes",
+      "abstract": "Dynamic electro-optic (EO) response, where an a.c. electric field is utilized to tune optical refractive index, underpins the application of a wide range of high-speed photonic and quantum devices. Although the d.c. EO responses of ferroelectrics have been investigated by both atomistic and continuum methods, theoretical and computational studies on the dynamic EO responses have remained scarce. Based on the thermodynamic theory of optical properties, we develop an analytical model to predict the dynamic EO tensor, dielectric loss, and quality factor of ferroelectric membranes over a broad range of modulation electric field frequency, varying from quasi d.c. to a few terahertz. Our calculations demonstrate orders-of-magnitude enhancement in the dynamic EO responses of nanometer-thick BaTiO3 and LiNbO3 membranes in the millimeter-wave regime, enabled by cavity-enhanced resonant piezoelectric coupling between acoustic phonons and polarization. This strategy of phonon-enhanced dynamic EO response and corresponding materials design rules can be extended to enhance dynamic piezoelectric, elastooptic, and nonlinear optical properties of ferroelectric materials.",
+      "summary": "Dynamic electro-optic (EO) response, where an a.c. electric field is utilized to tune optical refractive index, underpins the application of a wide range of high-speed photonic and quantum devices. Our calculations demonstrate orders-of-magnitude enhancement in the dynamic EO responses of nanometer-thick BaTiO3 and LiNbO3 membranes in the millimeter-wave regime, enabled by cavity-enhanced resonant piezoelectric coupling between acoustic phonons and…",
+      "authors": [
+        "Yujie Zhu",
+        "Jiaxuan Wu",
+        "Aiden Ross",
+        "Venkatraman Gopalan",
+        "Long-Qing Chen",
+        "Jia-Mian Hu"
+      ],
+      "published": "2026-12-25",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29T12:13:53+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · cond-mat.mtrl-sci",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2612.42212v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.42212v1",
+      "arxiv_id": "2612.42212",
+      "arxiv_url": "https://arxiv.org/abs/2612.42212v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "submm_optics"
+      ],
+      "scores": {
+        "submm_optics": 12.0
+      },
+      "matched": {
+        "submm_optics": [
+          "millimeter",
+          "optical properties",
+          "terahertz"
+        ]
+      },
+      "primary_topic": "submm_optics"
     },
     {
       "id": "p_69798dd6f0b7",
@@ -191,7 +453,7 @@
       ],
       "published": "2026-12-25",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -232,7 +494,7 @@
       ],
       "published": "2026-12-25",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -353,6 +615,49 @@
       "primary_topic": "telescope_design"
     },
     {
+      "id": "p_3bc4dd622aa5",
+      "title": "RUBIES-EGS-9809 revisited: Radio, submillimetre and x-ray constraints on a dust-obscured quasar at z = 5.7",
+      "abstract": "RUBIES-EGS-9809 is a dust-obscured broad-line AGN at $z=5.70$ that has been interpreted as a quenching candidate. We re-examine it with previously unused archival data. Its SCUBA-2 counterpart has $S_{850}=2.30\\pm0.26$ mJy, about five times the value adopted previously; if the dust is heated by stars, the star-formation rate is $\\approx$300-1000 M$_\\odot$ yr$^{-1}$. Narrow H$α$ in an archival NIRCam slitless spectrum, fitted jointly with G395M H$β$, limits star formation seen through $A_V\\leq4.1$ mag to $<270$ M$_\\odot$ yr$^{-1}$, or to $\\lesssim830$ M$_\\odot$ yr$^{-1}$ for wider extractions or other broad-line profiles. A LOFAR 144-MHz counterpart gives a 144 MHz-1.4 GHz spectral index of $-0.6$ to $-0.8$, and the radio luminosity is 2.4-56 times the nominal star-formation expectation. Spitzer photometry with JWST priors gives $223\\pm5$ $μ$Jy at 24 $μ$m, i.e. $νL_ν$(3.5 $μ$m) $\\approx10^{46}$ erg s$^{-1}$ from hot dust. After correction for the fitted absorption, its faint Chandra counterpart is about five times weaker than expected from its mid-infrared and bolometric luminosities, as for Compton-thick obscuration, although the deficit is below $2σ$. The slitless spectrum independently recovers the H$α$ complex but not the broad-line width, so the black-hole mass remains uncertain by about 1 dex. The higher far-infrared luminosity is consistent with vigorous obscured star formation if stars dominate the dust heating, which would weaken the case for quenching.",
+      "summary": "RUBIES-EGS-9809 is a dust-obscured broad-line AGN at $z=5.70$ that has been interpreted as a quenching candidate. Its SCUBA-2 counterpart has $S_{850}=2.30\\pm0.26$ mJy, about five times the value adopted previously; if the dust is heated by stars, the star-formation rate is $\\approx$300-1000 M$_\\odot$ yr$^{-1}$.",
+      "authors": [
+        "Subrata Ashe"
+      ],
+      "published": "2026-12-24",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29T12:13:53+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · astro-ph.GA",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2612.41487v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.41487v1",
+      "arxiv_id": "2612.41487",
+      "arxiv_url": "https://arxiv.org/abs/2612.41487v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "submm"
+      ],
+      "scores": {
+        "submm": 35.0
+      },
+      "matched": {
+        "submm": [
+          "scuba-2",
+          "submillimetre",
+          "far infrared",
+          "far-infrared",
+          "star formation",
+          "dust"
+        ]
+      },
+      "primary_topic": "submm"
+    },
+    {
       "id": "p_46d239c28acf",
       "title": "A compact frequency-reconfigurable antenna for sub-6 GHz and mmWave dual-band operation in UAV platforms",
       "abstract": "This paper presents a compact frequency-reconfigurable patch antenna for unmanned aerial vehicle (UAV) platforms, achieving operation across sub-6 GHz and millimeter-wave (mmWave) frequency bands. Frequency reconfiguration between 5.36 GHz (simulated; 5.08 GHz measured) and 60 GHz is achieved using a single PIN diode, providing a frequency transition ratio of 11.2:1 (simulated) and 11.8:1 (measured) while minimizing hardware complexity. The proposed antenna is initially characterized in free space and subsequently integrated onto a physical UAV platform to investigate the impact of airframe interaction on antenna performance. The standalone antenna achieves realized gains of 3.95 dBi and 8.45 dBi at 5.08 GHz and 60 GHz, respectively. Following UAV integration, the measured realized gains are improved to 6.10 dBi at sub-6 GHz and maintained at 7.60 dBi at mmWave frequencies. Surface current analysis indicates frequency-dependent antenna-airframe interaction, where the UAV structure contributes reflector-like effects at lower frequencies while introducing scattering effects at mmWave frequencies. The proposed antenna provides a compact reconfigurable solution that exploits the complementary advantages of sub-6 GHz and mmWave bands, combining the wider coverage of the sub-6 GHz band with the larger available bandwidth of the mmWave band for future UAV applications.",
@@ -366,7 +671,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -387,11 +692,11 @@
       },
       "matched": {
         "telescope_design": [
-          "reflector",
           "antenna",
           "millimeter",
           "mmwave",
-          "performance"
+          "performance",
+          "reflector"
         ]
       },
       "primary_topic": "telescope_design"
@@ -406,7 +711,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -448,7 +753,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -489,7 +794,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -531,7 +836,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -539,7 +844,7 @@
       "doi": "10.3847/1538-4357/aec013",
       "doi_url": "https://doi.org/10.3847/1538-4357/aec013",
       "url": "https://doi.org/10.3847/1538-4357/aec013",
-      "pdf_url": "",
+      "pdf_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aec013/pdf",
       "openalex_id": "W7226034645",
       "oa": true,
       "type": "article",
@@ -574,7 +879,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -631,7 +936,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "arXiv"
       ],
@@ -686,7 +991,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -729,7 +1034,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -785,7 +1090,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -793,7 +1098,7 @@
       "doi": "10.1021/acsnano.6c16426",
       "doi_url": "https://doi.org/10.1021/acsnano.6c16426",
       "url": "https://doi.org/10.1021/acsnano.6c16426",
-      "pdf_url": "",
+      "pdf_url": "https://pubs.acs.org/ancac3/article-pdf/doi/10.1021/acsnano.6c16426/69612887/acsnano.6c16426.pdf",
       "openalex_id": "W7254266652",
       "oa": true,
       "type": "article",
@@ -852,7 +1157,7 @@
       ],
       "published": "2026-12-24",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -903,7 +1208,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "arXiv"
       ],
@@ -969,7 +1274,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1008,7 +1313,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1086,7 +1391,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1131,7 +1436,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1180,7 +1485,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1231,7 +1536,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1272,7 +1577,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1315,7 +1620,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1360,7 +1665,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1415,7 +1720,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1459,7 +1764,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1517,7 +1822,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1569,7 +1874,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1617,7 +1922,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1661,7 +1966,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1706,7 +2011,7 @@
       ],
       "published": "2026-12-23",
       "first_seen": "2026-12-26",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "arXiv"
       ],
@@ -3571,7 +3876,7 @@
       ],
       "published": "2026-12-21",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -11378,7 +11683,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -12645,7 +12950,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -20001,7 +20306,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -35189,7 +35494,7 @@
       ],
       "published": "2026-11-10",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-28T10:10:57+08:00",
+      "last_seen": "2026-12-29T12:13:53+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -39240,62 +39545,6 @@
           "dust",
           "observations",
           "protoplanetary"
-        ]
-      },
-      "primary_topic": "submm"
-    },
-    {
-      "id": "p_7b7c468b7dbd",
-      "title": "Dust-seeding Molecules in a Massive Protostar-Detection of TiO in Orion Source I",
-      "abstract": "We report the first detection of TiO in star-forming regions based on Atacama Large Millimeter/submillimeter Array observations of Orion Source I, a well-characterized massive protostar. Multiple rotational transitions are identified, with emission spatially resolved within ∼50 au, showing a compact distribution with a velocity structure consistent with the base of a rotating outflow. The spatial and velocity distributions of TiO are consistent with those of AlO, with both species being key dust-seeding refractory molecules. The column density of TiO is derived to be (3.0 ± 0.4) × 10 15 cm -2, corresponding to X TiO/SiO ∼ 12.8 ± 1.7 × 10 -3, higher than the CI chondrite X Ti/Si value and indicative of efficient dust-to-gas conversion near the protostar. The detection of TiO, a key dust-seeding species, offers important constraints on refractory chemistry and the formation environments of primitive minerals, linking astrochemical processes in protostellar systems to the earliest stages of solar system material formation.",
-      "summary": "We report the first detection of TiO in star-forming regions based on Atacama Large Millimeter/submillimeter Array observations of Orion Source I, a well-characterized massive protostar. The detection of TiO, a key dust-seeding species, offers important constraints on refractory chemistry and the formation environments of primitive minerals, linking astrochemical processes in protostellar systems to the earliest stages of solar system material formation.",
-      "authors": [
-        "Ziwei E. Zhang",
-        "Nami Sakai",
-        "Marcelino Agundez",
-        "L. Podio",
-        "C. Codella",
-        "Tomoya Hirota",
-        "Adam Ginsburg",
-        "Brett A. McGuire",
-        "Nadia M. Murillo",
-        "Yuki Okoda",
-        "Yoko Oya",
-        "G. Sabatini",
-        "Aki Takigawa",
-        "Kei E. I. Tanaka",
-        "Yichen Zhang",
-        "Qiuyi Luo",
-        "Yu Cheng",
-        "Izaskun Jiménez-Serra",
-        "Shogo Tachibana"
-      ],
-      "published": "2026-10-23",
-      "first_seen": "2026-10-25",
-      "last_seen": "2026-10-29T09:49:46+08:00",
-      "sources": [
-        "OpenAlex"
-      ],
-      "venue": "The Astrophysical Journal Letters",
-      "doi": "10.3847/2041-8213/aeacbe",
-      "doi_url": "https://doi.org/10.3847/2041-8213/aeacbe",
-      "url": "https://doi.org/10.3847/2041-8213/aeacbe",
-      "pdf_url": "https://iopscience.iop.org/article/10.3847/2041-8213/aeacbe/pdf",
-      "openalex_id": "W7172437579",
-      "oa": true,
-      "type": "article",
-      "citations": 0,
-      "topics": [
-        "submm"
-      ],
-      "scores": {
-        "submm": 10.0
-      },
-      "matched": {
-        "submm": [
-          "dust",
-          "observations",
-          "submillimeter"
         ]
       },
       "primary_topic": "submm"

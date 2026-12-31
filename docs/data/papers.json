@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T10:43:42+08:00",
-    "generated_label": "2026-12-30 10:43",
-    "today": "2026-12-30",
+    "generated_at": "2026-12-31T10:46:29+08:00",
+    "generated_label": "2026-12-31 10:46",
+    "today": "2026-12-31",
     "timezone_label": "UTC+8",
     "lookback_days": 7,
     "archive_days": 60,
-    "paper_count": 826,
-    "new_count": 18,
-    "digest_url": "digests/2026-12-30.md",
+    "paper_count": 830,
+    "new_count": 7,
+    "digest_url": "digests/2026-12-31.md",
     "archive_url": "digests/index.md"
   },
   "topics": [
@@ -78,6 +78,367 @@
     }
   ],
   "papers": [
+    {
+      "id": "p_1964941f4d7c",
+      "title": "Three-dimensional integration of a hybrid-circuit-quantum-electrodynamics quantum dot device for fast gate-based charge dispersive readout and coherent spin-photon coupling",
+      "abstract": "Hybrid circuit quantum electrodynamics (cQED) aims at coupling various quantum degrees of freedom, among which are spin and charge degrees of freedom in gate defined quantum dots, phonons or magnons... with quantized electromagnetic fields in superconducting microwave cavities to investigate fundamental physics questions or for quantum computation and simulation. However, low microwave losses, key for many hybrid cQED experiments, are challenging to achieve given the often exotic and/or complex material stacks (e.g. semiconducting material, ferromagnets, or piezoelectric materials) required to host the various quantum degrees of freedom. In this work, we present a 3D-integration process to overcome this challenge for semi-industrial silicon MOS spin qubits. The process is based on dense indium bump interconnects at a pitch of 10 μm and superconducting thin films of Niobium Nitride (NbN). First, we report on DC and RF interconnect properties that demonstrate a high galvanic interconnection yield and internal quality factors above 10^5 in the single photon regime for NbN resonators interrupted by a single indium bump interconnect. Eventually, we fabricate a 3D-integrated hybrid circuit quantum electrodynamics (cQED) device based on a semi-industrial MOS hole double quantum dot and a high impedance NbN resonator. For this device, we report a cavity internal quality factor above 10^4 and demonstrate record sensitivity for gate-based dispersive readout of the charge degree of freedom with an SNR of 100 in 300 ns. Finally, we demonstrate strong spin-photon coupling of gs/2π = 75 MHz, which highlights the viability of 3D-integration for quantum dot based hybrid spin cQED and opens to high-fidelity spin readout and microwave photon-based remote spin qubit entanglement.",
+      "summary": "Hybrid circuit quantum electrodynamics (cQED) aims at coupling various quantum degrees of freedom, among which are spin and charge degrees of freedom in gate defined quantum dots, phonons or magnons... with quantized electromagnetic fields in superconducting microwave cavities to investigate fundamental physics questions or for quantum computation and simulation. First, we report on DC and RF interconnect properties that demonstrate a high galvanic…",
+      "authors": [
+        "Sebastien Granel",
+        "Frédéric Gustavo",
+        "Jean-Luc Thomassin",
+        "Heimanu Niebojewski",
+        "Benoît Bertrand",
+        "Frédéric Berger",
+        "Alain Gueugnot",
+        "Chafik Mhamdi",
+        "Étienne Dumur",
+        "Romain Maurand",
+        "Simon Zihlmann"
+      ],
+      "published": "2026-12-29",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31T10:46:29+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Physical Review Applied",
+      "doi": "10.1103/4bhn-q6sj",
+      "doi_url": "https://doi.org/10.1103/4bhn-q6sj",
+      "url": "https://arxiv.org/abs/2604.25871",
+      "pdf_url": "https://arxiv.org/pdf/2604.25871",
+      "openalex_id": "W7158350426",
+      "oa": true,
+      "type": "article",
+      "citations": 2,
+      "topics": [
+        "resonators",
+        "superconducting_materials"
+      ],
+      "scores": {
+        "resonators": 27.0,
+        "superconducting_materials": 35.0
+      },
+      "matched": {
+        "resonators": [
+          "cavities",
+          "cavity",
+          "microwave",
+          "quality factor",
+          "resonator",
+          "resonators",
+          "rf",
+          "superconducting"
+        ],
+        "superconducting_materials": [
+          "films",
+          "material",
+          "materials",
+          "nbn",
+          "niobium",
+          "niobium nitride",
+          "superconducting",
+          "thin films"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_4e067137f5f6",
+      "title": "Radio and Far-Infrared Properties of Two Green Pea Galaxies: qIR in Local Analogues of High-z Star-Forming Galaxies",
+      "abstract": "Green pea galaxies (GPs) are among the closest analogues of the compact star-forming galaxies that reionized the Universe, yet their radio continuum properties remain poorly characterized. Existing studies report a stacked radio deficit and a general radio suppression, but rely on indirect star-formation calibrations and lack a detailed radio spectral decomposition leading to a gap in the physical mechanisms driving this deficit. We present a well-sampled ($0.15-10$~GHz) radio spectral energy distribution (rc-SED) of the bright GP J0749+33 ($z=0.273$), built from new uGMRT Band-3 ($0.40$~GHz) and Band-5 ($1.25$~GHz) imaging together with LOFAR, legacy GMRT, VLASS, and archival VLA C- and X-band observations. A Bayesian thermal/non-thermal decomposition shows the rc-SED is well described by a single synchrotron power law with a canonical index, $\\alpha_\\mathrm{nth} = -0.77^{+0.05}_{-0.08}$, and a low thermal fraction ($\\lesssim 25\\%$ at $1$~GHz; $3\\sigma$). We derive an equipartition magnetic field of $\\sim60~\\mu$G, an order of magnitude above the Milky Way, and a radio-based star-formation rate (SFR $\\sim100~M_\\odot\\,\\mathrm{yr^{-1}}$) nearly twice the optical--UV value, indicating that the dust-free radio recovers obscured star formation. Combining the decomposed radio luminosity with a directly measured far-infrared luminosity yields $q_\\mathrm{TIR} \\approx 2.6$, the first direct far-infrared--radio correlation measurement for a green pea, placing J0749+33 on the local correlation and ruling out both an AGN-powered radio excess and large radio deficit. A second GP, J0926+44, is also star-formation-powered, its flatter spectrum consistent with either a flat synchrotron slope or low-frequency free-free absorption. Our study suggests that in local analogues of reionization-era galaxies with moderate to high-SFR the radio luminosity remains a reliable dust-free SFR tracer.",
+      "summary": "Green pea galaxies (GPs) are among the closest analogues of the compact star-forming galaxies that reionized the Universe, yet their radio continuum properties remain poorly characterized. We present a well-sampled ($0.15-10$~GHz) radio spectral energy distribution (rc-SED) of the bright GP J0749+33 ($z=0.273$), built from new uGMRT Band-3 ($0.40$~GHz) and Band-5 ($1.25$~GHz) imaging together with LOFAR, legacy GMRT, VLASS, and archival VLA C- and X-band…",
+      "authors": [
+        "Omkar Bait",
+        "Biny Sebastian",
+        "Eric J. Murphy",
+        "Brian Mason"
+      ],
+      "published": "2026-12-29",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31T10:46:29+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · astro-ph.GA",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2612.46976v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46976v1",
+      "arxiv_id": "2612.46976",
+      "arxiv_url": "https://arxiv.org/abs/2612.46976v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "submm"
+      ],
+      "scores": {
+        "submm": 26.0
+      },
+      "matched": {
+        "submm": [
+          "dust",
+          "far infrared",
+          "far-infrared",
+          "galaxies",
+          "observations",
+          "star formation"
+        ]
+      },
+      "primary_topic": "submm"
+    },
+    {
+      "id": "p_83fa30058735",
+      "title": "Low Loss Superconducting Resonators Enabled by Aluminum Microstructural Engineering and Dielectric Trimming",
+      "abstract": "Material losses in superconducting circuits fundamentally limit qubit coherence times and resonator quality factors. Most research efforts focus on mitigating losses at circuit interfaces, including metal-substrate, substrate-air, and metal-air interfaces. However, the correlation between two-level-system (TLS) and non-TLS losses with the intrinsic properties of the superconducting metal and the dielectric edge smoothness is not well studied. In this work, we link the aluminum film properties to non-TLS losses and the dielectric trimming profile and roughness to TLS loss; both loss mechanisms are subsequently mitigated. To reduce metal-related losses, we engineer the aluminum microstructure by heating during deposition, which increases the grain size, develops a (110) texture, and lowers the defect density. Beyond mitigating metal losses, we introduce a two-step etching technique, Tropic etching, to suppress dielectric TLS loss by producing a smoother silicon surface. These results lay out the fabrication pathway for aluminum resonators with lower loss, demonstrating a 30-fold improvement in the median internal quality factor, from to, with individual resonators reaching. Since aluminum is the basis for most high-coherence Josephson junctions and dielectric edges are inherent to all common device geometries, the improvements in aluminum microstructure and edge profiling, presented here, offer a practical route toward lower-loss, higher-coherence superconducting quantum devices.",
+      "summary": "Material losses in superconducting circuits fundamentally limit qubit coherence times and resonator quality factors. These results lay out the fabrication pathway for aluminum resonators with lower loss, demonstrating a 30-fold improvement in the median internal quality factor, from to, with individual resonators reaching.",
+      "authors": [
+        "Mahmoud Almansouri",
+        "Igor Getmanov",
+        "Umar T. Alhuwaymel",
+        "Ibraheem AlYousef",
+        "Albaraa Shafi",
+        "Abdullah Albogime",
+        "Ahmed Hajr",
+        "Atif Shamim"
+      ],
+      "published": "2026-12-29",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31T10:46:29+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Advanced Quantum Technologies",
+      "doi": "10.1002/qute.70602",
+      "doi_url": "https://doi.org/10.1002/qute.70602",
+      "url": "http://hdl.handle.net/10754/710725",
+      "pdf_url": "https://repository.kaust.edu.sa/server/api/core/bitstreams/291bb4c7-fd88-4322-842b-1326b8170240/content",
+      "openalex_id": "W7171370275",
+      "oa": true,
+      "type": "article",
+      "citations": 1,
+      "topics": [
+        "resonators",
+        "superconducting_materials"
+      ],
+      "scores": {
+        "resonators": 45.0,
+        "superconducting_materials": 22.0
+      },
+      "matched": {
+        "resonators": [
+          "low loss",
+          "quality factor",
+          "resonator",
+          "resonators",
+          "superconducting",
+          "superconducting resonators"
+        ],
+        "superconducting_materials": [
+          "aluminum",
+          "film",
+          "material",
+          "superconducting"
+        ]
+      },
+      "primary_topic": "resonators"
+    },
+    {
+      "id": "p_453475ca9359",
+      "title": "How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures",
+      "abstract": "Predicting the superconducting transition temperature Tc with machine learning is a central topic in condensed-matter physics and materials science. Two limitations are the reliability of experimental training labels and how materials are represented. We audit a widely used SuperCon-derived dataset, where Tc = 0 can mean either that no transition was observed down to the experimental limit or that no Tc was reported. We resolve 3,236 of 3,966 such entries. In cross-validation grouped by chemical system on the same 7,935 verified compounds, label curation lowers mean squared logarithmic error by about a third across three feature sets and five models, including three graph neural networks. We also develop 51 physics-informed magnetic, electronic, and structural (PIMES) features encoding carrier doping relative to the undoped parent, active-site geometry, magnetic impurities, local magnetism, and the density of states at the Fermi level. We estimate the latter from available Materials Project data for the parent without new first-principles calculations. With curated labels, composition plus PIMES gives the lowest error among the three XGBoost representations at every training size tested. Adding PIMES lowers mean test error by 1.4-8.5% across two tree ensembles and three graph neural networks, including pretrained models. These results demonstrate the importance of reliable experimental labels and compact physics-informed descriptors for predicting Tc",
+      "summary": "Predicting the superconducting transition temperature Tc with machine learning is a central topic in condensed-matter physics and materials science. We estimate the latter from available Materials Project data for the parent without new first-principles calculations.",
+      "authors": [
+        "Akilan Ramasamy",
+        "Leonardo Matone",
+        "Jorge Vega Bazantes",
+        "Huibo Cao",
+        "Daniel B. Straus",
+        "Aron Culotta",
+        "Jianwei Sun",
+        "Ruiqi Zhang"
+      ],
+      "published": "2026-12-29",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31T10:46:29+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · cond-mat.supr-con",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2612.47067v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47067v1",
+      "arxiv_id": "2612.47067",
+      "arxiv_url": "https://arxiv.org/abs/2612.47067v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 18.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "compounds",
+          "materials",
+          "superconducting",
+          "transition temperature"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_8e7b9fc9ae64",
+      "title": "Evolutionary structure prediction and first-principles study of missing binary compounds in the B-Te system",
+      "abstract": "Boron-rich solids combine structural diversity with exceptional physical properties. In contrast to the lighter chalcogens, tellurium is not known to form crystalline binary compounds with boron. Here, we explore the B-Te system at pressures up to 35 GPa using variable-composition evolutionary structure searches accelerated by a machine-learning interatomic potential, followed by density functional theory calculations. We identify two low-enthalpy boron-rich tellurides built of B12 icosahedra: rhombohedral (R3m) B13Te and orthorhombic (Cmce) B6Te. Both have positive formation enthalpies over the entire pressure range studied, as small as 59 meV/atom for B13Te at ambient pressure. B6Te is dynamically unstable, whereas B13Te is dynamically stable and satisfies the mechanical stability criteria over the entire range of 0-35 GPa, which makes it a candidate metastable phase. B13Te has a bulk modulus of 179 GPa and a Vickers hardness of 36 GPa, which classifies it as a (super)hard material. Its stiffness and elastic anisotropy increase under compression. Unlike most known boron-rich compounds, B13Te is metallic, with boron-dominated electronic states at the Fermi level. Electron-phonon coupling calculations at ambient pressure yield a coupling constant λ = 1.0 and a superconducting transition temperature of 38-44 K for a Coulomb pseudopotential μ* = 0.13-0.10, comparable to that of MgB2. The combination of high hardness and predicted superconductivity makes B13Te a promising candidate for a hard superconductor, and motivates experimental efforts to synthesize it",
+      "summary": "Boron-rich solids combine structural diversity with exceptional physical properties. Here, we explore the B-Te system at pressures up to 35 GPa using variable-composition evolutionary structure searches accelerated by a machine-learning interatomic potential, followed by density functional theory calculations.",
+      "authors": [
+        "Xiaokuan Hao",
+        "Vladimir L. Solozhenko"
+      ],
+      "published": "2026-12-29",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31T10:46:29+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · cond-mat.mtrl-sci",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2612.47208v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47208v1",
+      "arxiv_id": "2612.47208",
+      "arxiv_url": "https://arxiv.org/abs/2612.47208v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 25.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "compounds",
+          "material",
+          "transition temperature",
+          "superconducting",
+          "superconductivity",
+          "superconductor"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_5e9de26bd9e3",
+      "title": "Electrical control of amplitude and phase in graphene-superconductor terahertz nanoplasmonic waveguide modulators",
+      "abstract": "The integration of superconducting electrodynamics with electrically tunable two-dimensional materials offers new opportunities for active terahertz (THz) nanophotonics. Here, we introduce a hybrid nanoplasmonic waveguide integrating graphene, hexagonal boron nitride and the layered high-temperature superconductor BSCCO, enabling electrical control of both amplitude and phase at deeply subwavelength scales. Through analytical modelling and numerical simulations, we reveal how superconducting electrodynamics and gate-tunable graphene conductivity jointly govern plasmonic mode coupling, electromagnetic confinement and dissipation. At 150 GHz, the hybrid architecture supports electromagnetic waveguiding through a 100 nm slot, corresponding to 1/20,000 of the free-space wavelength. Electrical gating enables an amplitude modulation efficiency of 0.065 dB/um and phase tunability of 1.49 rad/mm at 10 K. Compared with an equivalent gold-based architecture, the superconducting waveguide exhibits reduced propagation loss, approximately 10% enhanced phase tunability and an 18% improvement in the amplitude-modulation figure of merit. Comparative investigations of conventional and high-temperature superconductors reveal material-dependent design principles for electrically reconfigurable nanoplasmonics. By harnessing superconducting electrodynamics and gate-tunable graphene, this work opens new opportunities for integrated THz nanophotonic circuits combining coherent radiation generation, guiding, amplitude and phase modulation, and detection within a unified superconducting material platform.",
+      "summary": "The integration of superconducting electrodynamics with electrically tunable two-dimensional materials offers new opportunities for active terahertz (THz) nanophotonics. Compared with an equivalent gold-based architecture, the superconducting waveguide exhibits reduced propagation loss, approximately 10% enhanced phase tunability and an 18% improvement in the amplitude-modulation figure of merit.",
+      "authors": [
+        "Samane Kalhor",
+        "Mingqi Zhang",
+        "Kaveh Delfanazari"
+      ],
+      "published": "2026-12-29",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31T10:46:29+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · eess.SY",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2612.46436v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.46436v1",
+      "arxiv_id": "2612.46436",
+      "arxiv_url": "https://arxiv.org/abs/2612.46436v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials",
+        "submm_optics"
+      ],
+      "scores": {
+        "superconducting_materials": 20.0,
+        "submm_optics": 24.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "material",
+          "materials",
+          "superconducting",
+          "superconductor",
+          "superconductors"
+        ],
+        "submm_optics": [
+          "150 ghz",
+          "terahertz",
+          "thz",
+          "waveguide"
+        ]
+      },
+      "primary_topic": "submm_optics"
+    },
+    {
+      "id": "p_b11f6b08e2f6",
+      "title": "Divulgation Défensive et Déclaration d'Antériorité : Complexe Industriel Cislunaire de Transmutation, Fusion Avancée, Métallurgie Spatiale et Dénucléarisation Terrestre",
+      "abstract": "(EN)This document, produced with the assistance of Gemini 3.8 Raisonnement, is released under the Apache 2.0 licence. It is a voluntary defensive publication (prior art) and therefore enters the prior art upon release under the applicable patent statutes: (art. L 611-11 CPI / art. 54(2) CBE), 35 U.S.C. §102(a), Chinese Patent Law Art. 22(5) (中华人民共和国专利法), and Japanese Patent Act Art. 29(1) (特許法). This disclosure provides a complete prior art declaration covering 151 enabling technical proposals for an integrated cislunar industrial enterprise: subcritical ADS reactors, windowless MHD vortex spallation targets, MRE and Mond pyrometallurgy, TRISO aerothermal casks, ICR plasma separation, conformal oxygen and FRC fusion, metric-affine (MAG) physics, multipartite QKD interlocks, post-quantum DLT tracking, electromagnetic Mass Drivers, and terrestrial legacy grid conversion. Every proposal is described in an enabling manner, classified with IPC and CPC codes, and accompanied by timestamp proof (RFC 3161 / FreeTSA). Résumé (FR)Ce document, produit avec l’assistance de Gemini 3.8 Raisonnement, est publié sous licence Apache 2.0. Il constitue une publication défensive volontaire (antériorité) entrant dans l’état de la technique au sens des législations applicables: (EPC Art. 54(2); French IPC Art. L 611-11; cf. 35 U.S.C. §102(a)), Loi chinoise sur les brevets art. 22(5) (中华人民共和国专利法) et Loi japonaise sur les brevets art. 29(1) (特許法). Cette divulgation établit une déclaration exhaustive d’antériorité couvrant 151 propositions techniques habilitantes pour une filière cislunaire intégrée: réacteurs sous-critiques ADS, spallation LBE à vortex MHD, pyrométallurgie MRE et Mond, colis TRISO, séparation ICR, fusion conforme et FRC, physique métrique-affine (MAG), verrous QKD, registres DLT post-quantiques, catapultes Mass Driver et reconversion des réseaux terrestres. Chaque proposition est décrite de manière habilitante, classifiée CIB/CPC et certifiée par horodatage (RFC 3161 / FreeTSA). Timestamp (ISO 8601): 2026-12-29T14:04:21ZSHA-256 (Christmas_Release.pdf): 13ff40f3ed638e27ac6b799de6705fb42f1b68a2cde13f4fc638d9d658789841Timestamp proof: RFC 3161 / DigiCert (stamp.tsr - Serial: 0xA8404E5F670348D7F1F806E7A2EB09AB - Policy OID: 2.16.840.1.114412.7.1) Liste des innovations001. MHD Vortex Windowless LBE Target - IPC G21K 5/08; CPC G21K 5/08002. Entangled Dual-Fountain Quantum Gradiometer - IPC G01V 7/00; CPC G01V 7/005003. YSZ Potentiometric Oxygen Sensor for LBE - IPC G01N 27/411; CPC G01N 27/4117004. ITO Electrodynamic Regolith Repulsion Shield - IPC B08B 7/00; CPC B08B 7/0035005. NV-Diamond Spectral Safeguards Tracker - IPC G01T 1/36; CPC G01T 1/361006. Airborne Cryogenic HPGe Fissile Spectrometer - IPC G01T 1/24; CPC G01T 1/248007. RISC-V SOI ZKP Sacrificial eFuse Architecture - IPC G06F 21/72; CPC G06F 21/72008. Multipartite QKD Optical Crowbar Interlock - IPC H04L 9/08; CPC H04L 9/0855009. Phase-Compensated Predictive Tele-Robotics - IPC G05B 19/418; CPC G05B 19/41885010. Closed-Loop H2/H2O Oxygen Control for LBE - IPC G21C 15/28; CPC G21C 15/28011. Irreversible Denaturing of HEU and Plutonium - IPC G21C 19/46; CPC G21C 19/46012. Subcritical ADS Fast Proton Beam Cut-Off - IPC G21C 9/02; CPC G21C 9/02013. Proliferation-Resistant Inert Matrix Fuel (IMF) - IPC G21C 3/62; CPC G21C 3/62014. Waterless Cinnabar Sulfur Polymer Concrete - IPC G21F 9/16; CPC G21F 9/165015. Isotopically Pure Silicon-28 Semiconductor - IPC C01B 33/02; CPC C01B 33/02016. Self-Healing W-Ta-Cr-V High-Entropy Alloy - IPC C22C 27/00; CPC C22C 27/00017. Multilayer C/C-HfC-PICA TRISO Aerothermal Cask - IPC G21C 3/60; CPC G21C 3/60018. Centrifugal Mond Carbonyl Extractive Reactor - IPC C22B 3/00; CPC C22B 3/00019. Cold-Wall Molten Regolith Electrolysis Cell - IPC C25B 1/02; CPC C25B 1/02020. Torsion-Stabilized Atmospheric Plasma Etcher - IPC H01L 21/3065; CPC H01L 21/3065021. Metric-Affine Deep Subsurface Tomographer - IPC G01V 7/02; CPC G01V 7/02022. Non-Invasive Ultra-Vacuum Linac Beam Monitor - IPC H05H 7/00; CPC H05H 7/00023. Inertial-Cancellation Launch Carriage - IPC B64G 1/00; CPC B64G 1/002024. LANA75 Hydride Storage and He-3 Extractor - IPC G21F 9/02; CPC G21F 9/022025. Nuclear Transmutation of Hg-198 into Au-197 - IPC G21G 1/00; CPC G21G 1/00026. Photonuclear Mo-99 Medical Linac Generator - IPC A61K 51/00; CPC A61K 51/00027. Conformal Weyl Heavy-Ion Oxygen Fusion Reactor - IPC G21B 1/00; CPC G21B 1/00028. Direct Electrostatic Conversion FRC Generator - IPC H02K 44/00; CPC H02K 44/00029. Minerva Multipartite QKD Optical Interlock Network - IPC H04L 9/06; CPC H04L 9/06030. Post-Quantum Nuclear Inventory Ledger (DLT) - IPC G06Q 50/00; CPC G06Q 50/00031. Radiation-Hardened Ultra-Vacuum Tele-Manipulator - IPC B25J 11/00; CPC B25J 11/00032. Laser-Sintered Geopolymer Lava Tube Airlock - IPC E21D 9/00; CPC E21D 9/00033. Collimated Basalt Monolith Catapult Track - IPC B64G 1/40; CPC B64G 1/40034. Mining-Slag Shielded Aldrin Cycler Station - IPC B64G 1/10; CPC B64G 1/10035. ALD Alumina-Passivated Carbon Nanotube Skyhook - IPC B64G 1/64; CPC B64G 1/64036. ZKP-Audited Vault Tokenized Lunar Gold Trust - IPC G06Q 20/38; CPC G06Q 20/38037. Algorithmic Mining Financial Equalization Engine - IPC G06Q 50/26; CPC G06Q 50/263038. Hermetic sCO2 Gas-Bearing Brayton Turbomachine - IPC F01D 15/10; CPC F01D 15/10039. Permanently Shadowed Polar Heat-Pipe Radiator - IPC F28D 15/02; CPC F28D 15/02040. Electron-Shuttling RF Ion Cyclotron Column - IPC H05H 1/18; CPC H05H 1/18041. Venetian Blind ICR Isotope Collector Electrode - IPC B01D 59/44; CPC B01D 59/44042. Microgravity Defect-Free SiC/GaN Epitaxy - IPC C30B 23/02; CPC C30B 23/02043. Holo-Atomic Laser SAC Catalyst Printer - IPC B01J 37/34; CPC B01J 37/3406044. Microgravity Low-Loss ZBLAN Fiber Tower - IPC C03B 37/027; CPC C03B 37/027045. SBR Roadheader Laser Vitrification Head - IPC E21D 9/10; CPC E21D 9/1006046. Sintered MRE Slag Hypervelocity Whipple Shield - IPC F41H 5/04; CPC F41H 5/0471047. Passive ReBCO Flux-Pinning Magnetic Guideway - IPC B60L 13/04; CPC B60L 13/04048. Radiative Neutron Transmutation of Ru-102 to Rh-103 - IPC G21G 1/06; CPC G21G 1/06049. Epithermal ADS Incineration of Tc-99 to Ru-100 - IPC G21C 19/50; CPC G21C 19/50050. Terbium-159 ADS Activation to Dysprosium-160 - IPC G21G 1/00; CPC G21G 1/00051. Recyclable Carbon Transmission Line Z-Pinch - IPC H05H 1/04; CPC H05H 1/04052. Active Plasma Lens Heavy-Ion Beam Neutralizer - IPC H01J 37/10; CPC H01J 37/10053. Magnetic Divergent Expansion Nozzle for FRC - IPC F02K 9/97; CPC F02K 9/97054. Guided PICA Hypersonic Reentry Capsule - IPC B64G 1/62; CPC B64G 1/62055. Decommissioned Alternator Synchronous Condenser - IPC H02K 7/18; CPC H02K 7/18056. Brownfield Nuclear Substation for Offshore Wind HVDC - IPC H02J 3/36; CPC H02J 3/36057. TRISO Cargo Pyrotechnic Launch Abort System - IPC B64G 1/52; CPC B64G 1/52058. Cold-Atom Space Gravity Gradiometer - IPC G01V 7/16; CPC G01V 7/16059. Anhydrous Basalt Rock Bolt Anchor - IPC E21D 21/00; CPC E21D 21/00060. Molten LiCl-KCl Pyrochemical Actinide Electrorefiner - IPC C25C 3/34; CPC C25C 3/34061. Plasma Torch Vitrified Waste Extraction Reactor - IPC G21F 9/00; CPC G21F 9/00062. Aneutronic FRC Orbital Transfer Vehicle - IPC B64G 1/40; CPC B64G 1/40063. IAEA-Plus Polar Quantum Surveillance Constellation - IPC B64G 1/10; CPC B64G 1/10064. Odd-Viscosity Non-Dissipative Seismic Metamaterial - IPC G10K 11/16; CPC G10K 11/16065. Chiral Kelvin Vapor-Phase Isotope Separator - IPC B01D 59/20; CPC B01D 59/20066. Piezo-Affine Athermic Displacement Annealer - IPC H10N 30/00; CPC H10N 30/00067. Hyperpolarized Noble Gas Chiral RF Spin Resonator - IPC H01P 7/06; CPC H01P 7/06068. Bremsstrahlung-Suppressed LTD Pulse Generator - IPC H03K 3/02; CPC H03K 3/02069. Static Lunar Basalt Spin Geodetic Navigation Beacon - IPC G01C 21/02; CPC G01C 21/02070. Post-Quantum Mixnet Nuclear Whistleblower Channel - IPC H04L 9/40; CPC H04L 9/40071. Inert Ruthenium-Iridium Anode for MRE - IPC C25B 11/04; CPC C25B 11/04072. Flash UV-C and Ozone Alpha Decontamination Airlock - IPC G21F 7/00; CPC G21F 7/00073. Active Zero-Boil-Off Liquid Oxygen Tank - IPC F17C 3/08; CPC F17C 3/08074. Pulsed-Power 1.42 GJ Superconducting Flywheel - IPC H02K 7/02; CPC H02K 7/02075. Coupled CFD-Neutronics Real-Time ADS Digital Twin - IPC G06F 30/20; CPC G06F 30/20076. Vibration-Isolated 350 MHz Superconducting Spoke Cavity - IPC H05H 7/02; CPC H05H 7/02077. Filament-Free 2.45 GHz ECR Microwave Ion Source - IPC H05H 1/46; CPC H05H 1/46078. Centrifugal High-Pressure Carbonyl Distillation Column - IPC B01D 3/14; CPC B01D 3/14079. Vibrating Fluidized-Bed CVD Carbonyl Powder Decomposer - IPC C23C 16/16; CPC C23C 16/16080. Lithium-6 Ceramic Blanket Tritium Breeding Assembly - IPC G21B 1/14; CPC G21B 1/14081. Passive Diamagnetic Bismuth Seismic Linac Suspension - IPC F16F 15/03; CPC F16F 15/03082. Titanium-Doped DLC Anti-Cold-Welding Vacuum Coating - IPC C23C 14/06; CPC C23C 14/06083. High-Temperature Magnetogravitic Slag-Metal Separator - IPC B03C 1/02; CPC B03C 1/02084. Tritium-Impermeable Diffusion-Bonded sCO2 Exchanger - IPC F28F 21/04; CPC F28F 21/04085. Fiber Bragg Grating Distributed Magnet Quench Detector - IPC G01R 31/00; CPC G01R 31/00086. Space Vacuum Centrifugal Disc Metal Powder Atomizer - IPC B22F 9/08; CPC B22F 9/08087. Traveling-Wave Polyphase Electrostatic Regolith Feeder - IPC B65G 54/02; CPC B65G 54/02088. Closed-Loop Cryogenic Argon Atmosphere Purification Loop - IPC B01D 53/04; CPC B01D 53/04089. Passive Superconducting HTS Shunt Crowbar Switch - IPC H02H 7/00; CPC H02H 7/00090. Relativistic Heavy-Ion Capacitive Beam Pick-Up - IPC G01T 1/29; CPC G01T 1/29091. Basaltic Kinetic Crash Energy Absorption Pit - IPC B64G 1/40; CPC B64G 1/40092. 54 K Solid Cryogenic Oxygen Storage Cryostat - IPC F17C 3/00; CPC F17C 3/00093. Mercury-Free ICR Plasma Lithium-6 Sep",
+      "summary": "(EN)This document, produced with the assistance of Gemini 3.8 Raisonnement, is released under the Apache 2.0 licence. Fiber Bragg Grating Distributed Magnet Quench Detector - IPC G01R 31/00; CPC G01R 31/00086.",
+      "authors": [
+        "Xavier Pillet"
+      ],
+      "published": "2026-12-29",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31T10:46:29+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.23846134",
+      "doi_url": "https://doi.org/10.5281/zenodo.23846134",
+      "url": "https://doi.org/10.5281/zenodo.23846134",
+      "pdf_url": "",
+      "openalex_id": "W7255055895",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "resonators",
+        "superconducting_materials"
+      ],
+      "scores": {
+        "resonators": 21.0,
+        "superconducting_materials": 15.0
+      },
+      "matched": {
+        "resonators": [
+          "cavity",
+          "ghz",
+          "low loss",
+          "microwave",
+          "resonator",
+          "rf",
+          "superconducting"
+        ],
+        "superconducting_materials": [
+          "alloy",
+          "multilayer",
+          "superconducting",
+          "titanium"
+        ]
+      },
+      "primary_topic": "resonators"
+    },
     {
       "id": "p_0acff304404c",
       "title": "The quantum geometry trace and the CMB imprint of the bounce in loop quantum cosmology",
@@ -315,7 +676,7 @@
       ],
       "published": "2026-12-29",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -357,7 +718,7 @@
       ],
       "published": "2026-12-29",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "arXiv"
       ],
@@ -403,7 +764,7 @@
       ],
       "published": "2026-12-28",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "arXiv"
       ],
@@ -443,7 +804,7 @@
       ],
       "published": "2026-12-28",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -451,7 +812,7 @@
       "doi": "10.5281/zenodo.25703503",
       "doi_url": "https://doi.org/10.5281/zenodo.25703503",
       "url": "https://doi.org/10.5281/zenodo.25703503",
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/25703504/files/Three-Tier%20Kinematic%20Architecture%20of%2033%20Exomoon%20Candidates,%20Giant%20Exorings,%20and%20Disk.pdf",
       "openalex_id": "W7254909340",
       "oa": true,
       "type": "article",
@@ -464,8 +825,8 @@
       },
       "matched": {
         "telescope_design": [
-          "architecture",
           "alma",
+          "architecture",
           "submillimeter"
         ]
       },
@@ -481,7 +842,7 @@
       ],
       "published": "2026-12-28",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -489,7 +850,7 @@
       "doi": "10.5281/zenodo.25731181",
       "doi_url": "https://doi.org/10.5281/zenodo.25731181",
       "url": "https://doi.org/10.5281/zenodo.25731181",
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/25731183/files/The%20Conditions%20of%20Disclosure%20-%20Alexandra%20Cary.pdf",
       "openalex_id": "W7254861065",
       "oa": true,
       "type": "article",
@@ -529,7 +890,7 @@
       ],
       "published": "2026-12-28",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -537,7 +898,7 @@
       "doi": "10.1017/pasa.2026.10291",
       "doi_url": "https://doi.org/10.1017/pasa.2026.10291",
       "url": "https://doi.org/10.1017/pasa.2026.10291",
-      "pdf_url": "",
+      "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/20DFEB7477BA129C2F66960F7C85DD1B/S1323358026102914a.pdf/div-class-title-ngc-4936-abundant-multi-phase-medium-in-the-central-weak-x-ray-cool-core-and-optically-dark-h-span-class-sc-i-span-clouds-in-the-group-div.pdf",
       "openalex_id": "W7221104330",
       "oa": true,
       "type": "article",
@@ -575,7 +936,7 @@
       ],
       "published": "2026-12-28",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "arXiv"
       ],
@@ -609,14 +970,14 @@
     {
       "id": "p_9123a6a1f3e0",
       "title": "Correcting underestimated surface densities of molecular clouds derived from $Herschel$ images by single-temperature fitting",
-      "abstract": "Surface densities $Σ$ of molecular clouds are derived by fitting one modified blackbody to each pixel of far-infrared images. In dense structures, the fitted temperature is dominated by the warmer material along the line of sight, and $Σ$ is underestimated by more than a factor of 2 in the densest material. This paper presents a correction method calibrated on radiative transfer models. A single relation between the dust temperature and the effective column that shields the dust from the interstellar radiation field reproduces the temperatures of 2086 models of embedded Bonnor-Ebert spheres and 7 cylindrical filaments with a scatter of 2.4%. The correction factor is an explicit function of the derived $Σ$, depends only slightly on the shapes of structures, and is adapted to radiation field strengths $G_0 =$ 0.98-483. The method applies to any $Σ$ image derived by single-temperature fitting, at any angular resolution, and also gives corrected dust temperatures. Applied within the $hires$ method, it largely removes the broadening of structures caused by the single-temperature fits at coarser resolutions. Tests on 1815 additional models of cores, the filaments, and a simulated star-forming region show that the correction raises the median core mass from 0.61 to 0.96, the filament linear densities from 0.60-0.96 to 0.93-1.01, and the total $Σ$ of the region from 0.66 to 0.92 of the truth. Core masses can thus be measured in corrected images, instead of fitting their integrated fluxes. In a dense area of the Aquila cloud, the correction raises the total $Σ$ by a factor of 1.89. For the adopted dust properties and known field strengths, the errors relative to the models are ${\\sim}$20% in diffuse material and ${\\sim}$25% in dense structures. For real clouds, the uncertainties are ${\\sim}$30% and ${\\sim}$50%.",
-      "summary": "Surface densities $Σ$ of molecular clouds are derived by fitting one modified blackbody to each pixel of far-infrared images. Core masses can thus be measured in corrected images, instead of fitting their integrated fluxes.",
+      "abstract": "Surface densities $\\Sigma$ of molecular clouds are derived by fitting one modified blackbody to each pixel of far-infrared images. In dense structures, the fitted temperature is dominated by the warmer material along the line of sight, and $\\Sigma$ is underestimated by more than a factor of 2 in the densest material. This paper presents a correction method calibrated on radiative transfer models. A single relation between the dust temperature and the effective column that shields the dust from the interstellar radiation field reproduces the temperatures of 2086 models of embedded Bonnor-Ebert spheres and 7 cylindrical filaments with a scatter of 2.4%. The correction factor is an explicit function of the derived $\\Sigma$, depends only slightly on the shapes of structures, and is adapted to radiation field strengths $G_0 =$ 0.98-483. The method applies to any $\\Sigma$ image derived by single-temperature fitting, at any angular resolution, and also gives corrected dust temperatures. Applied within the $hires$ method, it largely removes the broadening of structures caused by the single-temperature fits at coarser resolutions. Tests on 1815 additional models of cores, the filaments, and a simulated star-forming region show that the correction raises the median core mass from 0.61 to 0.96, the filament linear densities from 0.60-0.96 to 0.93-1.01, and the total $\\Sigma$ of the region from 0.66 to 0.92 of the truth. Core masses can thus be measured in corrected images, instead of fitting their integrated fluxes. In a dense area of the Aquila cloud, the correction raises the total $\\Sigma$ by a factor of 1.89. For the adopted dust properties and known field strengths, the errors relative to the models are ${\\sim}$20% in diffuse material and ${\\sim}$25% in dense structures. For real clouds, the uncertainties are ${\\sim}$30% and ${\\sim}$50%.",
+      "summary": "Surface densities $\\Sigma$ of molecular clouds are derived by fitting one modified blackbody to each pixel of far-infrared images. Core masses can thus be measured in corrected images, instead of fitting their integrated fluxes.",
       "authors": [
         "Alexander Men'shchikov"
       ],
       "published": "2026-12-28",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "arXiv"
       ],
@@ -662,7 +1023,7 @@
       ],
       "published": "2026-12-28",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "arXiv"
       ],
@@ -704,7 +1065,7 @@
       ],
       "published": "2026-12-27",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -751,7 +1112,7 @@
       ],
       "published": "2026-12-27",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "arXiv"
       ],
@@ -794,7 +1155,7 @@
       ],
       "published": "2026-12-27",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -837,7 +1198,7 @@
       ],
       "published": "2026-12-27",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -880,7 +1241,7 @@
       ],
       "published": "2026-12-27",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -888,7 +1249,7 @@
       "doi": "10.5281/zenodo.25683970",
       "doi_url": "https://doi.org/10.5281/zenodo.25683970",
       "url": "https://doi.org/10.5281/zenodo.25683970",
-      "pdf_url": "",
+      "pdf_url": "https://zenodo.org/records/25683971/files/ilovepdf_merged.pdf",
       "openalex_id": "W7254840503",
       "oa": true,
       "type": "article",
@@ -924,7 +1285,7 @@
       ],
       "published": "2026-12-26",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "arXiv"
       ],
@@ -978,7 +1339,7 @@
       ],
       "published": "2026-12-26",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1022,7 +1383,7 @@
       ],
       "published": "2026-12-25",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1063,7 +1424,7 @@
       ],
       "published": "2026-12-25",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1086,15 +1447,15 @@
       },
       "matched": {
         "submm_optics": [
+          "95 ghz",
           "bandpass filter",
           "horn antenna",
-          "95 ghz",
           "waveguide"
         ],
         "telescope_design": [
-          "designed",
           "95 ghz",
           "antenna",
+          "designed",
           "performance"
         ]
       },
@@ -1114,7 +1475,7 @@
       ],
       "published": "2026-12-25",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1162,7 +1523,7 @@
       ],
       "published": "2026-12-25",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1249,7 +1610,7 @@
       ],
       "published": "2026-12-25",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1290,7 +1651,7 @@
       ],
       "published": "2026-12-25",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -13591,7 +13952,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -14425,7 +14786,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -19639,8 +20000,8 @@
     {
       "id": "p_a7934c9ae1d4",
       "title": "Linking multi-scale magnetic field morphology and fragmentation properties in the G11.11-0.12 infrared dark cloud",
-      "abstract": "The role of magnetic fields in shaping the transition from large-scale filaments to fragmenting clumps remains among the least constrained aspects of the star formation process. We performed a multi-scale characterization of magnetic fields in the G11 IRDC to explore potential connections between magnetic field morphology and clump fragmentation properties. We used multi-wavelength polarization observations, combining data from OPD, SOFIA, JCMT, and ALMA, to trace the magnetic fields from the cloud envelope down to the sub-pc scales, and continuum dust emission to characterize fragmentation. The 10 pc-scale magnetic field of G11 is perpendicular to the spine of the cloud. At the scales of ~1 pc, two prominent clumps emerge: P1, known to be hosting a high-mass protostellar object, and P2, a fainter and highly fragmented clump. Toward P1, polarized emission is detected with magnetic field perpendicular to the dominant local peak, but re-oriented with respect to the large-scale field. No polarized emission is detected toward P2, likely due to sensitivity limitations. To interpret our results, we perform the same analysis on ALMA-like synthetic observations of continuum and polarized dust emission from RMHD simulations. The comparison suggests that the contrasting properties of P1 and P2 can be explained by differences in clump evolution and, potentially, by differences in the local dynamical importance of magnetic fields. Fragmentation in IRDCs is shaped by the interplay of forces, whose relative importance varies from clump to clump even within the same cloud, producing different fragmentation outcomes within the same environment. The synthetic observations provide a novel quantitative framework for interpreting the observed sub-pc continuum and magnetic field properties. Moreover, they suggest that magnetic fields both shape and respond to the overall gas flows of the clump.",
-      "summary": "The role of magnetic fields in shaping the transition from large-scale filaments to fragmenting clumps remains among the least constrained aspects of the star formation process. No polarized emission is detected toward P2, likely due to sensitivity limitations.",
+      "abstract": "The interplay of gravity, turbulence, magnetic fields, and radiative feedback regulates the outcome of star formation, shaping how the gas in molecular clouds is assembled into clumps and cores. Yet the role of magnetic fields in governing the transition from large-scale filaments to fragmenting clumps remains among the least constrained aspects of this process. We performed a multi-scale morphological characterization of magnetic fields in the G11.11-0.12 (G11) infrared-dark cloud (IRDC) to explore potential connections between the magnetic field morphology and the fragmentation properties of dense clumps. We used multiwavelength polarization observations, combining data from Observatório do Pico dos Dias (OPD), SOFIA, James Clerk Maxwell Telescope (JCMT), and Atacama Large Millimeter/Submillimeter Array (ALMA), to trace the magnetic fields from the cloud envelope down to the sub-pc scales, and continuum dust emission to characterize fragmentation. To interpret our results, we performed the same analysis on a set of ALMA-like synthetic observations of continuum and polarized dust emission from radiative magnetohydrodynamic (RMHD) simulations designed to explore the impact of clump magnetization and clump evolution on the observables. The 10,pc-scale magnetic field of G11 is broadly coherent across datasets: it is perpendicular to the spine of the cloud. At scales of ∼,1,pc, two prominent clumps emerge: P1, known to be hosting a high-mass protostellar object, and P2, a fainter and highly fragmented clump. Toward P1, polarized emission is detected with magnetic field perpendicular to the dominant local peak, but re-oriented with respect to the large-scale field. No polarized emission is detected toward P2, likely due to sensitivity limitations. The comparison with synthetic observations suggests that the contrasting morphological and polarization properties of P1 and P2 can be explained by differences in clump evolution and potentially by differences in the local dynamical importance of magnetic fields. Fragmentation in IRDCs is shaped by the interplay of forces, whose relative importance varies from clump to clump even within the same cloud, producing different fragmentation outcomes within the same environment. The synthetic observations provide a novel quantitative framework for interpreting the observed sub-pc continuum and magnetic field properties. Moreover, they suggest that magnetic fields both shape and respond to the overall gas flows of the clump.",
+      "summary": "The interplay of gravity, turbulence, magnetic fields, and radiative feedback regulates the outcome of star formation, shaping how the gas in molecular clouds is assembled into clumps and cores. No polarized emission is detected toward P2, likely due to sensitivity limitations.",
       "authors": [
         "Alice Nucara",
         "Thushara G. S. Pillai",
@@ -19663,36 +20024,43 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-08T15:44:23+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
-        "arXiv"
+        "arXiv",
+        "OpenAlex"
       ],
-      "venue": "arXiv · astro-ph.GA",
+      "venue": "Astronomy and Astrophysics",
       "journal_ref": "",
-      "doi": "",
-      "doi_url": "",
-      "url": "https://arxiv.org/abs/2612.04122",
+      "doi": "10.1051/0004-6361/202661470",
+      "doi_url": "https://doi.org/10.1051/0004-6361/202661470",
+      "url": "https://doi.org/10.1051/0004-6361/202661470",
       "pdf_url": "https://arxiv.org/pdf/2612.04122",
       "arxiv_id": "2612.04122",
       "arxiv_url": "https://arxiv.org/abs/2612.04122",
+      "openalex_id": "W7242428103",
       "oa": true,
-      "type": "preprint",
-      "citations": 0,
+      "type": "article",
+      "citations": 1,
       "topics": [
         "submm",
-        "molecular"
+        "molecular",
+        "telescope_design"
       ],
       "scores": {
-        "submm": 10.0,
-        "molecular": 41.0
+        "submm": 23.0,
+        "molecular": 54.0,
+        "telescope_design": 20.0
       },
       "matched": {
         "submm": [
           "alma",
           "dust",
+          "millimeter",
           "observations",
           "sofia",
-          "star formation"
+          "star formation",
+          "submillimeter",
+          "telescope"
         ],
         "molecular": [
           "alma",
@@ -19701,8 +20069,18 @@
           "magnetic",
           "magnetic field",
           "magnetic fields",
+          "magnetohydrodynamic",
+          "molecular clouds",
           "polarization",
           "star formation"
+        ],
+        "telescope_design": [
+          "alma",
+          "designed",
+          "jcmt",
+          "millimeter",
+          "submillimeter",
+          "telescope"
         ]
       },
       "primary_topic": "molecular"
@@ -20888,7 +21266,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -31203,7 +31581,7 @@
       ],
       "published": "2026-11-18",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-30T10:43:42+08:00",
+      "last_seen": "2026-12-31T10:46:29+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -39385,54 +39763,6 @@
       "primary_topic": "submm"
     },
     {
-      "id": "p_5f97362b9162",
-      "title": "Simulation-Informed Dust Masses in Typical $6<z<14$ JWST Galaxies",
-      "abstract": "Direct detections of dust in typical $z>8$ galaxies remain untenable, despite the presence of dust suggested by rest-frame UV/optical spectro-photometry. Informed by cosmological zoom-in simulations where dust particles evolve on-the-fly, we present a novel method for inferring dust masses in high-redshift galaxies using stellar half-light radii and UV/optical attenuation. Our methods reproduce observed trends at lower redshift, ultimately diverging from Milky Way-based calibration factors by up to $\\sim1.5$ dex. We apply this method to observed JWST galaxies from $6<z<14$, and find dust masses in the range $M_{\\rm dust}\\sim10^3-10^5\\,M_\\odot$ that are fully consistent with upper limits from ALMA, and suggest an early dust enrichment period by supernovae followed by efficient grain destruction in the hot gas. Future observations may use our tabulated calibration to infer dust masses over a wide range of stellar masses and redshifts.",
-      "summary": "Direct detections of dust in typical $z>8$ galaxies remain untenable, despite the presence of dust suggested by rest-frame UV/optical spectro-photometry. We apply this method to observed JWST galaxies from $6<z<14$, and find dust masses in the range $M_{\\rm dust}\\sim10^3-10^5\\,M_\\odot$ that are fully consistent with upper limits from ALMA, and suggest an early dust enrichment period by supernovae followed by efficient grain destruction in the hot gas.",
-      "authors": [
-        "Jed McKinney",
-        "Dhruv T. Zimmerman",
-        "Desika Narayanan",
-        "Caitlin M. Casey",
-        "Julian B. Munoz",
-        "Paul Torrey",
-        "Hui Li",
-        "Federico Marinacci"
-      ],
-      "published": "2026-10-30",
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-10-31T09:37:17+08:00",
-      "sources": [
-        "arXiv"
-      ],
-      "venue": "arXiv · astro-ph.GA",
-      "journal_ref": "",
-      "doi": "",
-      "doi_url": "",
-      "url": "https://arxiv.org/abs/2610.37821",
-      "pdf_url": "https://arxiv.org/pdf/2610.37821",
-      "arxiv_id": "2610.37821",
-      "arxiv_url": "https://arxiv.org/abs/2610.37821",
-      "oa": true,
-      "type": "preprint",
-      "citations": 0,
-      "topics": [
-        "submm"
-      ],
-      "scores": {
-        "submm": 9.0
-      },
-      "matched": {
-        "submm": [
-          "alma",
-          "dust",
-          "galaxies",
-          "observations"
-        ]
-      },
-      "primary_topic": "submm"
-    },
-    {
       "id": "p_f11483c6eea7",
       "title": "Searching for Circumplanetary Dust in the Cavity of the AB Aurigae Disk with ALMA",
       "abstract": "The young intermediate-mass star AB Aurigae is surrounded by a transition disk whose cavity contains several proposed protoplanets, including the debated source \"AB Aur b\" at a projected separation of $\\approx 0.6$ arcsec ($\\approx 93$ au). To search for circumplanetary material associated with these candidates, we have obtained the most sensitive ($\\sim 20$ $\\mu$Jy/beam rms) and highest angular resolution ($\\sim 30$ mas) ALMA Band 7 (0.88 mm) observations of AB Aur to date. We recover the asymmetric dust ring in the continuum emission peaking at $\\sim 0.9$ arcsec ($\\sim 140$ au) and compact emission at the stellar position, but detect no point source at the location of AB Aur b or any of the other proposed protoplanet candidates down to a $3\\sigma$ limit of $60$ $\\mu$Jy. For optically thin emission, this corresponds to a dust mass of $\\lesssim 0.0059 M_\\oplus$ (for a dust temperature of 40 K), comparable to the circumplanetary disk around PDS 70 c. The $^{12}$CO emission fills the continuum cavity, revealing inner spiral structure and a clear rotation pattern. The gas at the position of AB Aur b is smoothly connected to the ambient disk with no localized excess or obvious kinematic deviation. If any proposed candidates are accreting, their circumplanetary material must have a low dust mass, a small physical size, dust that is optically thick, or a dearth of large mm-emitting grains.",
@@ -39475,49 +39805,6 @@
           "millimeter",
           "observations",
           "submillimeter"
-        ]
-      },
-      "primary_topic": "submm"
-    },
-    {
-      "id": "p_920a972b27ff",
-      "title": "Flow-based neural networks for scalable high resolution imaging of VLBI observations",
-      "abstract": "Bayesian sampling methods in very-long-baseline interferometry enable reliable imaging of astronomical sources with a record high angular resolution. However, even after the transition from classical MCMC methods to flow-based neural networks, they remain computationally expensive as the number of recovered features grows. We used WaveletFlow neural network architecture to increase the number of pixels in the recovered image distribution, addressing the scaling issues of previous models. We applied the algorithm to both model data and archive RadioAstron project observations of M87 and ALMA telescope observations of HL Tau. While yielding comparable fidelity of the individual images, the algorithm provides more statistical information compared to CLEAN, which may be crucial for future research on compact astronomical objects such as active galactic nuclei.",
-      "summary": "Bayesian sampling methods in very-long-baseline interferometry enable reliable imaging of astronomical sources with a record high angular resolution. While yielding comparable fidelity of the individual images, the algorithm provides more statistical information compared to CLEAN, which may be crucial for future research on compact astronomical objects such as active galactic nuclei.",
-      "authors": [
-        "Lev Kats",
-        "Alexey Goldin",
-        "Andrey S. Andrianov"
-      ],
-      "published": "2026-10-30",
-      "first_seen": "2026-10-31",
-      "last_seen": "2026-10-31T09:37:17+08:00",
-      "sources": [
-        "arXiv"
-      ],
-      "venue": "arXiv · astro-ph.IM",
-      "journal_ref": "",
-      "doi": "",
-      "doi_url": "",
-      "url": "https://arxiv.org/abs/2610.38978",
-      "pdf_url": "https://arxiv.org/pdf/2610.38978",
-      "arxiv_id": "2610.38978",
-      "arxiv_url": "https://arxiv.org/abs/2610.38978",
-      "oa": true,
-      "type": "preprint",
-      "citations": 0,
-      "topics": [
-        "submm"
-      ],
-      "scores": {
-        "submm": 10.0
-      },
-      "matched": {
-        "submm": [
-          "alma",
-          "astronomical",
-          "observations",
-          "telescope"
         ]
       },
       "primary_topic": "submm"
@@ -40717,51 +41004,6 @@
         ]
       },
       "primary_topic": "molecular"
-    },
-    {
-      "id": "p_16e4d7ad8944",
-      "title": "3-methoxy-1-propanol Rotational Spectroscopy and Radio Astronomical Search toward NGC 6334I",
-      "abstract": "The methoxy functionalized alcohol species methoxymethanol and 2-methoxyethanol have recently been identified toward the MM1 protostellar source in the NGC 6334I massive star-forming region. Here we report measurements of portions of the centimeter, millimeter, and submillimeter regions of the rotational spectrum of the most stable conformer of 3-methoxy-1-propanol in order to probe the presence of even larger methoxylated alcohols toward the source. The experimental rotational parameters determined from these spectra were used to simulate the rotational spectrum of 3-methoxy-1-propanol under the physical conditions of the MM1 source and compared to the same Atacama Large Millimeter/submillimeter Array observational data set of the source in which 2-methoxyethanol was first discovered. No 3-methoxy-1-propanol transitions are identified in the data, and an upper limit on its column density toward the source was determined to be 7.5 · 10 15 cm -2. When considering the series of these three methoxy alcohols, the decrease in column density going from 2-methoxyethanol to 3-methoxy-1-propanol is consistent with how the column density of 2-methoxyethanol decreases compared to methoxymethanol.",
-      "summary": "The methoxy functionalized alcohol species methoxymethanol and 2-methoxyethanol have recently been identified toward the MM1 protostellar source in the NGC 6334I massive star-forming region. Here we report measurements of portions of the centimeter, millimeter, and submillimeter regions of the rotational spectrum of the most stable conformer of 3-methoxy-1-propanol in order to probe the presence of even larger methoxylated alcohols toward the source.",
-      "authors": [
-        "D. Archie Stewart",
-        "J. Demaison",
-        "Roman A. Motiyenko",
-        "Brett A. McGuire"
-      ],
-      "published": "2026-10-13",
-      "first_seen": "2026-10-13",
-      "last_seen": "2026-10-31T09:37:17+08:00",
-      "sources": [
-        "arXiv",
-        "OpenAlex"
-      ],
-      "venue": "The Astrophysical Journal",
-      "doi": "10.3847/1538-4357/ae9ead",
-      "doi_url": "https://doi.org/10.3847/1538-4357/ae9ead",
-      "url": "https://doi.org/10.3847/1538-4357/ae9ead",
-      "pdf_url": "https://iopscience.iop.org/article/10.3847/1538-4357/ae9ead/pdf",
-      "arxiv_id": "2610.38934",
-      "arxiv_url": "https://arxiv.org/abs/2610.38934",
-      "openalex_id": "W7221699389",
-      "oa": true,
-      "type": "article",
-      "citations": 0,
-      "topics": [
-        "submm"
-      ],
-      "scores": {
-        "submm": 17.0
-      },
-      "matched": {
-        "submm": [
-          "alma",
-          "astronomical",
-          "sub-millimeter",
-          "submillimeter"
-        ]
-      },
-      "primary_topic": "submm"
     }
   ]
 }

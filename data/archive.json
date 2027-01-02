@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T10:45:44+08:00",
-    "generated_label": "2027-01-01 10:45",
-    "today": "2027-01-01",
+    "generated_at": "2027-01-02T10:42:36+08:00",
+    "generated_label": "2027-01-02 10:42",
+    "today": "2027-01-02",
     "timezone_label": "UTC+8",
     "lookback_days": 7,
     "archive_days": 60,
-    "paper_count": 851,
-    "new_count": 25,
-    "digest_url": "digests/2027-01-01.md",
+    "paper_count": 853,
+    "new_count": 7,
+    "digest_url": "digests/2027-01-02.md",
     "archive_url": "digests/index.md"
   },
   "topics": [
@@ -89,7 +89,7 @@
       ],
       "published": "2027-01-01",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -133,7 +133,7 @@
       ],
       "published": "2027-01-01",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -171,7 +171,7 @@
       ],
       "published": "2027-01-01",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -214,7 +214,7 @@
       ],
       "published": "2027-01-01",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -242,6 +242,190 @@
         ]
       },
       "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_7e3b979486fe",
+      "title": "Unveiling Record-High Superconductivity in Amorphized In4/3P2S6",
+      "abstract": "van der Waals (vdW) semiconductors, owing to their exceptional tunability in dimensionality, stacking configuration, strain, and electrostatic environment, have emerged as versatile platforms for exploring a wide range of intriguing quantum phenomena. In this work, we report the discovery of a pressure-driven structural phase transition and subsequent pressure-induced superconductivity in the vdW semiconductor In4/3P2S6. Our results reveal a nonmonotonic, pressure-tunable optoelectronic response, which is strongly correlated with pressure-induced band gap narrowing and the structural phase transition. Most importantly, pressure-induced superconductivity is discovered in amorphized In4/3P2S6 under extreme compression, achieving a superconducting transition temperature Tc of approximately 15.65 K at 151.7 GPa. This represents the highest Tc reported thus far among amorphous superconductors. These findings deepen our understanding of the interplay among crystal structure, electronic states, and optoelectronic properties under high pressure, and provide new guidance for exploring multifunctional materials for advanced electronic and optoelectronic applications.",
+      "summary": "van der Waals (vdW) semiconductors, owing to their exceptional tunability in dimensionality, stacking configuration, strain, and electrostatic environment, have emerged as versatile platforms for exploring a wide range of intriguing quantum phenomena. Our results reveal a nonmonotonic, pressure-tunable optoelectronic response, which is strongly correlated with pressure-induced band gap narrowing and the structural phase transition.",
+      "authors": [
+        "Qi Wang",
+        "Wei Zhong",
+        "Juefei Wu",
+        "Cuiying Pei",
+        "Lingxiao Zhao",
+        "Yi Zhao",
+        "Xinyu Wang",
+        "Fang Hong",
+        "Huiyang Gou",
+        "Wenge Yang",
+        "Yulin Chen",
+        "Claudia Felser",
+        "Binbin Yue",
+        "Yanpeng Qi"
+      ],
+      "published": "2026-12-31",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02T10:42:36+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Journal of the American Chemical Society",
+      "doi": "10.1021/jacs.6c19804",
+      "doi_url": "https://doi.org/10.1021/jacs.6c19804",
+      "url": "https://doi.org/10.1021/jacs.6c19804",
+      "pdf_url": "",
+      "openalex_id": "W7255417579",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 24.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "crystal",
+          "materials",
+          "transition temperature",
+          "superconducting",
+          "superconductivity",
+          "superconductors"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_5f24b8b31abc",
+      "title": "Spin-vortex-induced loop current qubits in a single bilayer Bi$_2$Sr$_2$CaCu$_2$O$_{8+δ}$ thin film: Simple realization of multi-qubit operations in three and five nano-island architectures",
+      "abstract": "We theoretically explore the qubit use of ``spin-vortex-induced loop currents (SVILCs)'' predicted to exist in a single bilayer Bi$_2$Sr$_2$CaCu$_2$O$_{8+\\delta}$ (Bi- 2212) thin film in a cuprate superconductivity theory. We consider architectures with three and five nano-islands; each island contains four SVILCs that provide a single qubit (or qudit), and nearby islands are connected by quantum dots that provide coupling between the states in the connected islands to perform multi-qubit (or multi-qudit) gates. We choose two SVILC current patterns as qubit states in each island in this work; and consider 8 energy levels in three nano-island, and 32 energy levels in five nano-island architectures. We demonstrate that Landau-Zener type transitions between them are possible by external current feeding, and show that the CCNOT gate (Toffoli gate) and the CCCCNOT gate can be realized with a single Landau-Zener transition in the three nano-island and five nano-island architectures, respectively. This suggests the present architecture achieves complicated multi-qubit gates (involving the T gate) in a relatively simple manner compared to other realizations of qubits.",
+      "summary": "We theoretically explore the qubit use of ``spin-vortex-induced loop currents (SVILCs)'' predicted to exist in a single bilayer Bi$_2$Sr$_2$CaCu$_2$O$_{8+\\delta}$ (Bi- 2212) thin film in a cuprate superconductivity theory. We choose two SVILC current patterns as qubit states in each island in this work; and consider 8 energy levels in three nano-island, and 32 energy levels in five nano-island architectures.",
+      "authors": [
+        "Yuto Takatsu",
+        "Hiroyasu Koizumi"
+      ],
+      "published": "2026-12-31",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02T10:42:36+08:00",
+      "sources": [
+        "arXiv"
+      ],
+      "venue": "arXiv · cond-mat.supr-con",
+      "journal_ref": "",
+      "doi": "",
+      "doi_url": "",
+      "url": "https://arxiv.org/abs/2612.49923v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49923v1",
+      "arxiv_id": "2612.49923",
+      "arxiv_url": "https://arxiv.org/abs/2612.49923v1",
+      "oa": true,
+      "type": "preprint",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 21.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "film",
+          "superconductivity",
+          "thin film"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_65245e954ade",
+      "title": "Electromagnetic Hardware Protocol Building on Programmable Metamaterials, Reconfigurable Intelligent Surfaces, and Hyperbolic Tessellation Geometry",
+      "abstract": "Kynéo Humata lighthouse prevent before cure. DEFENSIVE PRIOR ART DISCLOSURE · CC BY-NC-ND 4.0 · https://kyneo.ca · ZENODO: kyneo-ca · ORCID: 0009-0004-9535-5003 Document ID 21-ELECTROSTATIC-TUNING-LENS Research Extension on fundamental references below 1. Kynéo Electrostatic Tuning Lens Electromagnetic Hardware Protocol Building on Programmable Metamaterials, Reconfigurable Intelligent Surfaces, and Hyperbolic Tessellation Geometry Object: Bio-Protective Passive Wave Steering via Non-Orientable Möbius Reconfigurable Intelligent Surfaces (Möbius-RIS) and Division-Free Hyperbolic {8,8} Tile Arrays over Q(√2): Eliminating Parasitic Electromagnetic Clutter, Even-Order Harmonic Noise, and Switching Jitter • Bioelectromagnetics & Environmental Health (Electrohypersensitivity / EHS) • Passive Electromagnetic Metasurfaces (6G/SatCom) • FPGA/TFT Digital Microelectronics Executive Abstract & Preventive Public Health Utility Conventional wireless infrastructures and Euclidean Reconfigurable Intelligent Surfaces (RIS) rely on periodic rectangular unit-cell grids, active power amplification, and floating-point phase controllers that radiate continuous non-coherent electromagnetic clutter-parasitic Floquet grating lobes, abrupt aperture edge diffraction (Γrim ≠ 0), even-order harmonic dipole noise, and digital switching jitter-across inhabited environments. Every living space is a biologically sensitive medium: sustained exposure to incoherent radiofrequency transients and harmonic clutter disrupts coherent electron transfer bridges and physiological homeostasis across living organisms, affecting individuals with electrohypersensitivity (EHS) in particular. Grounded in the Kynéo Charter, this stand-alone disclosure unifies programmable metasurface physics with regular {8,8} hyperbolic tessellation geometry over the quadratic field Q(√2) and division-free integer tile addressing (Electrostatic Tuning Lens). By combining a non-orientable Möbius manifold (γB = π, 4π period), radial impedance tapering (√2)-k (Γrim → 0), quasi-periodic Weyl dithering un = {n√2} (KAM theorem), and O(1)-memory additive recurrence Sn+1 = Sn + rn + (rn + 1) on FPGA/TFT tile matrices, the Kynéo Electrostatic Tuning Lens achieves optimal multi-band wave steering (Ku/Ka 12-40 GHz and 340 GHz sub-THz) with zero switching jitter, zero active amplification, and passive suppression of ambient biological clutter at the source. 2. Public Health Imperative & Bioelectrical Homeostasis Modern radiofrequency engineering optimizes channel capacity by saturating ambient space with incoherent spectral transients (\"electromagnetic fry\") generated by periodic array truncation, active power boosters, and high-frequency floating-point clock jitter. In biological tissues, incoherent electromagnetic noise perturbs endogenous bioelectrical signaling, redox electron-transfer chains, and cellular homeostasis-triggering acute physiological distress in people experiencing electrohypersensitivity (EHS) while eroding baseline biological resilience across the general population. A true preventive engineering solution cannot consist of reserving low-exposure shielding as a luxury commodity; it must redesign the radiating metasurface boundary itself so that wavefront redirection occurs passively, deterministically, and without parasitic sidelobe spillage. By replacing active gain and floating-point controllers with hyperbolic geometric impedance matching and division-free integer recurrence, the Kynéo Electrostatic Tuning Lens eliminates harmonic and timing clutter before it enters the biosphere. Gestion Claude Ouellette - Laboratoire Kynéo · Kynéo Electrostatic Tuning Lens 21-ELECTROSTATIC-TUNING-LENS · Page 1 of 53. Resolving the Euclidean Bottleneck via Hyperbolic Geometry In flat Euclidean space (R2), scaling up a Cartesian RIS aperture inevitably induces periodic Floquet-Bloch Bragg resonances (parasitic grating lobes at oblique angles), sharp boundary reflections (Γrim > 0), and O(N) floating-point phase computation overhead. Conversely, embedding the metasurface array onto a negatively curved Poincaré disk D2 (K = -1) tiled by regular hyperbolic octagons {8,8} provides exponential boundary addressing capacity within a compact, smoothly tapered aperture. Every boundary transition obeys exact algebraic scale invariance over Q(√2), eliminating both electromagnetic edge diffraction and floating-point arithmetic noise. 4. Complete Mathematical & Microelectronic Parameters of the Kynéo Electrostatic Tuning Lens Governed by the Kynéo Law of Non-Force (Sympathetic Invitation & Geometric Response)-echoing Adrian Bejan's Constructal Law of minimum-dissipation flow architectures-the Kynéo Electrostatic Tuning Lens integrates six deterministic physical and computational parameters: r0 = √(√2 - 1) ≈ 0.643594 | Ψ(s + L) = eiγB Ψ(s) = -Ψ(s) (γB = π, 4π Period) | un = {n√2} | Sn+1 = Sn + rn + (rn + 1) | Γrim → 0 Quadratic Field Q(√2) & Critical Poincaré Radius (r0): Unit-cell vertices are mapped onto the regular hyperbolic {8,8} lattice in D2, anchored at the critical vertex radius r0 = √(√2 - 1) ≈ 0.643594 (r0 2 = √2 - 1), establishing exact algebraic self-similarity without transcendental approximations. Parseval Energy Conservation & Conformal Impedance Taper ((√2)-k): Concentric hyperbolic shells scale radially by (√2)-k, enforcing exact Parseval orthogonal energy partitioning (1/√2 = cos(π/4) ≈ 70.71%) from the central core (|z| ≤ r0) to the outer perimeter, eliminating edge-diffraction backscatter (Γrim → 0) without resistive absorbers. Non-Orientable Möbius Topology (γB = π, 4π Period): Mapping the hyperbolic aperture onto a single-sided Möbius manifold of perimeter L enforces anti-periodic boundary conditions (Ψ(s + L) = eiγB Ψ(s) = -Ψ(s) with geometric Berry phase γB = π), requiring a 4π double traversal (2L) to restore vector orientation. Even-order parasitic dipole modes interfere destructively across the twist, suppressing ambient harmonic noise passively at the source. Quasi-Periodic Weyl Spatial Dithering (un = {n√2}): Phase states across adjacent tiles are modulated by the incommensurable quadratic irrational sequence un = {n√2} (continued fraction [1; 2, 2, 2,...], optimal Diophantine exponent τ = 1). By the Kolmogorov-Arnold-Moser (KAM) theorem, this aperiodic modulation breaks periodic Bragg resonances and suppresses grating lobes across wide steering angles. Division-Free Additive Recurrence & Zero Jitter (O(1) Memory): Digital phase-state addressing executes exclusively via the integer additive recurrence Sn+1 = Sn + rn + (rn + 1) with (√2)-k half-life decay weights stored in strict O(1) memory. Eliminating hardware division and floating-point square-root operations guarantees deterministic, zero-jitter switching free of high-frequency clock harmonics. Modular FPGA/TFT Tile Hardware Architecture (Electrostatic Tuning Lens): The hyperbolic lattice is partitioned into modular thin-film transistor (TFT) and FPGA-driven electrostatic tuning sub-tiles implementing 2-bit/multi-state Weyl quantization, enabling scalable manufacturing from millimeter-wave printed circuit boards to large-area passive architectural reflectors. 1. 2. 3. 4. 5. 6. Gestion Claude Ouellette - Laboratoire Kynéo · Kynéo Electrostatic Tuning Lens 21-ELECTROSTATIC-TUNING-LENS · Page 2 of 5Architectural Parameter Standard Periodic RIS (Euclidean) Kynéo Electrostatic Tuning Lens (Bio Protective) Lattice & Metric Space Periodic rectangular Cartesian grid (d = λ/2) in R 2 Regular hyperbolic {8,8} tessellation in D2 over Q(√2), r0 = √(√2 - 1) Topological Orientability Orientable planar sheet (2π periodicity; even mode clutter) Non-orientable Möbius manifold (4π period; γB = π even-dipole cancellation) Grating-Lobe Control Emits parasitic Floquet Bragg lobes into surrounding space Suppressed via Diophantine Weyl spatial dithering un = {n√2} (KAM) Boundary Termination Abrupt truncation causing rim scattering (Γrim > 0) Conformal (√2)-k Parseval impedance taper achieving Γrim → 0 Control Arithmetic & Timing Floating-point phase calculation; clock & switching jitter Division-free integer recurrence Sn+1 = Sn + rn + (rn + 1); strict O(1) memory; zero jitter Biological & Power Profile Active amplification; high ambient spectral clutter Passive electrostatic geometric steering; zero active gain; preserves living homeostasis 5. Falsifiable Electromagnetic & Microelectronic Validation Protocols Benchmark 1 - Anechoic VNA Bistatic Radar Cross-Section & Parasitic Sidelobe Suppression: Fabricate a 240 mm × 240 mm PCB prototype (Rogers RO4350B substrate with FPGA/TFT tile control) patterned with the {8,8} Q(√2) Möbius-dithered Electrostatic Tuning Lens versus a conventional periodic square RIS of identical aperture area at 28.0 GHz (Ka-band). Pass Criterion: Statistically significant reduction (≥ 12 dB) in parasitic grating-lobe levels and edge-backscatter (Γrim) across ±60° steering angles without active power amplification. Benchmark 2 - Even-Order Dipole Noise Cancellation (4π Berry-Phase Verification): Measure near-field vector phase distribution and harmonic spectral purity along a closed Möbius-twisted waveguide loop versus an untwisted toroidal loop of equal circumference L. Pass Criterion: Verified π-radian phase inversion upon single traversal (L) and ≥ 20 dB suppression of even-order harmonic clutter. Benchmark 3 - Zero-Jitter FPGA/TFT Switching & Spectral Purity Audit: Compare electromagnetic emission spectra of an FPGA/TFT electrostatic tuning controller running the integer additive recurrence Sn+1 = Sn + rn + (rn + 1) (O(1) memory) against a standard floating-point CORDIC phase controller. Pass Criterion: Elimination of arithmetic clock-jitter sidebands and deterministic sub-nanosecond state transitions. 6. Defensive Prior Art Claims & Foundational References Defen",
+      "summary": "Kynéo Humata lighthouse prevent before cure. Benchmark 2 - Even-Order Dipole Noise Cancellation (4π Berry-Phase Verification): Measure near-field vector phase distribution and harmonic spectral purity along a closed Möbius-twisted waveguide loop versus an untwisted toroidal loop of equal circumference L.",
+      "authors": [
+        "Claude Ouellette"
+      ],
+      "published": "2026-12-31",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02T10:42:36+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.25833351",
+      "doi_url": "https://doi.org/10.5281/zenodo.25833351",
+      "url": "https://doi.org/10.5281/zenodo.25833351",
+      "pdf_url": "",
+      "openalex_id": "W7255390385",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "submm_optics",
+        "telescope_design"
+      ],
+      "scores": {
+        "submm_optics": 28.0,
+        "telescope_design": 21.0
+      },
+      "matched": {
+        "submm_optics": [
+          "metamaterials",
+          "metasurface",
+          "metasurfaces",
+          "millimeter",
+          "thz",
+          "waveguide"
+        ],
+        "telescope_design": [
+          "architecture",
+          "prototype",
+          "reflectors",
+          "aperture",
+          "millimeter",
+          "thz"
+        ]
+      },
+      "primary_topic": "submm_optics"
+    },
+    {
+      "id": "p_ea5031cf8bcb",
+      "title": "Elastic Lattice Mechanics",
+      "abstract": "Classical mathematical and physical impasses-spanning the three ancient Greek problems of Euclidean plane geometry, finite-time blow-ups in the 3D Navier-Stokes equations, zero-point gravitational singularities, the critical line 0.5 of the Riemann hypothesis, dark matter halos, and the cosmological Hubble tension-arise from a single foundational abstraction: treating physical space as an infinitely divisible, flat continuum. In real three-dimensional space, the vacuum operates as a discrete, lossless 3D elastic lattice governed by Occam's razor, structural self-similarity, and strict mechanical limits. Built on only three primary mechanical invariants-minimum quantum cell radius (r_p = 1.616255 × 10-35 m), active equilibrium network tension (F_net = 6.05128 × 1043 N, derived via the Misner-Sharp horizon energy limit as the 0.5 elastic barrier of the 1.210256 × 1044 N Planck breaking limit), and wave propagation speed (c = 2.99792458 × 108 m/s)-all standard fundamental constants (1.05457 × 10-34 J·s, 6.62607 × 10-34 J·s, 6.67430 × 10-11 m3/(kg·s2), 376.7303 Ohms, 1.60218 × 10-19 C, 9.27401 × 10-24 J/T, and frame stiffness 6.73295 × 1026 kg/m) emerge naturally as exact mechanical derivatives. In the first half of this unified monograph (Sections 1-4), we extend discrete 3D elastic lattice mechanics into macroscopic optics, quantum fluids, cosmology, chemistry, and biology without introducing a single free parameter. First, we prove that localized Schwarzschild lattice indentation (r_s) generates an effective acoustic refractive index n(r) = 1 + r_s ÷ r, quantitatively reproducing solar light bending (1.751 arcseconds), round-trip Shapiro radar delay (247.2 μs), gravitational redshift, and the exact net daily relativistic clock drift of GPS satellites (+38.51 μs/day) without curved four-dimensional spacetime. Second, applying the Planck kinematic viscosity and circulation quantum (v_p = r_p × c = 4.84541 × 10-27 m2/s) to low-temperature quantum fluids yields quantized Onsager-Feynman vortices in superfluid Helium-4 (κ_He = 9.9693 × 10-8 m2/s), the superconducting magnetic flux quantum (Φ_0 = 2.06783 × 10-15 Wb), and macroscopic Casimir vacuum pressure (13.001 Pa at 100 nm; 1.283 atm at 10 nm). Third, evaluating cosmic cavity thermodynamics derives the Cosmic Microwave Background temperature (T_CMB = 2.7254 K), resolves the cosmological Hubble Tension between global spherical horizon resonance (66.05 km s-1 Mpc-1) and local filamentary network tension (72.83 km s-1 Mpc-1), and fixes the Chandrasekhar white-dwarf mass limit at 1.435 M_☉. Fourth, we derive fundamental chemical and biophysical constants-Avogadro's number (N_A), the universal gas constant (R_gas), the Faraday constant (F_Faraday), and the hydrogen-bond stability window of DNA and liquid water-through multiple independent mechanical and electrodynamic pathways. In the second half of this monograph (Sections 5-11), we present the complete foundational architecture of the 3D elastic lattice: exact 3D physical solutions to Euclid's three classical problems via golden-ratio symmetries (φ = 1.6180339887), primary mechanical derivations of all fundamental constants, five continuum mechanics elasticity criteria, seven independent physical proofs of the 6.05128 × 1043 N tension scale, five acoustic derivations of the speed of light, elimination of high-order exponents and Navier-Stokes blow-ups via Planck circulation viscosity v_p, enforcement of the 0.5 elastic compression barrier matching the Riemann critical line Re(s) = 0.5, and complete massless Vortex Passports (Passport = (r_s ÷ 2) × c2) across the Solar System (132.712437 billion km3/s2), Kepler-138, Jupiter's Galilean moons, and the electron (gravitational passport 6.079876 × 10-41 m3/s2, electric passport 253.26 m3/s2, and force passport 2.3071 × 10-28 N·m2).",
+      "summary": "Classical mathematical and physical impasses-spanning the three ancient Greek problems of Euclidean plane geometry, finite-time blow-ups in the 3D Navier-Stokes equations, zero-point gravitational singularities, the critical line 0.5 of the Riemann hypothesis, dark matter halos, and the cosmological Hubble tension-arise from a single foundational abstraction: treating physical space as an infinitely divisible, flat continuum. In the first half of this…",
+      "authors": [
+        "Orymbetov Yerzhan"
+      ],
+      "published": "2026-12-31",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02T10:42:36+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.25829067",
+      "doi_url": "https://doi.org/10.5281/zenodo.25829067",
+      "url": "https://doi.org/10.5281/zenodo.25829067",
+      "pdf_url": "",
+      "openalex_id": "W7255429813",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "submm_optics"
+      ],
+      "scores": {
+        "submm_optics": 14.0
+      },
+      "matched": {
+        "submm_optics": [
+          "optics",
+          "cmb",
+          "cosmic microwave background"
+        ]
+      },
+      "primary_topic": "submm_optics"
     },
     {
       "id": "p_f5d868445bac",
@@ -356,7 +540,7 @@
       ],
       "published": "2026-12-31",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -386,6 +570,48 @@
         ]
       },
       "primary_topic": "submm"
+    },
+    {
+      "id": "p_a0f78d1e0117",
+      "title": "Conducting a Revolution in Superconductor: From Conventional Alloys to Unconventional Nonmetals",
+      "abstract": "The physics of low-temperature superconducting materials, such as alloy superconductors and metal oxides, are central to advanced magnet systems; and new science is possible with emerging systems like magic-angle graphene. Many reviews have focused on their physical properties so far; however a systematic comparison of their practical advantages, fabrication limitations, and the ways of improvement is still lacking. Therefore, this review will concentrate on three representative types of superconductors: Alloy superconductors, Metal oxide superconductors, Magic-angle graphene, assessing their strengths, weaknesses, potential improvements, and appropriate application areas. With an example of taking alloy superconductors, the advantages of their high mechanical strength and low price but disadvantages of their small processing window, and low critical temperature (Tc) requiring liquid-helium cooling are discussed. Next, the high Tc and well developed fabrication technologies of metal oxide superconductors are discussed, and the pinning engineering strategies for their parallel field critical current degradation due to the effect of anisotropy are analyzed, which include the addition of Y2O3 and Al2O3 nanoparticles. Then magic-angle graphene is discussed as a non-metallic platform with a novel pairing mechanism, but the still not understood physics of this state, the preparation bottlenecks, and the required extreme experimental conditions make the state a candidate only for fundamental research. At last, some of the possible hybrid approaches that make use of the best features of all three classes are briefly discussed. The review is useful in that it provides a cross-comparative perspective between practical engineering needs and frontier physics, to guide the selection of future materials and design of next-generation superconducting applications.",
+      "summary": "The physics of low-temperature superconducting materials, such as alloy superconductors and metal oxides, are central to advanced magnet systems; and new science is possible with emerging systems like magic-angle graphene. Many reviews have focused on their physical properties so far; however a systematic comparison of their practical advantages, fabrication limitations, and the ways of improvement is still lacking.",
+      "authors": [
+        "Xinyu Bi"
+      ],
+      "published": "2026-12-30",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02T10:42:36+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Highlights in Science, Engineering and Technology",
+      "doi": "10.54097/jvmqcn30",
+      "doi_url": "https://doi.org/10.54097/jvmqcn30",
+      "url": "https://doi.org/10.54097/jvmqcn30",
+      "pdf_url": "",
+      "openalex_id": "W7255369498",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 32.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "alloy",
+          "alloys",
+          "critical temperature",
+          "materials",
+          "superconducting",
+          "superconductor",
+          "superconductors"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
     },
     {
       "id": "p_4feb6f6e561a",
@@ -419,7 +645,7 @@
       ],
       "published": "2026-12-30",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -440,9 +666,9 @@
       },
       "matched": {
         "superconducting_materials": [
-          "transition temperature",
           "superconducting",
-          "superconductivity"
+          "superconductivity",
+          "transition temperature"
         ]
       },
       "primary_topic": "superconducting_materials"
@@ -458,7 +684,7 @@
       ],
       "published": "2026-12-30",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -507,7 +733,7 @@
       ],
       "published": "2026-12-30",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -549,7 +775,7 @@
       ],
       "published": "2026-12-30",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -595,7 +821,7 @@
       ],
       "published": "2026-12-30",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -652,7 +878,7 @@
       ],
       "published": "2026-12-30",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -704,7 +930,7 @@
       ],
       "published": "2026-12-30",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -755,7 +981,7 @@
       ],
       "published": "2026-12-30",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -798,7 +1024,7 @@
       ],
       "published": "2026-12-30",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -839,7 +1065,7 @@
       ],
       "published": "2026-12-30",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -847,7 +1073,7 @@
       "doi": "10.3390/s0004744399",
       "doi_url": "https://doi.org/10.3390/s0004744399",
       "url": "https://doi.org/10.3390/s0004744399",
-      "pdf_url": "",
+      "pdf_url": "https://www.mdpi.com/1424-8220/27/1/195/pdf",
       "openalex_id": "W7255215534",
       "oa": true,
       "type": "article",
@@ -864,17 +1090,17 @@
       },
       "matched": {
         "polarimetry": [
-          "polarimetric",
-          "millimeter"
+          "millimeter",
+          "polarimetric"
         ],
         "submm_optics": [
           "metasurface",
           "millimeter"
         ],
         "telescope_design": [
-          "design",
           "antenna",
           "antennas",
+          "design",
           "millimeter",
           "performance",
           "receivers"
@@ -885,8 +1111,8 @@
     {
       "id": "p_08e035b41250",
       "title": "Evidence for superconductivity at 190 K in a pressure-overdoped cuprate",
-      "abstract": "It is well established that the critical temperature (T c) of cuprate superconductors can be tuned by pressure. For example, compression decouples the hole doping from chemical doping allowing for overdoped samples far beyond what is possible at ambient pressure. In this work, multiple techniques are used to probe the onset of the Meissner effect at T c as a function of pressure in Pb 0.4 Bi 1.6 Sr 2 Ca 2 Cu 3 O 10 + δ (Bi-2223) to 60 GPa in different compression environments. Samples compressed under quasihydrostatic conditions exhibit a distinctive nonmonotonic pressure dependence of T c below 25 GPa, in agreement with previous reports. With further increase in pressure Tc climbs continuously to 190 K at 60 GPa, exceeding critical temperatures reported to date for cuprates at ambient and high pressures. These results depart from the canonical phase behavior of cuprates, raise important questions about their more general electronic phase behavior, and suggest these very high T c values may be realized at ambient pressure.",
-      "summary": "It is well established that the critical temperature (T c) of cuprate superconductors can be tuned by pressure. These results depart from the canonical phase behavior of cuprates, raise important questions about their more general electronic phase behavior, and suggest these very high T c values may be realized at ambient pressure.",
+      "abstract": "It is well established that the critical temperature ([Formula: see text]) of cuprate superconductors can be tuned by pressure. For example, compression decouples the hole doping from chemical doping allowing for overdoped samples far beyond what is possible at ambient pressure. In this work, multiple techniques are used to probe the onset of the Meissner effect at [Formula: see text] as a function of pressure in [Formula: see text] (Bi-2223) to 60 GPa in different compression environments. Samples compressed under quasihydrostatic conditions exhibit a distinctive nonmonotonic pressure dependence of [Formula: see text] below 25 GPa, in agreement with previous reports. With further increase in pressure Tc climbs continuously to 190 K at 60 GPa, exceeding critical temperatures reported to date for cuprates at ambient and high pressures. These results depart from the canonical phase behavior of cuprates, raise important questions about their more general electronic phase behavior, and suggest these very high [Formula: see text] values may be realized at ambient pressure.",
+      "summary": "It is well established that the critical temperature ([Formula: see text]) of cuprate superconductors can be tuned by pressure. These results depart from the canonical phase behavior of cuprates, raise important questions about their more general electronic phase behavior, and suggest these very high [Formula: see text] values may be realized at ambient pressure.",
       "authors": [
         "Alexander C. Mark",
         "Huu T. Do",
@@ -900,7 +1126,7 @@
       ],
       "published": "2026-12-30",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -944,7 +1170,7 @@
       ],
       "published": "2026-12-30",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1022,7 +1248,7 @@
       ],
       "published": "2026-12-30",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1066,7 +1292,7 @@
       ],
       "published": "2026-12-30",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1115,7 +1341,7 @@
       ],
       "published": "2026-12-30",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1155,7 +1381,7 @@
       ],
       "published": "2026-12-30",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1196,7 +1422,7 @@
       ],
       "published": "2026-12-29",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1233,7 +1459,7 @@
       ],
       "published": "2026-12-29",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1280,7 +1506,7 @@
       ],
       "published": "2026-12-29",
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1338,7 +1564,7 @@
       ],
       "published": "2026-12-29",
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1388,7 +1614,7 @@
       ],
       "published": "2026-12-29",
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1444,7 +1670,7 @@
       ],
       "published": "2026-12-29",
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1486,7 +1712,7 @@
       ],
       "published": "2026-12-29",
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1531,7 +1757,7 @@
       ],
       "published": "2026-12-29",
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1581,7 +1807,7 @@
       ],
       "published": "2026-12-29",
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1858,7 +2084,7 @@
       ],
       "published": "2026-12-29",
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -1900,7 +2126,7 @@
       ],
       "published": "2026-12-29",
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1931,6 +2157,88 @@
       "primary_topic": "submm"
     },
     {
+      "id": "p_e9400a95f549",
+      "title": "Hybridization and decay rate of collective excitations in topological superconductor/ferromagnetic insulator thin-film heterostructures",
+      "abstract": "We investigate the decay rates of hybrid magnon-superconducting-phase excitations in topological-superconductor/ferromagnetic-insulator thin-film heterostructures. Interfacial exchange couples the two modes through spin-momentum locking at the superconducting surface. Using the quasiclassical Keldysh-Usadel equations coupled to Landau-Lifshitz-Gilbert magnetization dynamics, with a self-consistent treatment of the superconducting order parameter and Coulomb response, we determine the complex eigenfrequencies of the upper and lower hybrid branches. Hybridization strongly modifies their decay rates near the avoided crossing. For the parameters considered, the lower branch develops a pronounced damping peak, whereas the upper-branch decay rate evolves smoothly between the limits set by the uncoupled modes. Far from the hybridization region, the decay rates approach those of the corresponding magnon and superconducting phase excitations. The resulting wave-vector dependence of the mode lifetimes provides a dissipative signature of hybridization complementary to the avoided crossing in the dispersion.",
+      "summary": "We investigate the decay rates of hybrid magnon-superconducting-phase excitations in topological-superconductor/ferromagnetic-insulator thin-film heterostructures. Interfacial exchange couples the two modes through spin-momentum locking at the superconducting surface.",
+      "authors": [
+        "Tairzhan Karabassov",
+        "I. V. Bobkova",
+        "Aleksandr M. Bobkov",
+        "Andrey S. Vasenko",
+        "Alexander A. Golubov"
+      ],
+      "published": "2026-12-28",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02T10:42:36+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Mesoscience & nanotechnology",
+      "doi": "10.64214/jmsn.01.04005",
+      "doi_url": "https://doi.org/10.64214/jmsn.01.04005",
+      "url": "https://doi.org/10.64214/jmsn.01.04005",
+      "pdf_url": "https://jmsn.press/publications/10.64214/jmsn.01.04005/publication-file",
+      "openalex_id": "W7255369852",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 27.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "film",
+          "superconducting",
+          "superconductor",
+          "thin film"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
+      "id": "p_cf42b33ab78a",
+      "title": "Critical metals for advanced nuclear reactors: Radiation tolerance, functional applications and circular-economy pathways for rhenium, gold and rare-earth elements",
+      "abstract": "Advanced fission reactors, compact fusion devices and microreactors impose higher temperatures, harder neutron spectra and more corrosive coolants on materials than current light water reactors, and component survival increasingly depends on a few strategic metals with uncommon nuclear, thermal and chemical properties. Rhenium, gold and the rare-earth elements are examined here in terms of radiation damage, reactor and fuel-cycle function, and supply and sustainability. Intentional rhenium additions strengthen tungsten armour, Mo-Re space reactor alloys and Ni superalloys for Brayton-cycle conversion; however, Re and Os generated in situ by transmutation of tungsten form clusters and precipitates under neutron irradiation, leading to pronounced hardening and loss of thermal conductivity. Nanoporous and nanocrystalline gold, which serve as basic scientific model materials rather than reactor components, show that free surfaces and grain boundaries annihilate radiation defects inside a window set by ligament size and dose rate, although this evidence comes almost entirely from ion irradiation; gold further serves in neutron-activation dosimetry, inertial-fusion hohlraums, fusion brazing and uranium sensing. The rare-earth elements (the lanthanides together with Sc and Y) cover the broadest range of duties, from gadolinia and erbia burnable absorbers and dysprosium titanate control rods to yttria nanoclusters in oxide dispersion strengthened steels, yttrium hydride moderators, zirconate pyrochlore waste hosts and REBCO fusion magnets. All three families face concentrated or by-product supply: less than 12% of the rhenium in mined ore is recovered, and Europe sources about 98% of its clean-energy rare earths from a single country. The review also assesses whether scarce Re and Au can be justified as nuclear materials and how neutron activation limits the recycling of all three families, and it closes with a comparative assessment, a circular-economy framework and a research roadmap that call for fusion-relevant irradiation data, cryogenic testing of superconductors, supply-aware alloy design, machine-learning interatomic potentials and integrated recovery of strategic metals from nuclear and non-nuclear scrap.",
+      "summary": "Advanced fission reactors, compact fusion devices and microreactors impose higher temperatures, harder neutron spectra and more corrosive coolants on materials than current light water reactors, and component survival increasingly depends on a few strategic metals with uncommon nuclear, thermal and chemical properties. All three families face concentrated or by-product supply: less than 12% of the rhenium in mined ore is recovered, and Europe sources…",
+      "authors": [
+        "Senthil Kumaran Selvaraj"
+      ],
+      "published": "2026-12-28",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02T10:42:36+08:00",
+      "sources": [
+        "OpenAlex"
+      ],
+      "venue": "Journal of Alloys and Metallurgical Systems",
+      "doi": "10.1016/j.jalmes.2026.100309",
+      "doi_url": "https://doi.org/10.1016/j.jalmes.2026.100309",
+      "url": "https://doi.org/10.1016/j.jalmes.2026.100309",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2949917826000787/pdf",
+      "openalex_id": "W7254869392",
+      "oa": true,
+      "type": "article",
+      "citations": 0,
+      "topics": [
+        "superconducting_materials"
+      ],
+      "scores": {
+        "superconducting_materials": 15.0
+      },
+      "matched": {
+        "superconducting_materials": [
+          "alloy",
+          "alloys",
+          "materials",
+          "superconductors"
+        ]
+      },
+      "primary_topic": "superconducting_materials"
+    },
+    {
       "id": "p_17cf466d5f9b",
       "title": "Topological flat bands, fractional quantum anomalous Hall effects, and superconductivity in moire semiconductors",
       "abstract": "The fractional quantum anomalous Hall (FQAH) effect is a lattice analog of the fractional quantum Hall (FQH) effect, distinguished by its emergence at zero magnetic field. This quantum state hosts fractionally charged anyonic excitations and provides a route toward fault-tolerant topological quantum computation. Although first theorized more than a decade ago, the FQAH effect was only recently realized experimentally, an advance that has driven a sustained wave of activity in correlated topological matter. The discovery was made in moire superlattices formed from twisted two-dimensional (2D) semiconductors, where band topology and effective Coulomb interactions can be independently tuned by twist angle, displacement field, and dielectric screening. This review summarizes the key theoretical and experimental advances of the past five years, beginning with the prediction of topological flat bands in semiconductor moire systems, followed by a review of the recent experimental progress on the FQAH effect and unconventional superconductivity based on semiconductor moire materials. We conclude with an outlook on possible non-Abelian states and hybrid FQAH-superconductor platforms for topological quantum computation.",
@@ -1946,7 +2254,7 @@
       ],
       "published": "2026-12-28",
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -1986,7 +2294,7 @@
       ],
       "published": "2026-12-28",
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2024,7 +2332,7 @@
       ],
       "published": "2026-12-28",
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2072,7 +2380,7 @@
       ],
       "published": "2026-12-28",
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2118,7 +2426,7 @@
       ],
       "published": "2026-12-28",
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2159,7 +2467,7 @@
       ],
       "published": "2026-12-28",
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2205,7 +2513,7 @@
       ],
       "published": "2026-12-28",
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2247,7 +2555,7 @@
       ],
       "published": "2026-12-27",
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2294,7 +2602,7 @@
       ],
       "published": "2026-12-27",
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "arXiv"
       ],
@@ -2337,7 +2645,7 @@
       ],
       "published": "2026-12-27",
       "first_seen": "2026-12-29",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2380,7 +2688,7 @@
       ],
       "published": "2026-12-27",
       "first_seen": "2026-12-29",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -2423,7 +2731,7 @@
       ],
       "published": "2026-12-27",
       "first_seen": "2026-12-29",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -8899,7 +9207,7 @@
       ],
       "published": "2026-12-17",
       "first_seen": "2026-12-20",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -11914,7 +12222,7 @@
       ],
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -11924,7 +12232,7 @@
       "doi": "10.3847/1538-3881/aec9f8",
       "doi_url": "https://doi.org/10.3847/1538-3881/aec9f8",
       "url": "https://doi.org/10.3847/1538-3881/aec9f8",
-      "pdf_url": "https://arxiv.org/pdf/2612.24002v1",
+      "pdf_url": "https://iopscience.iop.org/article/10.3847/1538-3881/aec9f8/pdf",
       "arxiv_id": "2612.24002",
       "arxiv_url": "https://arxiv.org/abs/2612.24002v1",
       "openalex_id": "W7252406858",
@@ -13772,7 +14080,7 @@
       ],
       "published": "2026-12-11",
       "first_seen": "2026-12-12",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -15137,7 +15445,7 @@
       ],
       "published": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -15971,7 +16279,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -16069,7 +16377,7 @@
       ],
       "published": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -17750,7 +18058,7 @@
       ],
       "published": "2026-12-07",
       "first_seen": "2026-12-09",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -18754,7 +19062,7 @@
       ],
       "published": "2026-12-04",
       "first_seen": "2026-12-08",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -19353,7 +19661,7 @@
       ],
       "published": "2026-12-04",
       "first_seen": "2026-12-06",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -20766,7 +21074,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -21209,7 +21517,7 @@
       ],
       "published": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "arXiv",
         "OpenAlex"
@@ -22451,7 +22759,7 @@
       ],
       "published": "2026-12-01",
       "first_seen": "2026-12-03",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -23583,7 +23891,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-03",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -23819,7 +24127,7 @@
       ],
       "published": "2026-11-30",
       "first_seen": "2026-12-03",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -27847,7 +28155,7 @@
       ],
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -29438,7 +29746,7 @@
       ],
       "published": "2026-11-23",
       "first_seen": "2026-11-26",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -31761,7 +32069,7 @@
       ],
       "published": "2026-11-20",
       "first_seen": "2026-11-22",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -32766,7 +33074,7 @@
       ],
       "published": "2026-11-18",
       "first_seen": "2026-11-20",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -33009,7 +33317,7 @@
       ],
       "published": "2026-11-18",
       "first_seen": "2026-11-20",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -35707,7 +36015,7 @@
       ],
       "published": "2026-11-14",
       "first_seen": "2026-11-18",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -35796,7 +36104,7 @@
       ],
       "published": "2026-11-14",
       "first_seen": "2026-11-18",
-      "last_seen": "2027-01-01T10:45:44+08:00",
+      "last_seen": "2027-01-02T10:42:36+08:00",
       "sources": [
         "OpenAlex"
       ],
@@ -41450,228 +41758,6 @@
         "submm": [
           "alma",
           "observations",
-          "submillimeter"
-        ]
-      },
-      "primary_topic": "submm"
-    },
-    {
-      "id": "p_c77917a0066e",
-      "title": "Research Progress of Superconducting Microstrips Single-Photon Detectors",
-      "abstract": "Superconducting microstrips single-photon detectors (SMSPDs) are a novel type of single-photon sensor based on superconducting thin films patterned into micrometer-scale strip widths. Compared with superconducting nanowire single-photon detectors (SNSPDs), SMSPDs not only substantially lower the fabrication dependence on high-precision electron-beam lithography, but also exhibit lower kinetic inductance, higher bias current, and weaker polarization sensitivity. These advantages pave a new route toward superconducting single-photon detection systems with large active areas and low dark-count rates. Because of their performance, SMSPDs exhibit tremendous application potential in cutting-edge fields such as quantum communication, LiDAR, dark-matter searches, and high-energy particle detection. Accordingly, this paper provides a systematic review of recent advances in SMSPD research, covering the underlying physical mechanisms, material systems, geometrical design, readout circuitry, and application domains. Firstly, this review elaborates on the photon response mechanism of SMSPDs and clarifies its correlation with vortex dynamics. Secondly, this review categorizes the superconducting materials used for SMSPD fabrication and analyzes the influences of characteristic thin-film parameters on device performance. Furthermore, this work concludes the evolution and optimization strategies of geometrical design and readout circuit schemes for SMSPDs, and presents the current application status. Finally, we offer perspectives on its future development trajectory. This review provides a foundation in physical mechanisms and design guidance for the development of large active area SMSPDs with high efficiency and low dark counts.",
-      "summary": "Superconducting microstrips single-photon detectors (SMSPDs) are a novel type of single-photon sensor based on superconducting thin films patterned into micrometer-scale strip widths. These advantages pave a new route toward superconducting single-photon detection systems with large active areas and low dark-count rates.",
-      "authors": [
-        "Fei Li",
-        "Jinji Zheng",
-        "邓志威"
-      ],
-      "published": "2026-10-27",
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-02T09:31:43+08:00",
-      "sources": [
-        "OpenAlex"
-      ],
-      "venue": "Sensors",
-      "doi": "10.3390/s26216791",
-      "doi_url": "https://doi.org/10.3390/s26216791",
-      "url": "https://doi.org/10.3390/s26216791",
-      "pdf_url": "",
-      "openalex_id": "W7223964576",
-      "oa": true,
-      "type": "article",
-      "citations": 0,
-      "topics": [
-        "mkid"
-      ],
-      "scores": {
-        "mkid": 7.0
-      },
-      "matched": {
-        "mkid": [
-          "kinetic inductance",
-          "readout"
-        ]
-      },
-      "primary_topic": "mkid"
-    },
-    {
-      "id": "p_9f265dc1f2cf",
-      "title": "Hierarchical Hub Formation in Mon R2: Evidence for Cloud-to-core Gas Flows",
-      "abstract": "We present a multiscale kinematic study of the hub-filament system in Mon R2 using James Clerk Maxwell Telescope (JCMT) 13 CO(3-2) and Atacama Large Millimeter/submillimeter Array (ALMA) C 18 O(1-0) observations to investigate how molecular gas converges toward the central hub and connects across cloud-to-core scales. The 13 CO data reveal several velocity-coherent filaments with diverse position angles converging toward the central region hosting massive stars and stellar clusters, where distinct velocity components become spatially superposed. Two dominant velocity regimes at ∼8.8-10.2 and ∼10.4-11.8 km s -1 are identified, with their velocity separation decreasing toward the central hub. The position-position-velocity (PPV) and longitude-velocity maps of the 13 CO emission exhibit a butterfly/X-shaped morphology, consistent with converging motions. A phenomenological rotating-and-infalling envelope model reproduces the longitude-velocity morphology, indicating that rotation and infall may contribute to the observed kinematics, although the model does not uniquely identify the underlying mechanism. At higher resolution, the ALMA C 18 O observations resolve the molecular gas into multiple velocity-coherent filaments spanning ∼8-13 km s -1, with distinct kinematic domains at ∼9-10.5, 10.5-11.5, and 12-13 km s -1 converging toward the hub. The ALMA and JCMT position-velocity (PV) diagrams show consistent velocity structures across their respective spatial scales, with the ALMA-resolved features embedded within the broader molecular gas velocity field traced by JCMT, demonstrating a multiscale kinematic connection. These results support a hierarchical picture in which converging flows and filamentary accretion contribute to hub growth and ongoing star formation in Mon R2, while other dynamical processes may also contribute to the observed kinematics.",
-      "summary": "We present a multiscale kinematic study of the hub-filament system in Mon R2 using James Clerk Maxwell Telescope (JCMT) 13 CO(3-2) and Atacama Large Millimeter/submillimeter Array (ALMA) C 18 O(1-0) observations to investigate how molecular gas converges toward the central hub and connects across cloud-to-core scales. The 13 CO data reveal several velocity-coherent filaments with diverse position angles converging toward the central region hosting massive…",
-      "authors": [
-        "Lokesh Kumar Dewangan",
-        "O. R. Jadhav",
-        "A. K. Maity",
-        "Saurabh Sharma",
-        "Ram K. Yadav"
-      ],
-      "published": "2026-10-27",
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-02T09:31:43+08:00",
-      "sources": [
-        "OpenAlex"
-      ],
-      "venue": "The Astrophysical Journal",
-      "doi": "10.3847/1538-4357/aeab98",
-      "doi_url": "https://doi.org/10.3847/1538-4357/aeab98",
-      "url": "https://doi.org/10.3847/1538-4357/aeab98",
-      "pdf_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aeab98/pdf",
-      "openalex_id": "W7213914466",
-      "oa": true,
-      "type": "article",
-      "citations": 0,
-      "topics": [
-        "submm"
-      ],
-      "scores": {
-        "submm": 15.0
-      },
-      "matched": {
-        "submm": [
-          "alma",
-          "observations",
-          "star formation",
-          "submillimeter",
-          "telescope"
-        ]
-      },
-      "primary_topic": "submm"
-    },
-    {
-      "id": "p_949d4b1efe30",
-      "title": "Dust Growth in Evolving Filamentary Molecular Clouds: Signatures in Ionization, Resistivity, and Infrared Scattering",
-      "abstract": "Studies of dust growth in molecular clouds often prescribe the collapse history, leaving unclear how magnetic regulation of core formation shapes dust evolution and its observable and nonideal MHD signatures. We address this problem by performing one-zone dust evolution and ionization calculations along time-dependent density and magnetic-field histories extracted from three-dimensional nonideal MHD simulations of core formation through filament fragmentation. A stronger initial magnetic field delays contraction and thereby gives dust grains more time to grow at a given density. In our models, this delayed contraction leads to mass-weighted mean dust sizes of 1.2 and 3.1 μ m at n H = 10 6 cm -3 for B ini = 20 and 50 μ G, respectively. The associated depletion of very small dust grains reduces the adsorption of charged particles onto dust grain surfaces and lowers the conductivity: relative to models without dust growth, the ionization fraction increases from ∼10 -9 to ∼10 -8, the ambipolar resistivity increases, and the ion-neutral drift velocity rises to several m s -1 in the weak-magnetic-field model and approximately 10 m s -1 in the strong-magnetic-field model. These drift velocities remain below the observationally suggested range of 30-100 m s -1, indicating that still stronger magnetic fields may be required. The evolved dust populations also attain single-scattering albedos of order ω λ ∼ 0.8 at 3.6-4.5 μ m, with the stronger field shifting the onset of efficient infrared scattering toward lower densities. These results demonstrate that the magnetically controlled collapse timescale, rather than density alone, links dust growth to ionization, ambipolar diffusion, and infrared scattering in prestellar cores.",
-      "summary": "Studies of dust growth in molecular clouds often prescribe the collapse history, leaving unclear how magnetic regulation of core formation shapes dust evolution and its observable and nonideal MHD signatures. These results demonstrate that the magnetically controlled collapse timescale, rather than density alone, links dust growth to ionization, ambipolar diffusion, and infrared scattering in prestellar cores.",
-      "authors": [
-        "Hayato Uchimura",
-        "Yoshiaki Misugi",
-        "Daisuke Takaishi",
-        "Taishi Tsuchiyama",
-        "Tomoki Tokunaga",
-        "Rintaro Shibakawa",
-        "Yusuke Tsukamoto"
-      ],
-      "published": "2026-10-27",
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-02T09:31:43+08:00",
-      "sources": [
-        "OpenAlex"
-      ],
-      "venue": "The Astrophysical Journal",
-      "doi": "10.3847/1538-4357/aea978",
-      "doi_url": "https://doi.org/10.3847/1538-4357/aea978",
-      "url": "https://doi.org/10.3847/1538-4357/aea978",
-      "pdf_url": "https://iopscience.iop.org/article/10.3847/1538-4357/aea978/pdf",
-      "openalex_id": "W7214129268",
-      "oa": true,
-      "type": "article",
-      "citations": 0,
-      "topics": [
-        "molecular"
-      ],
-      "scores": {
-        "molecular": 31.0
-      },
-      "matched": {
-        "molecular": [
-          "filament",
-          "magnetic",
-          "magnetic field",
-          "magnetic fields",
-          "mhd",
-          "molecular clouds"
-        ]
-      },
-      "primary_topic": "molecular"
-    },
-    {
-      "id": "p_cb944ec131cc",
-      "title": "A Targeted Location Hypothesis and Recovery Test for Planet Nine Based on IRAS-AKARI Candidate Astrometry and Deep Optical Imaging",
-      "abstract": "A Targeted Location Hypothesis and Recovery Test for Planet Nine Based on IRAS-AKARI Candidate Astrometry and Deep Optical Imaging Kevin L. BrownIndependent Researcher This paper presents a falsifiable, targeted observational search hypothesis for Planet Nine, combining published far-infrared candidate astrometry, physically constrained orbital reconstruction, archival astronomical data, and deep optical imaging. The research does not claim that Planet Nine has been discovered, that any published far-infrared candidate is a planet, or that the gravitational interpretation underlying the Planet Nine hypothesis has been conclusively established. Its central contribution is a reproducible strategy for prioritizing and testing a specific candidate location while distinguishing historical observational evidence from calculated extrapolations and unverified orbital interpretations. Primary IRAS-AKARI Candidate The primary target is the published far-infrared candidate pair: IRAS F02211-4844, observed in 1983. AKARI-MUSL J0220440-491247, observed in 2006. The reported catalog positions are separated by 47.4586 arcminutes across approximately 23 years. This long-baseline displacement provides a specific observational hypothesis: the two infrared detections may represent one slowly moving, distant solar-system object. The original July 30, 2026, hypothesis identified this candidate as the highest-priority targeted recovery lane among the published alternatives considered, based on its multi-epoch astrometric leverage, finite search geometry, observational feasibility, and potential for a decisive positive or negative result. Original Recovery Coordinates and Observing Window The registered tangent-plane extrapolation gives a November 2026 recovery center of: Right Ascension: 34.6827° (02h18m44s)Declination: -49.8358° (-49°50′09′′)Coordinate reference: J2000 The original recovery geometry includes a circular core field with a radius of 1.1° and an extended motion corridor approximately 3.5° long and 1.5° wide. The primary observing window remains November 5-13, 2026, with a secondary comparison window of June 20-July 10, 2027. These historical coordinates and observing windows are preserved for scientific traceability. They are not claimed to represent a confirmed ephemeris or a uniquely determined planetary orbit. Version 1.3 - Parallax-Aware Recovery Framework The principal revision addresses an important limitation of linear astrometric extrapolation. The apparent position of a distant solar-system object depends on its heliocentric orbit, Earth's observing position, annual parallax, observation timing, and measurement uncertainty. Accordingly, Version 1.3 introduces a physically constrained orbital-family framework: [\\hat{\\mathbf n}(t)=\\frac{\\mathbf r_P(t)-\\mathbf r_E(t)}{|\\mathbf r_P(t)-\\mathbf r_E(t)|}.] Rather than assuming that two catalog positions determine a unique present-day location, the revised method proposes generating families of admissible bound trajectories consistent with the historical astrometry. These orbital families can then be propagated to candidate observing dates to construct uncertainty-weighted recovery regions. The original linear search center remains the registered reference hypothesis against which improved physical propagation can be evaluated. No completed orbital fit or statistically calibrated recovery-region probability is claimed. ISSP-Guided Search Prioritization The research uses Informational Scalar Scan Protocol (ISSP) as a structured research-navigation and route-selection framework, prioritizing approaches that offer high observational discrimination, lower avoidable uncertainty, and efficient use of telescope resources. The resulting search sequence is: Historical IRAS/AKARI source verification → Parallax-aware orbital-family reconstruction → Archival optical recovery → Uncertainty-weighted deep imaging → Independent orbital determination. The revised approach emphasizes checking existing observations before requesting new telescope time. Relevant resources include IRAS, AKARI, DECam, Dark Energy Survey imaging, Rubin Observatory products where accessible, and other suitable optical and infrared archives. ISSP ranking is treated as an analytical research-prioritization method, not as independent empirical detection or proof of a planetary location. Observational Recovery and Validation The proposed recovery procedure combines deep optical imaging, consecutive-night astrometry, shift-and-stack processing, forced photometry, synthetic-source injection, and longer-baseline observations. The working imaging target is approximately r = 25.5-26, with a primary expected apparent-motion range of several arcseconds per day for distant objects near opposition. Version 1.3 additionally requires realistic observing-footprint calculations, uncertainty-aware search coverage, and explicit accounting for detector masks, survey cadence, background conditions, and detection efficiency. The protocol distinguishes four increasingly demanding findings: Verification that the original infrared detections are credible astronomical sources. Evidence that the IRAS and AKARI detections represent one moving object. Modern optical recovery and determination of a gravitationally bound heliocentric orbit. Independent evidence that the recovered body possesses the physical and dynamical properties required of Planet Nine. A result at one stage does not automatically establish the subsequent stages. Falsification and Null-Result Interpretation The hypothesis is designed to permit meaningful rejection. The primary IRAS-AKARI candidate lane is weakened or rejected if the original detections prove to be artifacts, cirrus, unrelated sources, or catalog-processing errors; if no physically plausible common orbital trajectory connects them; or if sufficiently complete observations exclude compatible moving sources over the tested recovery domain. The revised methodology introduces a conditional detection-probability framework: [P_{\\mathrm{det}}=\\int \\epsilon(\\boldsymbol\\theta)p(\\boldsymbol\\theta\\mid D_{\\mathrm{IR}}),d\\boldsymbol\\theta,] where the orbital distribution conditioned on infrared observations is combined with the search's detection-efficiency model. This provides a mathematical basis for assessing how strongly a documented nondetection constrains the candidate. A null result applies to the tested candidate, orbital families, brightness range, motion range, and observational coverage. It does not independently falsify Planet Nine's existence elsewhere in the outer solar system. Updated Scientific Context Version 1.3 incorporates subsequent Planet Nine search developments, including 2026 research by Phan and collaborators investigating additional far-infrared detections and the expanding observational capabilities of the Vera C. Rubin Observatory. These developments strengthen the motivation for reconstructing historical source records, searching for intermediate detections, and testing physically admissible orbital tracks before allocating extensive new observing resources. The proposed candidate remains distinct from the highest-probability regions of some dynamical Planet Nine models. A successful recovery of a distant moving object would not, by itself, establish that it is responsible for the orbital structure of distant trans-Neptunian objects. Scientific Contribution and Current Status The paper's contribution is a dated, falsifiable candidate-recovery hypothesis supported by a progressively refined observational methodology. It combines a named historical candidate, an explicitly registered search field, a physical orbital reconstruction proposal, archive-first investigation, quantified observational completeness, and independently testable recovery criteria. The manuscript remains a prospective observational research proposal. No new planet detection, independently validated IRAS-AKARI orbital association, completed orbit fit, or observational confirmation of Planet Nine is reported. A positive result would justify further dynamical and physical characterization. A sufficiently complete negative result would narrow or reject the specified far-infrared candidate interpretation. Either outcome would provide a testable contribution to resolving uncertainty in the search for a possible distant planetary-mass object. Keywords Planet Nine; outer solar system; trans-Neptunian objects; IRAS; AKARI; far-infrared astronomy; planetary dynamics; astrometry; annual parallax; orbital reconstruction; orbital uncertainty; deep optical imaging; Vera C. Rubin Observatory; shift-and-stack; observational completeness; falsifiable hypothesis; ISSP; scientific reproducibility.",
-      "summary": "A Targeted Location Hypothesis and Recovery Test for Planet Nine Based on IRAS-AKARI Candidate Astrometry and Deep Optical Imaging Kevin L. This provides a mathematical basis for assessing how strongly a documented nondetection constrains the candidate.",
-      "authors": [
-        "Kevin Brown"
-      ],
-      "published": "2026-10-27",
-      "first_seen": "2026-10-29",
-      "last_seen": "2026-11-02T09:31:43+08:00",
-      "sources": [
-        "OpenAlex"
-      ],
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "doi": "10.5281/zenodo.21726213",
-      "doi_url": "https://doi.org/10.5281/zenodo.21726213",
-      "url": "https://doi.org/10.5281/zenodo.21726213",
-      "pdf_url": "",
-      "openalex_id": "W7223861411",
-      "oa": true,
-      "type": "article",
-      "citations": 0,
-      "topics": [
-        "submm"
-      ],
-      "scores": {
-        "submm": 20.0
-      },
-      "matched": {
-        "submm": [
-          "astronomical",
-          "astronomy",
-          "far infrared",
-          "far-infrared",
-          "observation",
-          "observations",
-          "observatory",
-          "telescope"
-        ]
-      },
-      "primary_topic": "submm"
-    },
-    {
-      "id": "p_06600e2471dd",
-      "title": "A Collimated Protostellar Outflow Likely Driven by Jet and Reshaped by Environment in the Sagittarius C Cloud of the Central Molecular Zone",
-      "abstract": "The Central Molecular Zone (CMZ) at the center of the Galaxy provides a nearby laboratory for studying star formation under extreme physical and chemical conditions. Recent ALMA (Atacama Large Millimeter/Submillimeter Array) observations have identified 43 candidate protostellar outflows in three CMZ clouds. One of these, the Sgr C-F#2 outflow in Sagittarius C (Sgr C), has a highly collimated lobe extending approximately 0.8 pc in projection. Here we present a joint analysis of ALMA observations of SiO J=8-7, 5-4, and 2-1. We use local thermodynamic equilibrium (LTE) and non-LTE methods to constrain the SiO column densities, H2 number density, and gas temperature. The low SiO rotational temperatures and higher kinetic temperatures inferred from non-LTE methods suggest subthermal excitation. The elongated SiO morphology, shock-excited gas, position-velocity structure, and the alignment of the red shifted molecular lobe with JWST infrared knots altogether favor jet-dominated entrainment, whereas a broader disk-wind component close to the source cannot be excluded. The outflow shows asymmetries in its morphology and physical properties, which can be attributed to dense gas on the path of its lobe impeding its propagation and feedback from a nearby HII region imposing different pressure on its two sides.",
-      "summary": "The Central Molecular Zone (CMZ) at the center of the Galaxy provides a nearby laboratory for studying star formation under extreme physical and chemical conditions. We use local thermodynamic equilibrium (LTE) and non-LTE methods to constrain the SiO column densities, H2 number density, and gas temperature.",
-      "authors": [
-        "Sen-Di Bo",
-        "Xing Lu",
-        "Tian-Yu Tu",
-        "Weiyuan Zhang",
-        "Samuel Crowe",
-        "Junhao Liu",
-        "Shanghuo Li",
-        "John Bally"
-      ],
-      "published": "2026-10-27",
-      "first_seen": "2026-10-28",
-      "last_seen": "2026-11-02T09:31:43+08:00",
-      "sources": [
-        "arXiv"
-      ],
-      "venue": "arXiv · astro-ph.GA",
-      "journal_ref": "",
-      "doi": "",
-      "doi_url": "",
-      "url": "https://arxiv.org/abs/2610.36573v1",
-      "pdf_url": "https://arxiv.org/pdf/2610.36573v1",
-      "arxiv_id": "2610.36573",
-      "arxiv_url": "https://arxiv.org/abs/2610.36573v1",
-      "oa": true,
-      "type": "preprint",
-      "citations": 0,
-      "topics": [
-        "submm"
-      ],
-      "scores": {
-        "submm": 15.0
-      },
-      "matched": {
-        "submm": [
-          "alma",
-          "galaxy",
-          "observations",
-          "star formation",
           "submillimeter"
         ]
       },
